@@ -1,0 +1,404 @@
+@import "tailwindcss";
+
+/*
+  Three themes, picked per household (parent pages) and per child (lesson screen):
+  chalkboard (default), paper_crayon, garden_path. Components only use the semantic tokens
+  below, so a theme is a block of variables. Parent pages also follow light/dark through
+  data-mode; the child screen keeps one look.
+*/
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-nav: var(--nav);
+  --color-nav-ink: var(--nav-ink);
+  --color-nav-active: var(--nav-active);
+  --color-nav-active-ink: var(--nav-active-ink);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-highlight: var(--highlight);
+  --color-field: var(--field);
+  --color-on-solid: var(--on-solid);
+  --color-board: var(--board);
+  --color-board-frame: var(--board-frame);
+  --color-board-ink: var(--board-ink);
+  --color-paper: var(--paper);
+  --color-phonics: var(--subj-phonics);
+  --color-maths: var(--subj-maths);
+  --color-writing: var(--subj-writing);
+  --color-history: var(--subj-history);
+  --color-science: var(--subj-science);
+  --color-other: var(--subj-other);
+  --font-display: var(--theme-display);
+  --font-body: var(--theme-body);
+  --font-heading: var(--theme-heading);
+  --font-reading: var(--font-andika), system-ui, sans-serif;
+  --radius-card: var(--radius);
+}
+
+/* Chalkboard (default) */
+:root,
+[data-theme="chalkboard"] {
+  --theme-display: var(--font-gochi), cursive;
+  --theme-body: var(--font-figtree), system-ui, sans-serif;
+  --theme-heading: var(--font-figtree), system-ui, sans-serif;
+  --radius: 18px;
+  --card-border: 0 solid transparent;
+  --card-shadow: none;
+
+  --bg: #f3efe4;
+  --surface: #ffffff;
+  --surface-2: #f8f5ec;
+  --ink: #24231f;
+  --muted: #5f5b51;
+  --line: #ddd6c6;
+  --field: #8d8674;
+  --accent: #26332f;
+  --accent-ink: #f4f1e8;
+  --nav: #26332f;
+  --nav-ink: #dfe5e0;
+  --nav-active: #f4f1e8;
+  --nav-active-ink: #26332f;
+  --good: #2f7a4a;
+  --good-soft: #e3f4e6;
+  --warn: #8f5310;
+  --warn-soft: #fbedd8;
+  --bad: #a3334f;
+  --bad-soft: #fdeef2;
+  --highlight: #f7d774;
+  --on-solid: #ffffff;
+
+  --board: #26332f;
+  --board-frame: #6b4a2f;
+  --board-ink: #f4f1e8;
+  --paper: #fbf6e9;
+
+  --subj-phonics: #e57b9a;
+  --subj-maths: #5b9bd8;
+  --subj-writing: #9a74d6;
+  --subj-history: #e0a050;
+  --subj-science: #5fae7a;
+  --subj-other: #8d9a94;
+}
+
+/* Paper & Crayon */
+[data-theme="paper_crayon"] {
+  --theme-display: var(--font-fredoka), system-ui, sans-serif;
+  --theme-body: var(--font-nunito), system-ui, sans-serif;
+  --theme-heading: var(--font-fredoka), system-ui, sans-serif;
+  --radius: 22px;
+  --card-border: 3px solid var(--ink);
+  --card-shadow: 4px 4px 0 var(--ink);
+
+  --bg: #fff8ec;
+  --surface: #ffffff;
+  --surface-2: #fff3df;
+  --ink: #2b2620;
+  --muted: #645b4f;
+  --line: #2b2620;
+  --field: #2b2620;
+  --accent: #1f6fc4;
+  --accent-ink: #ffffff;
+  --nav: #ffffff;
+  --nav-ink: #2b2620;
+  --nav-active: #f6b93b;
+  --nav-active-ink: #2b2620;
+  --good: #2f7a4a;
+  --good-soft: #e3f4e6;
+  --warn: #8a5300;
+  --warn-soft: #fdebd3;
+  --bad: #b8323f;
+  --bad-soft: #fde3e6;
+  --highlight: #f6b93b;
+  --on-solid: #ffffff;
+
+  --board: #fff8ec;
+  --board-frame: #fff8ec;
+  --board-ink: #2b2620;
+  --paper: #ffffff;
+
+  --subj-phonics: #e4572e;
+  --subj-maths: #2e86de;
+  --subj-writing: #8e5cd9;
+  --subj-history: #f39c34;
+  --subj-science: #44a36a;
+  --subj-other: #8a7f70;
+}
+
+/* Garden Path */
+[data-theme="garden_path"] {
+  --theme-display: var(--font-baloo), system-ui, sans-serif;
+  --theme-body: var(--font-outfit), system-ui, sans-serif;
+  --theme-heading: var(--font-baloo), system-ui, sans-serif;
+  --radius: 24px;
+  --card-border: 0 solid transparent;
+  --card-shadow: 0 4px 0 #dbe6de;
+
+  --bg: #f6f8f4;
+  --surface: #ffffff;
+  --surface-2: #eef4ef;
+  --ink: #22312a;
+  --muted: #4f6359;
+  --line: #dfe7e1;
+  --field: #7b8d83;
+  --accent: #2f5d46;
+  --accent-ink: #f6f8f4;
+  --nav: #f6f8f4;
+  --nav-ink: #22312a;
+  --nav-active: #e3f1e6;
+  --nav-active-ink: #1d3d2d;
+  --good: #2f5d46;
+  --good-soft: #e3f1e6;
+  --warn: #8e3f1f;
+  --warn-soft: #fbe6dc;
+  --bad: #9c2f2f;
+  --bad-soft: #f9e1e1;
+  --highlight: #f2c14e;
+  --on-solid: #ffffff;
+
+  --board: #e6f2f7;
+  --board-frame: #e6f2f7;
+  --board-ink: #22312a;
+  --paper: #fffdf7;
+
+  --subj-phonics: #d9764a;
+  --subj-maths: #3f86b8;
+  --subj-writing: #8a6cc0;
+  --subj-history: #c99a2e;
+  --subj-science: #5f8f6e;
+  --subj-other: #7d8c84;
+}
+
+/* Dark mode (parent pages only) */
+@media (prefers-color-scheme: dark) {
+  [data-mode="system"] {
+    --bg: #171a19;
+    --surface: #212624;
+    --surface-2: #2a302d;
+    --ink: #eef0ec;
+    --muted: #b4bcb6;
+    --line: #3a423e;
+    --field: #808b85;
+    --good: #8fd3a5;
+    --good-soft: #1f3a2a;
+    --warn: #f2c27a;
+    --warn-soft: #3d2e17;
+    --bad: #f2a3b6;
+    --bad-soft: #3d1f27;
+    --on-solid: #171a19;
+    color-scheme: dark;
+    --card-shadow: none;
+  }
+  [data-mode="system"][data-theme="chalkboard"] {
+    --accent: #f4f1e8;
+    --accent-ink: #1d2623;
+    --nav: #1d2623;
+  }
+  [data-mode="system"][data-theme="paper_crayon"] {
+    --card-border: 2px solid #4a443c;
+    --accent: #5aa3ec;
+    --accent-ink: #10161d;
+    --nav: #212624;
+    --nav-ink: #eef0ec;
+  }
+  [data-mode="system"][data-theme="garden_path"] {
+    --accent: #8fc7a4;
+    --accent-ink: #14261c;
+    --nav: #171a19;
+    --nav-ink: #eef0ec;
+    --nav-active: #2a3a30;
+    --nav-active-ink: #eef0ec;
+  }
+}
+[data-mode="dark"] {
+  --bg: #171a19;
+  --surface: #212624;
+  --surface-2: #2a302d;
+  --ink: #eef0ec;
+  --muted: #b4bcb6;
+  --line: #3a423e;
+  --field: #808b85;
+  --good: #8fd3a5;
+  --good-soft: #1f3a2a;
+  --warn: #f2c27a;
+  --warn-soft: #3d2e17;
+  --bad: #f2a3b6;
+  --bad-soft: #3d1f27;
+  --on-solid: #171a19;
+  color-scheme: dark;
+  --card-shadow: none;
+}
+[data-mode="dark"][data-theme="chalkboard"] {
+  --accent: #f4f1e8;
+  --accent-ink: #1d2623;
+  --nav: #1d2623;
+}
+[data-mode="dark"][data-theme="paper_crayon"] {
+  --card-border: 2px solid #4a443c;
+  --accent: #5aa3ec;
+  --accent-ink: #10161d;
+  --nav: #212624;
+  --nav-ink: #eef0ec;
+}
+[data-mode="dark"][data-theme="garden_path"] {
+  --accent: #8fc7a4;
+  --accent-ink: #14261c;
+  --nav: #171a19;
+  --nav-ink: #eef0ec;
+  --nav-active: #2a3a30;
+  --nav-active-ink: #eef0ec;
+}
+
+[data-mode="light"] {
+  color-scheme: light;
+}
+
+summary {
+  cursor: pointer;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--theme-body);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--theme-heading);
+  }
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: var(--card-border);
+  box-shadow: var(--card-shadow);
+}
+
+:focus-visible {
+  outline: 3px solid var(--highlight);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* The end-of-day star shower on the child's screen. Each star sets --land and --spin. */
+@keyframes star-fall {
+  from {
+    transform: translateY(-20vh) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  to {
+    transform: translateY(var(--land)) rotate(var(--spin));
+    opacity: 1;
+  }
+}
+
+/* Printed reports: plain paper, dark ink, no app chrome, whatever the theme. */
+@media print {
+  [data-theme][data-mode] {
+    --bg: #fff !important;
+    --surface: #fff !important;
+    --surface-2: #f3f3f3 !important;
+    --ink: #111 !important;
+    --muted: #555 !important;
+    --line: #ccc !important;
+  }
+  body {
+    background: #fff;
+  }
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  @page {
+    margin: 14mm;
+  }
+}
+
+/* Long-form text: guide pages, policies and letters. */
+.prose-doc {
+  max-width: 72ch;
+  line-height: 1.65;
+}
+.prose-doc > * + * {
+  margin-top: 0.9em;
+}
+.prose-doc h2 {
+  margin-top: 1.6em;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.prose-doc h3 {
+  margin-top: 1.3em;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.prose-doc ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.prose-doc ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.prose-doc li + li {
+  margin-top: 0.3em;
+}
+.prose-doc a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 600;
+}
+.prose-doc blockquote {
+  border-left: 4px solid var(--line);
+  padding-left: 1em;
+  color: var(--muted);
+}
+.prose-doc table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.prose-doc th,
+.prose-doc td {
+  border-top: 1px solid var(--line);
+  padding: 0.4em 0.6em 0.4em 0;
+  text-align: left;
+}
+.prose-doc mark.gap {
+  background: var(--warn-soft);
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 0 2px;
+}
+@media print {
+  .prose-doc mark.gap {
+    background: none;
+  }
+}

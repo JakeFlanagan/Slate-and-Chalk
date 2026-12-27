@@ -1,0 +1,6244 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "northern-ireland",
+ "name": "Northern Ireland Curriculum",
+ "region": "northern_ireland",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (Education (Curriculum Minimum Content) Order (Northern Ireland) 2007). Key Stage 3 shows the knowledge, understanding and skills for each subject.",
+ "source": "https://www.legislation.gov.uk/nisr/2007/46/made",
+ "objectives": [
+  {
+   "code": "NI-FS-LL-01",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Attention and listening skills through listening to a wide range of stories, poems, songs and music",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-02",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Attention and listening skills through following instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-03",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Attention and listening skills through identifying environmental sounds",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-04",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Attention and listening skills through repeating familiar phrases/sound sequences",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-05",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Attention and listening skills through recalling sequence and detail",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-06",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Phonological awareness through responding to a steady beat",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-07",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Phonological awareness through identifying words in phrases and sentences",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-08",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Phonological awareness through identifying syllables",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-09",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Phonological awareness through identifying and generating rhymes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-10",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Phonological awareness through identifying and manipulating phonemes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-11",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through observing modelled behaviours",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-12",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through understanding non-verbal signals",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-13",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through talking with adults and other pupils",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-14",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through initiating and joining in conversations in pairs or groups",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-15",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through working in different groupings",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-16",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Social use of language through adopting or assuming a role relevant to context",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-17",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through talking about experiences, pictures and stories",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-18",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through talking about their work, play and things they have made",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-19",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through naming",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-20",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through recalling",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-21",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through sequencing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-22",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through predicting",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-23",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through asking and answering questions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-24",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through describing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-25",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through explaining",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-26",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through sharing their thoughts, feelings and ideas with different audiences",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-27",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Language and thinking through taking part/contributing to group oral language activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-28",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "An extended vocabulary through listening and responding to adults and peers",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-29",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "An extended vocabulary through an immersion in the language of books, both fiction and non-fiction",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-30",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "An extended vocabulary through focused experiences to introduce or generate vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-31",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Express themselves with increasing clarity and confidence, using a growing vocabulary and more complex sentence structure",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-32",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Understand and use social conventions in conversations and pupil initiated interactions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-33",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Initiate and sustain conversations with adults and peers in the classroom",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-34",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Retell stories, events or personal experiences in sequence with reasonable detail",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-35",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Answer questions to give information and demonstrate understanding",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-36",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Ask questions to find information or seek an explanation",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-37",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Offer reasons to support opinions given",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-38",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Listen with increasing attentiveness and for longer periods of time",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-39",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Talking and listening",
+   "text": "Listen to and carry out increasingly complex instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-40",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Read with some independence",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-41",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Read a range of texts including electronic texts and those composed by themselves and others",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-42",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Sequence stories in reasonable detail using appropriate language",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-43",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Use word structure to develop reading",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-44",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Develop auditory discrimination and memory",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-45",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Develop visual discrimination and memory",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-46",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Share a range of books with adults/other pupils",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-47",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Know how to handle and care for books",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-48",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Understand and use some language associated with books",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-49",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Select and use books for specific purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-50",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Develop concepts of print",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-51",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Listen to a range of stories, poems and non-fiction texts read to them by adults/other pupils",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-52",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Understand that words are made up of sounds and syllables and that sounds are represented by letters (phoneme/grapheme awareness)",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-53",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Recognise different types of text and identify specific features of some genres",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-54",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Read and follow simple instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-55",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Use a range of reading cues with increasing independence and begin to self-correct",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-56",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Read on sight, some words in a range of meaningful contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-57",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Begin to read with expression in response to print variations and punctuation",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-58",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Use extended vocabulary when discussing text, re-telling stories or in their emergent writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-59",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Make links between personal experience and the text",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-60",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Make and give reasons for predictions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-61",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Understand the purpose of and use environmental print",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-62",
+   "subject": "reading",
+   "stage": "Foundation Stage",
+   "strand": "Reading",
+   "text": "Browse and choose books for a specific purpose",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-63",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Distinguish between drawing and writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-64",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Talk about the ideas represented in their drawings",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-65",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Understand that writing is a means of communication and can be used for different purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-66",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Share their writing with others",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-67",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "See themselves and the teacher as ‘writers’",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-68",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Observe the teacher modelling specific writing strategies",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-69",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Use ICT to present and communicate their ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-70",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Write without prompting and make decisions about how and what they will write",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-71",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Use rhymes, poems and patterned stories as models for structuring their own writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-72",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Write in a range of genres with teacher guidance",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-73",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Begin to problem-solve how to write using sound-symbol correspondence as the first strategy",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-74",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Begin to show evidence of sequence in recount and instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-75",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Use a wide range of vocabulary in their writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-76",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Begin to demarcate sentences",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-77",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Begin to use capital letters for the pronoun ‘I’, for names and at the start of a sentence",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-LL-78",
+   "subject": "writing",
+   "stage": "Foundation Stage",
+   "strand": "Writing",
+   "text": "Show increased control over formation of lower and upper-case letters, size and spacing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-01",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Count a variety of objects",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-02",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Develop an understanding of one-to-one correspondence and come to appreciate that the size of a set is given by the last number in the count",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-03",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Investigate different ways of making sets for a given number within 5/10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-04",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Match numerals to sets",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-05",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Order numerals and sets within 5/10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-06",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Develop an understanding of conservation of number within 5/10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-07",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Understand in counting activities that ‘none’ is represented by zero",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-08",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Explore ordinal number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-09",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Explore the number that comes after, before, between a given number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-10",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Carry out simple mental calculations",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-11",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Number",
+   "text": "Extend, when appropriate, understanding of number beyond 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-12",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Count in the context of number rhymes, jingles and stories",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-13",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Count forwards in ones within 5/10 from different starting points",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-14",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Count backwards in ones within 5/10 from different starting points",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-15",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Recognise numerals up to 5/10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-16",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "State, without counting, quantities within 5",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-17",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Make a sensible guess of quantities within 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-18",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Explore numbers relevant to their every day lives",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-19",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Extend, when appropriate, counting in ones and recognition of numbers beyond 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-20",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Counting and Number Recognition",
+   "text": "Extend activities to include counting in 2s, 5s and 10s",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-21",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Use money in various contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-22",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Talk about things that they want to spend money on",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-23",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Understand the need to pay for goods",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-24",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Become familiar with coins in everyday use",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-25",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Talk about different ways we can pay for goods",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-26",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Understanding Money",
+   "text": "Use their number skills in shopping activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-27",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Compare two objects of different length/weight/capacity/area; understand and use the language of comparison",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-28",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Order three objects of different length, weight, capacity, area; talk about the ordering using appropriate language",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-29",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Find an object of similar length, weight, capacity, area; talk about their findings in terms of ‘just about the same’ length, weight, capacity, area",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-30",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Begin to explore the notion of conservation of length, weight, capacity in practical situations; engage in discussion about their observations",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-31",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Choose and use, with guidance, non-standard units to measure length/capacity/weight; talk about their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-32",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Sequence two or three familiar events",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-33",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Talk about significant times on the clock",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-34",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Compare two intervals of time; talk about their observations in terms of took longer/shorter time",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-35",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Explore time patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-36",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Measures",
+   "text": "Choose and use, with guidance, non-standard units to measure time; talk about their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-37",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Explore and talk about shapes in the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-38",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Build and make models with 3D shapes; create pictures and patterns with 2D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-39",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Investigate and talk about the properties of shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-40",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Sort collections of shapes in several ways; describe the arrangements",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-41",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Describe and name common 3-D and 2-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-42",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Explore body space through different types of movement",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-43",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Explore movement through space during indoor and outdoor play activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-44",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Understand and use a range of positional words",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-45",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Explore movement using programmable devices",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-46",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Shape and space",
+   "text": "Follow/give directions from/to a partner for simple movements",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-47",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Explore freely properties of a range of materials and one/two/three property collections; respond to questions about the arrangements",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-48",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Sort collections of random materials",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-49",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Sort for one criterion using one-property materials; talk about the arrangement",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-50",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Sort for one criterion using two-property collections; re-sort for the second criterion; explain their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-51",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Sort for one criterion using three/four-property collections; find the various possibilities; explain their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-52",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Sorting",
+   "text": "Partition sets into subsets in preparation for exploring components of number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-53",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Investigate and talk about pattern in the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-54",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Copy a simple pattern",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-55",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Continue a simple pattern",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-56",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Create patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-57",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Explore pattern in number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-58",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Discover the components of numbers within 5/10 by investigating different ways of partitioning sets into subsets practically; talk abut the outcomes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-59",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Understand the concept of addition by combining sets of objects to find ‘how many’",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-60",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Match objects in real contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-61",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Compare sets by matching objects/counting objects to understand the terms ‘more than’ less than’ ‘the same’",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-62",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Investigate the relationship between addition and subtraction in practical situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-63",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Use appropriate mathematical language and symbols",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-64",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Sort and re-sort materials, recording the outcomes in a variety of ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-65",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Talk about data represented in simple block graphs, tables and diagrams",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-66",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Understand the conservation of number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-67",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Count forwards and backwards from different starting points",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-68",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Recognise numbers to at least 20",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-69",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Carry out mental calculations such as 1 more/less than up to 20, doubles up to 10 and mentally add and subtract within 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-70",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Understand that ‘teen’ numbers are made up of 10 plus another number",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-71",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Begin to measure using non-standard units",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-72",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Talk about the properties of 3-D and 2-D shapes using appropriate mathematical language",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-MN-73",
+   "subject": "maths",
+   "stage": "Foundation Stage",
+   "strand": "Patterns and relationships",
+   "text": "Be involved in solving practical problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-01",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Observe and respond to things seen, handled, remembered and imagined",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-02",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Investigate and talk about colours, lines, shapes, textures and patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-03",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Look at, and respond to a piece of work by artists, designers, illustrators or craft workers",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-04",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Explore and use a wide range of materials and processes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-05",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Create and develop ideas using colours, lines, shapes, textures and patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-06",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Talk about own and other pupils work, and how the work was made",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-07",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Use senses to explore real things, developing the capacity for focusing attention to detail",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-08",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Use direct experiences, memory and imagination to observe and respond to the world",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-09",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Begin to use visual language to describe what has been examined and observed",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-10",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Begin to appreciate the visual qualities in the natural and made environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-11",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Value own and other pupils’ work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-12",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Talk about the processes involved in creating own work",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-13",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Look at, explore and talk with some confidence about works of art, craft and design",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-14",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Explore and discover qualities of various materials in order to make choices and to create their own unique pictures and structures",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-15",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Art and design",
+   "text": "Begin to develop a range of skills using materials, tools and processes (drawing, painting, printmaking, textiles, malleable materials and three dimensional construction)",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-16",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Work creatively with sound",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-17",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Sing and perform with simple instruments",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-18",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Listen and respond to own and others’ music-making",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-19",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Be aware of and perform a steady beat",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-20",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Distinguish between loud/quiet sounds, high/low sounds, long/short sounds, fast/slow music",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-21",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Listen to and repeat simple rhythms",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-22",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Make music",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-23",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Watch and respond to start/stop signals",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-24",
+   "subject": "music",
+   "stage": "Foundation Stage",
+   "strand": "Music",
+   "text": "Value own and others’ contributions in the team aspect of music making and performing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-25",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Express thoughts ideas and feelings",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-26",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Develop their creativity through imaginative play",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-27",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Engage in dramatic play to extend the learning",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-28",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Take part in a range of drama games and strategies",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-29",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Co-operate during role play, negotiate roles, agree rules and act out scenarios",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-30",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Express thoughts, ideas, feelings and imagination with confidence in a range of dramatic contexts using verbal and non-verbal language",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-A-31",
+   "subject": "art",
+   "stage": "Foundation Stage",
+   "strand": "Drama",
+   "text": "Adopt and sustain a role",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-01",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Show curiosity about the living things, places, objects and materials in the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-02",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Identify similarities and differences between living things, places, objects and materials",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-03",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand that some things change over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-04",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand that different materials behave in different ways, have different properties and can be used for different purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-05",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand that some materials change if kept in different conditions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-06",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand that materials can be joined/assembled in different ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-07",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Be aware of the local natural and built environment and their place in it",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-08",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Know some of the jobs that are carried out by different people in the local community",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-09",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Be able to sequence familiar events",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-10",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Be aware of different lifestyles",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-11",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand the need to respect and care for themselves, other people, plants, animals and the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-12",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Understand and use positional and directional language, as well as simple maps and drawings",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-WAU-13",
+   "subject": "science",
+   "stage": "Foundation Stage",
+   "strand": "How can we make change happen?",
+   "text": "Be aware of everyday uses of technological tools and know how to use some of these safely",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-01",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Personal understanding and health",
+   "text": "Themselves and their personal attributes",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-02",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Personal understanding and health",
+   "text": "Their own and others’ feelings and emotions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-03",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Personal understanding and health",
+   "text": "Their dispositions and attitudes to learning",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-04",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Personal understanding and health",
+   "text": "The importance of keeping healthy and how to keep safe in familiar and unfamiliar environments",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-05",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Their relationships with family and friends",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-06",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Their responsibilities for self and others",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-07",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "How to respond appropriately in conflict situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-08",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Similarities and differences between groups of people",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-09",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Learning to live as a member of a community",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-10",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Express a senses of self awareness",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-11",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Show some self control and express their own feelings and emotions appropriately",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-12",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Show a positive attitude to learning",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-13",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Adopt healthy and hygienic routines and understand how to keep safe",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-14",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Form good relationships with adults and other pupils",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-15",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Show independence and know when to seek help",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-16",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Show respect when working and playing together and recognise the need for rules",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-17",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Recognise similarities and differences in families and the wider community",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDMU-18",
+   "subject": "pshe",
+   "stage": "Foundation Stage",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Be familiar with the interdependent nature of the class/school community",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-01",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Learn, understand and develop the core skills of running, jumping and throwing in a co-operative context, through activities and physical challenges",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-02",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Dance",
+   "text": "Respond to a variety of stimuli and use body movements to communicate ideas and express feelings",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-03",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Games",
+   "text": "Develop games skills through a range of activities and using a variety of equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-04",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Gymnastics",
+   "text": "Explore, create, practise and improve body management skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-05",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Physical development and movement",
+   "text": "Listen to and follow simple instructions/rules",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-06",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Physical development and movement",
+   "text": "Take part in warm-up and cool-down activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-07",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Physical development and movement",
+   "text": "Experiment with different ways of moving and exploring personal and general space",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-08",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Physical development and movement",
+   "text": "Develop confidence, imagination and some understanding of safety through participating in a range of movement activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-09",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Physical development and movement",
+   "text": "Develop body awareness through varying body movements in relation to shape, levels, pathways (straight/curved), directions, speed",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-10",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Use a range of small equipment to develop skills of rolling, pushing, patting, throwing, catching, aiming, hitting, kicking and passing",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-11",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Play/create/modify simple games",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-12",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Listen and respond to a range of stimuli",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-13",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Explore, refine and improve simple movements",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-14",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Create, practise, improve and perform simple movement sequences which have a clear beginning, middle and end",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-15",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Use a range of movement vocabulary to discuss actions",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-16",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Observe, describe and copy what others have done",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-17",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Lift, carry, place and store equipment safely, with adult assistance where appropriate",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-18",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Move with control and co-ordination",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-19",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Move with confidence, imagination and safety",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-20",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Show an awareness of personal and general space",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-21",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Respond appropriately to instructions and to stimuli",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-22",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Travel, showing changes of speed, direction and level",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-23",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Develop controlled movement, understanding positional language",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-24",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Create, remember and perform simple movement sequences",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-25",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Use a range of small and large equipment appropriately",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-26",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Handle small tools, objects, construction and malleable materials safely and with increasing control",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-27",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Use appropriate language to talk about ideas, feelings and movements of themselves and others",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-28",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Begin to understand the importance of warm-up and cool-down activities before and after exercise",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-29",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Begin to understand the importance of physical activity for good health and the reasons that it is important to dress appropriately for physical activity",
+   "statutory": true
+  },
+  {
+   "code": "NI-FS-PDM-30",
+   "subject": "pe",
+   "stage": "Foundation Stage",
+   "strand": "Athletics",
+   "text": "Be aware of the effects of exercise on their bodies",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-01",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Participate in talking and listening in every area of learning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-02",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Listen to, respond to and explore stories, poems, songs, drama, and media texts through the use of traditional and digital resources and recreate parts of them in a range of expressive activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-03",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Listen to, interpret and retell, with some supporting detail, a range of oral and written texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-04",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Tell their own stories based on personal experiences and imagination",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-05",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Listen to and respond to guidance and instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-06",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Take turns at talking and listening in group and paired activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-07",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Take part in a range of drama activities to support activity based learning across the curriculum",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-08",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Express thoughts, feelings and opinions in response to personal experiences, imaginary situations, literature, media and curricular topics and activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-09",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Present ideas and information with some structure and sequence",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-10",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Think about what they say and how they say it",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-11",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Speak audibly and clearly, using appropriate quality of speech and voice",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-12",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Devise and ask questions to find information in social situations and across the curriculum",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-13",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Read aloud from a variety of sources, including their own work, inflecting appropriately to emphasise meaning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-14",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Talking and listening",
+   "text": "Recognise and talk about features of spoken language, showing phonological awareness",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-15",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Participate in modelled, shared, paired and guided reading activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-16",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Read, and be read to from a wide selection of poetry and prose",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-17",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Read with some independence for enjoyment and information",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-18",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Read, explore, understand and make use of a range of traditional and digital texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-19",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Re-tell, re-read and act out a range of texts, representing ideas through drama, pictures, diagrams and ICT",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-20",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Begin to locate, select and use texts for specific purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-21",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Research and manage information relevant to specific purposes, using traditional and digital sources, and present their findings in a variety of ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-22",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Use a range of comprehension skills, both oral and written, to interpret and discuss texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-23",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Explore and begin to understand how texts are structured in a range of genres",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-24",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Explore and interpret a range of visual texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-25",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Express opinions and give reasons based on what they have read",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-26",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Begin to use evidence from text to support their views",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-27",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Read and share their own books of stories and poems including the use of digital resources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-28",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Build up a sight vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-29",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Use a range of strategies to identify unfamiliar words",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-30",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Talk with the teacher about ways in which language is written down, identifying phrases, words, patterns or letters and other features of written language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-31",
+   "subject": "reading",
+   "stage": "Key Stage 1",
+   "strand": "Reading",
+   "text": "Recognise and notice how words are constructed and spelt",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-32",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Participate in modelled, shared, guided and independent writing, including composing on-screen",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-33",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Understand and use a range of vocabulary by investigating and experimenting with language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-34",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Talk about and plan what they are going to write",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-35",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Begin to check their work in relation to specific criteria",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-36",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Write without prompting, making their own decisions about form and content",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-37",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Write for a variety of purposes and audiences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-38",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Express thoughts, feelings and opinions in imaginative and factual writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-39",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Organise, structure and present ideas and information using traditional and digital means",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-40",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Understand some of the differences between spoken and written language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-41",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Use a variety of skills to spell words in their writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-42",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Spell correctly a range of familiar, important and regularly occurring words",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-43",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Develop increasing competence in the use of grammar and punctuation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-LL-44",
+   "subject": "writing",
+   "stage": "Key Stage 1",
+   "strand": "Writing",
+   "text": "Use a legible style of handwriting",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-01",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Select the materials and mathematics appropriate for a task",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-02",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Develop different approaches to problem solving",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-03",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Begin to organise their own work and work systematically",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-04",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Communicating Mathematically",
+   "text": "Understand mathematical language and be able to use it to talk about their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-05",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Communicating Mathematically",
+   "text": "Represent work in a clear and organised way, using symbols where appropriate",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-06",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Mathematical Reasoning",
+   "text": "Recognise simple patterns and relationships and make predictions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-07",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Mathematical Reasoning",
+   "text": "Ask and respond to open-ended questions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-08",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Mathematical Reasoning",
+   "text": "Explain their way of working",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-09",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Mathematical Reasoning",
+   "text": "Know ways to check their own work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-10",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Count, read, write and order whole numbers, initially to 10, progressing to at least 1,000",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-11",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Understand the empty set and the conservation of number",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-12",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Understand that the place of the digit indicates its value",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-13",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Make a sensible estimate of a small number of objects and begin to approximate to the nearest 10 or 100",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-14",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Recognise and use simple everyday fractions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-15",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Copy, continue and devise repeating patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-16",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Explore patterns in number tables",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-17",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Understand the commutative property of addition and the relationship between addition and subtraction",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-18",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Understand the use of a symbol to stand for an unknown number",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-19",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Understand and use simple function machines",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-20",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Operations and their Applications",
+   "text": "Understand the operations of addition, subtraction, multiplication and division (without remainders) and use them to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-21",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Operations and their Applications",
+   "text": "Know addition and subtraction facts to 20 and the majority of multiplication facts up to 10 x 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-22",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Operations and their Applications",
+   "text": "Develop strategies for adding and subtracting mentally up to the addition of two two-digit numbers within 100",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-23",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Money",
+   "text": "Recognise coins and use them in simple contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-24",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Money",
+   "text": "Add and subtract money up to £10, use the conventional way of recording money, and use these skills to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-25",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Money",
+   "text": "Talk about the value of money and ways in which it could be spent, saved and kept safe",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-26",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Money",
+   "text": "Talk about what money is and alternatives for paying",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-27",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Money",
+   "text": "Decide how to spend money",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-28",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Understand and use the language associated with length, ‘weight’, capacity, area and time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-29",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Use non-standard units to measure and recognise the need for standard units",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-30",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Know and use the most commonly used units to measure in purposeful contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-31",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Make estimates using arbitrary and standard units",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-32",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Choose and use simple measuring instruments, reading and interpreting them with reasonable accuracy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-33",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Sequence everyday events; know the days of the week, months of the year and seasons; explore calendar patterns",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-34",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Recognise times on the analogue clock and digital displays",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-35",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Measures",
+   "text": "Understand the conservation of measures",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-36",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Exploration of Shape",
+   "text": "Sort 2-D and 3-D shapes in different ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-37",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Exploration of Shape",
+   "text": "Make constructions, pictures and patterns using 2-D and 3-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-38",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Exploration of Shape",
+   "text": "Name and describe 2-D and 3-D shapes; recognise reflective symmetry",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-39",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Exploration of Shape",
+   "text": "Explore simple tessellation through practical activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-40",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Position, Movement and Direction",
+   "text": "Use prepositions to state position",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-41",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Position, Movement and Direction",
+   "text": "Understand angle as a measure of turn; understand and give instructions for turning through right angles",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-42",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Position, Movement and Direction",
+   "text": "Recognise right-angled corners in 2-D and 3-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-43",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Position, Movement and Direction",
+   "text": "Know the four points of the compass",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-44",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Position, Movement and Direction",
+   "text": "Use programmable devices to explore movement and direction",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-45",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Sort and classify objects for one or two criteria and represent results using Venn, Carroll and Tree diagrams",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-46",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Collect data, record and present it using real objects, drawings, tables, mapping diagrams, simple graphs and ICT software",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-47",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Discuss and interpret the data",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-48",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Extract information from a range of charts, diagrams and tables",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-MN-49",
+   "subject": "maths",
+   "stage": "Key Stage 1",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Enter and access information using a database",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-01",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Investigate and respond to direct sensory experience; including visual, verbal, spatial and tactile dimensions, memory and imagination",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-02",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Look at and talk about resource material to stimulate their own ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-03",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Enjoy and appreciate the work of artists and designers and craftworkers from their own and other cultures; use what has been viewed as a starting point for their own work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-04",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Explore the visual elements of colour, tone, line, shape, form, space, texture and pattern to express ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-05",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Talk about their own and others’ work and how it was made, use observations to identify difficulties and suggest modifications",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-06",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Art and design",
+   "text": "Experiment with a range of media, materials, tools and processes such as: drawing, painting, printmaking, malleable materials, textiles and three-dimensional construction",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-07",
+   "subject": "music",
+   "stage": "Key Stage 1",
+   "strand": "Music",
+   "text": "Work creatively with sound by investigating, experimenting, selecting and combining sounds to express feelings, ideas, mood and atmosphere",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-08",
+   "subject": "music",
+   "stage": "Key Stage 1",
+   "strand": "Music",
+   "text": "Sing and perform with simple instruments to develop vocal and manipulative control",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-09",
+   "subject": "music",
+   "stage": "Key Stage 1",
+   "strand": "Music",
+   "text": "Listen and respond to their own and others’ music-making, thinking and talking about sounds, effects and musical features in music that they create, perform or listen to",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-10",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Drama",
+   "text": "Develop their understanding of the world by engaging in a range of creative and imaginative role play situations by creating invented situations on their own and with others, and responding in role to the dramatic play of others and to the teacher in role",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-11",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Drama",
+   "text": "Explore a range of cultural and human issues in a safe environment by participating in dramatic activity and sharing ideas with others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-12",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Drama",
+   "text": "Develop a range of drama strategies including freeze frame, tableau and hot seating",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-A-13",
+   "subject": "art",
+   "stage": "Key Stage 1",
+   "strand": "Drama",
+   "text": "Develop dramatic skills appropriate to audience, context, purpose and task by using simple props to suggest character, and by using symbols and images to develop action and make meaning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-01",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Interdependence",
+   "text": "‘Me’ in the world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-02",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Interdependence",
+   "text": "How plants and animals rely on each other within the natural world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-03",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Interdependence",
+   "text": "Interdependence of people and the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-04",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Interdependence",
+   "text": "The effect of people on the natural environment over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-05",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Interdependence",
+   "text": "Interdependence of people, plants, animals and place",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-06",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Place",
+   "text": "How place influences plant and animal life",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-07",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Place",
+   "text": "Ways in which living things depend on and adapt to their environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-08",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Place",
+   "text": "Features of the immediate world and comparisons between places",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-09",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Place",
+   "text": "Change over time in local places",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-10",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Place",
+   "text": "Positive and negative effects of people on places",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-11",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Movement and Energy",
+   "text": "Sources of energy in the world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-12",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Movement and Energy",
+   "text": "How and why people and animals move",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-13",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Movement and Energy",
+   "text": "Changes in movement and energy over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-14",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Change over Time",
+   "text": "Ways in which change occurs in the natural world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-15",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Change over Time",
+   "text": "How people and places have changed over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-WAU-16",
+   "subject": "science",
+   "stage": "Key Stage 1",
+   "strand": "Change over Time",
+   "text": "Positive change and how we have a responsibility to make an active contribution",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-01",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Personal understanding and health",
+   "text": "Their self esteem and self confidence",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-02",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Personal understanding and health",
+   "text": "Their own and others’ feelings and emotions and how their actions affect others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-03",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Personal understanding and health",
+   "text": "Positive attitudes to learning and achievement",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-04",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Personal understanding and health",
+   "text": "Strategies and skills for keeping themselves healthy and safe",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-05",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Initiating and developing mutually satisfying relationships",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-06",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Responsibility and respect, honesty and fairness",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-07",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Constructive approaches to conflict",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-08",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Similarities and differences between people",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PDMU-09",
+   "subject": "pshe",
+   "stage": "Key Stage 1",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Developing themselves as members of a community",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-01",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Athletics",
+   "text": "Participate in fun activities and physical challenges enabling them to begin to learn, understand and develop the core skills of running, jumping and throwing individually and in a co-operative context, using a variety of equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-02",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Athletics",
+   "text": "Practise simple running techniques in a variety of fun activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-03",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Athletics",
+   "text": "Practise jumping and throwing activities, initially from a stationary position progressing to a controlled run-up",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-04",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Athletics",
+   "text": "Measure performance in simple athletic activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-05",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Use different parts of the body to explore personal and general space and to move using simple actions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-06",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Listen to, and move in response to, different stimuli and accompaniments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-07",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Move in a controlled manner, at different speeds and in different directions, using different levels in space, (high, low), and different strengths (heavy, light)",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-08",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Perform simple steps and movements to given rhythms and musical phrases",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-09",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Create, practise, remember and perform simple movement sequences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-10",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Dance",
+   "text": "Develop their movements progressively individually and in pairs",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-11",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Games",
+   "text": "Practise and develop the skills of handling, hitting and kicking through a range of activities and using a variety of equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-12",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Games",
+   "text": "Develop the skills relevant to games, including running, stopping, jumping and skipping",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-13",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Games",
+   "text": "Make use of space to outwit an opponent",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-14",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Games",
+   "text": "Take part in simple games involving individual and co-operative play",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-15",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Gymnastics",
+   "text": "Explore a range of movement skills, including travelling, jumping and landing, rolling, climbing, transferring weight, balancing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-16",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Gymnastics",
+   "text": "Explore, practise and improve body management skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-17",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Gymnastics",
+   "text": "Form simple sequences by linking movements",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-18",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Gymnastics",
+   "text": "Progress from working individually to working in pairs",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS1-PE-19",
+   "subject": "pe",
+   "stage": "Key Stage 1",
+   "strand": "Gymnastics",
+   "text": "Evaluate their movements and those of others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-01",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Listen and respond to a range of fiction, poetry, drama and media texts through the use of traditional and digital resources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-02",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Tell, re-tell and interpret stories based on memories, personal experiences, literature, imagination and the content of the curriculum",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-03",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Participate in group and class discussions for a variety of curricular purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-04",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Know, understand and use the conventions of group discussion",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-05",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Share, respond to and evaluate ideas, arguments and points of view and use evidence or reason to justify opinions, actions or proposals",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-06",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Formulate, give and respond to guidance, directions and instructions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-07",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Participate in a range of drama activities across the curriculum",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-08",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Improvise a scene based on experience, imagination, literature, media and/or curricular topics",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-09",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Describe and talk about real experiences and imaginary situations and about people, places, events and artefacts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-10",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Prepare and give a short oral presentation to a familiar group, showing an awareness of audience and including the use of multimedia presentations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-11",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Identify and ask appropriate questions to seek information, views and feelings",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-12",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Talk with people in a variety of formal and informal situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-13",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Use appropriate quality of speech and voice, speaking audibly and varying register, according to the purpose and audience",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-14",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Read aloud, inflecting appropriately, to express thoughts and feelings and emphasise the meaning of what they have read",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-15",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Talking and listening",
+   "text": "Recognise and discuss features of spoken language, including formal and informal language, dialect and colloquial speech",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-16",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Participate in modelled, shared, paired and guided reading experiences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-17",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Read, explore, understand and make use of a wide range of traditional and digital texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-18",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Engage in sustained, independent and silent reading for enjoyment and information",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-19",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Extend the range of their reading and develop their own preferences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-20",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Use traditional and digital sources to locate, select, evaluate and communicate information relevant for a particular task",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-21",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Represent their understanding of texts in a range of ways, including visual, oral, dramatic and digital",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-22",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Consider, interpret and discuss texts, exploring the ways in which language can be manipulated in order to affect the reader or engage attention",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-23",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Begin to be aware of how different media present information, ideas and events in different ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-24",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Justify their responses logically, by inference, deduction and/or reference to evidence within the text",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-25",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Reconsider their initial response to texts in the light of insight and information which emerge subsequently from their reading",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-26",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Read aloud to the class or teacher from prepared texts, including those composed by themselves, using inflection to assist meaning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-27",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Use a range of cross-checking strategies to read unfamiliar words in texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-28",
+   "subject": "reading",
+   "stage": "Key Stage 2",
+   "strand": "Reading",
+   "text": "Use a variety of reading skills for different reading purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-29",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Participate in modelled, shared, guided and independent writing, including composing on-screen",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-30",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Discuss various features of layout in texts and apply these, as appropriate, within their own writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-31",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Experiment with rhymes, rhythms, verse structure and all kinds of word play and dialect",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-32",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Write for a variety of purposes and audiences, selecting, planning and using appropriate style and form",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-33",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Use the skills of planning, revising and redrafting to improve their writing, including that which they have composed digitally",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-34",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Express thoughts, feelings and opinions in imaginative and factual writing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-35",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Use a variety of stylistic features to create mood and effect",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-36",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Begin to formulate their own personal style",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-37",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Create, organise, refine and present ideas using traditional and digital means, combining text, sound or graphics",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-38",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Understand the differences between spoken and written language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-39",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Use a variety of skills to spell words correctly",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-40",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Develop increasing competence in the use of grammar and punctuation to create clarity of meaning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-LL-41",
+   "subject": "writing",
+   "stage": "Key Stage 2",
+   "strand": "Writing",
+   "text": "Develop a swift and legible style of handwriting",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-01",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Take increasing responsibility for selecting and using the materials and the mathematics required for their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-02",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Identify and obtain the information required for a task, suggesting appropriate sources to find the information",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-03",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Plan and organise their work, learning to work systematically",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-04",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Making and Monitoring Decisions",
+   "text": "Develop a range of strategies for problem solving, looking for ways to overcome difficulties",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-05",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Communicating Mathematically",
+   "text": "Understand mathematical language and use it to discuss their work and explain their thinking",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-06",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Communicating Mathematically",
+   "text": "Compare their ideas and methods of working with others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-07",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Communicating Mathematically",
+   "text": "Interpret situations mathematically using appropriate symbols or diagrams",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-08",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Communicating Mathematically",
+   "text": "Present information and results clearly",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-09",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Mathematical Reasoning",
+   "text": "Recognise general patterns and relationships and make predictions about them",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-10",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Mathematical Reasoning",
+   "text": "Ask and respond to open-ended questions and explain their thinking",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-11",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Mathematical Reasoning",
+   "text": "Understand and make general statements",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-12",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Mathematical Reasoning",
+   "text": "Check results and consider whether they are reasonable",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-13",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Count, read, write and order whole numbers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-14",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Develop an understanding of place value up to two decimal places; use this to multiply and divide numbers by 10 and 100",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-15",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Estimate and approximate to gain an indication of the size of a solution to a calculation or problem",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-16",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Understand and use vulgar fractions, decimal fractions and percentages and explore the relationships between them",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-17",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Understanding Number and Number Notation",
+   "text": "Understand and use negative numbers in context",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-18",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Explore and predict patterns and sequences of whole numbers; follow and devise rules for generating sequences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-19",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Understand and use multiples and factors and the terms prime, square and cube; appreciate inverse operations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-20",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Interpret, generalise and use simple relationships expressed in numerical, spatial and practical situations; understand and use simple function machines",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-21",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Patterns, Relationships and Sequences in Number",
+   "text": "Understand that a letter can stand for an unknown number",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-22",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Operations and their Applications",
+   "text": "Develop strategies to add and subtract mentally",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-23",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Operations and their Applications",
+   "text": "Know the multiplication facts up to 10 x 10",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-24",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Operations and their Applications",
+   "text": "Engage in a range of activities to develop understanding of the four operations of number; appreciate the use of brackets; add and subtract with up to two decimal places; multiply and divide decimals by whole numbers; use these operations to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-25",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Money",
+   "text": "Use the four operations to solve problems involving money",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-26",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Money",
+   "text": "Discuss the value of money, how to keep money safe, ways in which goods can be paid for and the need for budgeting",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-27",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Money",
+   "text": "Be able to plan and think ahead in terms of saving and spending money; prioritise spending with a limited supply of money; understand how to access best buys",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-28",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Money",
+   "text": "Discuss foreign currency including the Euro",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-29",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Develop skills in estimation of length, ‘weight’, volume/capacity, time, area and temperature",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-30",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Appreciate important ideas about measurement, including the continuous nature of measurement and the need for appropriate accuracy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-31",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Understand the relationship between units and convert one metric unit to another; use the four operations to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-32",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Calculate perimeter and the areas and volumes of simple shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-33",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Understand and use scale in the context of simple maps and drawings",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-34",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Measures",
+   "text": "Recognise times on the analogue and digital clocks and understand the relationship between the 12 and 24-hour clocks; use timetables",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-35",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Exploration of Shape",
+   "text": "Construct a range of regular and irregular 2-D shapes; classify these through examination of angles and sides; recognise line and rotational symmetry; reflect shapes in a line; explore tessellations; name and describe common 2-D shapes; begin to understand congruence in 2-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-36",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Exploration of Shape",
+   "text": "Construct 3-D shapes; investigate the number of faces, edges and vertices on these shapes; name and describe common 3-D shapes; explore the relationship between 2-D and 3-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-37",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Position, Movement and Direction",
+   "text": "Understand the notion of angle in the context of turning; recognise right angles; understand clockwise and anti-clockwise; know the eight points of the compass; use logo to understand movement and turning; be introduced to a programming language and use it to create pictures and patterns and to generate shapes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-38",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Position, Movement and Direction",
+   "text": "Develop language associated with line and angle; recognise properties of acute, obtuse and reflex angles; investigate angles in triangles and quadrilaterals; measure and draw angles up to 360°",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-39",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Position, Movement and Direction",
+   "text": "Use co-ordinates to plot and draw shapes in the first quadrant",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-40",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Collect, classify, record and present data drawn from a range of meaningful situations, using graphs, tables, diagrams and ICT software",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-41",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Explain their work orally and/or through writing and draw conclusions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-42",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Interpret a wide range of tables, lists, graphs and diagrams; create and interpret frequency tables, including those for grouped data",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-43",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Design and use a data collection sheet; interpret the results; enter information in a database or spreadsheet and interrogate and interpret the results",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-44",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Collecting, Representing and Interpreting Data",
+   "text": "Understand, calculate and use the mean and range of a set of discrete data",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-45",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Introduction to Probability",
+   "text": "Become familiar with and use the language of probability",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-46",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Introduction to Probability",
+   "text": "Understand possible outcomes of simple random events; understand that there is a degree of uncertainty about the outcome of some events, while others are certain or impossible",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-MN-47",
+   "subject": "maths",
+   "stage": "Key Stage 2",
+   "strand": "Introduction to Probability",
+   "text": "Place events in order of ‘likelihood’; understand and use the idea of ‘evens’ and know whether events are more or less likely than this",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-01",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Engage with observing, investigating, and responding to first hand experiences, memory and imagination",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-02",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Collect, examine and select resource material to use in the development of ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-03",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Look at and talk about the work of artists, designers and craftsworkers from their own and other cultures; appreciate methods used in the resource materials and use their appreciation to stimulate personal ideas and engage with informed art making",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-04",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Develop their understanding of the visual elements of colour, tone, line, shape, form, space, texture and pattern to communicate their ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-05",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Evaluate their own and others’ work and how it was made, explain and share their ideas discuss difficulties and review and modify work to find solutions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-06",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Art and design",
+   "text": "Use a range of media, materials, tools and processes such as: drawing, painting, printmaking, malleable materials, textiles and three-dimensional construction, selecting which is appropriate in order to realise personal ideas and intentions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-07",
+   "subject": "music",
+   "stage": "Key Stage 2",
+   "strand": "Music",
+   "text": "Work creatively with sound by creating musical stories, pictures, patterns, conversations, accompaniments and by investigating ways of preserving the music they have created",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-08",
+   "subject": "music",
+   "stage": "Key Stage 2",
+   "strand": "Music",
+   "text": "Sing and perform with simple instruments from memory, by ear or from notation to develop vocal and instrumental skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-09",
+   "subject": "music",
+   "stage": "Key Stage 2",
+   "strand": "Music",
+   "text": "Listen and respond to their own and others’ music-making, thinking about, talking about and discussing a variety of characteristics within music that they create, perform or listen to",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-10",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Drama",
+   "text": "Develop their understanding of the world by engaging in a range of creative and imaginative role play situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-11",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Drama",
+   "text": "Explore a range of cultural and human issues in a safe environment by using drama to begin to explore their own and others’ feeling about issues, and by negotiating situations both in and out of role",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-12",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Drama",
+   "text": "Develop a range of drama strategies including freeze frame, tableau, hot seating, thought tracking and conscience",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-A-13",
+   "subject": "art",
+   "stage": "Key Stage 2",
+   "strand": "Drama",
+   "text": "Develop dramatic skills appropriate to audience, context, purpose and task by exploring voice, movement, gesture and facial expression through basic exploration of a specific role, and by structuring dramatic activity to make meaning clear for a chosen audience",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-01",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Interdependence",
+   "text": "How they and others interact in the world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-02",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Interdependence",
+   "text": "How living things rely on each other within the natural world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-03",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Interdependence",
+   "text": "Interdependence of people and the environment and how this has been accelerated over time by advances in transport and communications",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-04",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Interdependence",
+   "text": "The effect of people on the natural and built environment over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-05",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "How place influences the nature of life",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-06",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "Ways in which people, plants and animals depend on the features and materials in places and how they adapt to their environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-07",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "Features of, and variations in places, including physical, human, climatic, vegetation and animal life",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-08",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "Our place in the universe",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-09",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "Change over time in places",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-10",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Place",
+   "text": "Positive and negative effects of natural and human events upon place over time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-11",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Movement and Energy",
+   "text": "The causes and effect of energy, forces and movement",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-12",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Movement and Energy",
+   "text": "Causes that effect the movement of people and animals",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-13",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Movement and Energy",
+   "text": "How movement can be accelerated by human and natural events such as wars, earthquakes, famine or floods",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-14",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Movement and Energy",
+   "text": "Positive and negative consequences of movement and its impact on people, places and interdependence",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-15",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Change over Time",
+   "text": "How change is a feature of the human and natural world and may have consequences for our lives and the world around us",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-16",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Change over Time",
+   "text": "Ways in which change occurs over both short and long periods of time in the physical and natural world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-WAU-17",
+   "subject": "science",
+   "stage": "Key Stage 2",
+   "strand": "Change over Time",
+   "text": "The effects of positive and negative changes globally and how we contribute to some of these changes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-01",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Personal understanding and health",
+   "text": "Their self esteem, self confidence and how they develop as individuals",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-02",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Personal understanding and health",
+   "text": "Their management of a range of feelings and emotions and the feelings and emotions of others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-03",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Personal understanding and health",
+   "text": "Effective learning strategies",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-04",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Personal understanding and health",
+   "text": "How to sustain their health, growth and well being and coping safely and efficiently with their environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-05",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Initiating, developing and sustaining mutually satisfying relationships",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-06",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Human rights and social responsibility",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-07",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Causes of conflict and appropriate responses",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-08",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Valuing and celebrating cultural difference and diversity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PDMU-09",
+   "subject": "pshe",
+   "stage": "Key Stage 2",
+   "strand": "Mutual understanding in the local and wider community",
+   "text": "Playing an active and meaningful part in the life of the community and being concerned about the wider environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-01",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Participate in activities and physical challenges to learn, understand and continue to develop the core skills of running, jumping and throwing in a co-operative and competitive context using a variety of equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-02",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Progress from simple running, jumping and throwing activities towards becoming involved in more difficult personal challenges and through them, improving performance",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-03",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Practise running over short and long distances",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-04",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Practise jumping for height and distance",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-05",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Practise throwing activities for accuracy and distance from a stationary position to a controlled run-up",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-06",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Athletics",
+   "text": "Record and analyse personal performance in a variety of ways",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-07",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Progress from using simple movements and gestures, towards developing these into a structured, sequenced and co-ordinated set of movements using variables such as space, direction and speed",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-08",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Develop their movements progressively individually; in pairs; in trios; small groups; and larger groups",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-09",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Develop more effective use of space levels, directions, speed and strength",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-10",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Move with increased control, co-ordination and poise, using a variety of actions and gestures which communicate ideas and feelings",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-11",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Create, practise and perform movement sequences, using a variety of stimuli and to an audience",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-12",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Structure dances with clear beginnings, middles and ends",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-13",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Dance",
+   "text": "Perform a selection of simple folk dances",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-14",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Games",
+   "text": "Progress from developing individual skills and partner activities and games to suitable small-sided, adapted and mini-games through both co-operative and then competitive play",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-15",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Games",
+   "text": "Develop control in running, jumping, changing speed, stopping and starting, with and without small equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-16",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Games",
+   "text": "Improve their skills of handling, hitting and kicking using a variety of equipment and progress from developing individual skills and partner activities and games to suitable small-sided adapted and mini games through both co-operative and then competitive play",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-17",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Games",
+   "text": "Develop an understanding of, and participate in, small-sided, adapted and mini games",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-18",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Gymnastics",
+   "text": "Extend their body management skills and improve the variety and quality of movement",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-19",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Gymnastics",
+   "text": "Progress from working individually to working in pairs, trios, small groups and whole groups",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-20",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Gymnastics",
+   "text": "Explore, practise and refine a range of movement skills, including travelling, flight, rolling, balancing, transferring weight, including weight on hands, twisting, turning and stretching",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-21",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Swimming",
+   "text": "Develop basic swimming and personal survival skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-22",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Swimming",
+   "text": "Understand the importance of personal hygiene in relation to pool use",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS2-PE-23",
+   "subject": "pe",
+   "stage": "Key Stage 2",
+   "strand": "Swimming",
+   "text": "Progress from using a swimming aid to developing their confidence and competence in being able to swim without the use of any aids using recognised swimming strokes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-01",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Engage, through language, with their peers and with fictional and real-life characters and situations, to explore their own emotions and develop creative potential",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-02",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Explore and respond to others’ emotions as encountered in literature, the media, moving image and peer discussion",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-03",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Use literature, drama, poetry or the moving image to explore others’ needs and rights",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-04",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Explore the power of a range of communication techniques to inform, entertain, influence and persuade",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-05",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Consider how meanings are changed when texts are adapted to different media",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-06",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Explore how different cultures and beliefs are reflected in a range of communication methods",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-07",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Investigate the importance of communication skills in life/work situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EN-08",
+   "subject": "writing",
+   "stage": "Key Stage 3",
+   "strand": "English with Media Education",
+   "text": "Education for Sustainable Development",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-01",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Handling Data",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-02",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Knowledge and understanding of personal finance issues; and skills to enable competent and responsible financial decision making",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-03",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "The application of mathematical skills to real life and work situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-04",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "The creative use of technology to enhance mathematical understanding",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-05",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "By demonstrating creative thinking in their approach to solving mathematical problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-06",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "By demonstrating increasing competence in mental mathematics skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-07",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "By demonstrating increasing competence in pencil and paper methods",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-08",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "By demonstrating increasing confidence in the use of mathematical language and notation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-09",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "By demonstrating practical skills using technology",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-10",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Investigate a personal and class lifestyle study of time",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-11",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Work collaboratively in problem solving, taking account of others’ viewpoints to reach consensus",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-12",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Demonstrate an ability and willingness to develop logical arguments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-13",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Critically examine the use and misuse of mathematics to justify/support particular attitudes/opinions in different media, and the interpretation of data",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-FC-14",
+   "subject": "maths",
+   "stage": "Key Stage 3",
+   "strand": "Mathematics with Financial Capability",
+   "text": "Examine the role of mathematics as a “key” to entry for future education, training and employment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-01",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Listening and responding in oral and written form, in the target language, to a range of stimuli and for a variety of purposes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-02",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Talking about experience, feelings and opinions using the target language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-03",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Developing an awareness of language and how it works, and by improving accuracy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-04",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Comparing linguistic features in first and target language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-05",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Reading and viewing a range of stimuli in the target language for key ideas, detail, enjoyment and engagement",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-06",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Writing in the target language to exchange information and ideas, establish and maintain contact",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-07",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Using a range of techniques, including performance and multi-media, to convey, present and exchange information innovatively in the target language and as a means of creative expression",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-08",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Using previously learnt language in unfamiliar contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-09",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Engaging with others including, where possible, partner schools",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-10",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Applying the language-specific skills and transferable skills acquired through second language learning to real-life situations locally, nationally and internationally",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-11",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Communicate an understanding of self",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-12",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Communicate an understanding of others",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-13",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Discover how second language learning can inspire an awareness of cultural similarities and differences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-14",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Explore social issues which relate to everyday lives",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-15",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Present an understanding of their own culture and of the culture associated with the language",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-16",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Develop an awareness of media and a knowledge of media resources in the target language country",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-17",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Investigate how the language-specific skills and learning skills developed through languages will enhance career options and increase mobility",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-LA-18",
+   "subject": "languages",
+   "stage": "Key Stage 3",
+   "strand": "Modern languages",
+   "text": "Consider local and global environmental issues",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-01",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Researching, gathering and interpreting information from direct experiences, observations, memory, imagination and a range of traditional and digital sources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-02",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Developing an appreciation of the work of artists, designers and craft workers from their own and other cultures, past and present",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-03",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Developing creative thinking skills and personal creative outcomes through investigating, realising, designing and making",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-04",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Drawing and graphic media",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-05",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Printmaking",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-06",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Textiles",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-07",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Ceramics",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-08",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "3-dimensional construction or prototyping",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-09",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Lens based and digital media",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-10",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Using the visual elements with understanding when engaging in art and design",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-11",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Evaluating and appreciating their own and others’ work through discussion and reflection",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-12",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Express themselves through Art and Design",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-13",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Work with other pupils to produce a creative response to group expressions of identity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-14",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Investigate and respond to works of art that inspire and relate to their lives and experiences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-15",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Make an informed and critical response to a social/environmental issue",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-16",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Explore the diversity of various cultures that are expressed through Art & Design",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-17",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Investigate and respond to the use of visual language, logos and catchphrases in advertising",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-AD-18",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Art and Design",
+   "text": "Develop awareness of employment opportunities within the creative industries in N. Ireland and beyond",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-01",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Compose music which expresses their own personal responses to themes and issues",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-02",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Reflect on the personal processes used in developing a composition",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-03",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Take account of health and safety issues when composing and performing",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-04",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Demonstrate a willingness to respond positively to criticism during music-making activities and to challenge own and others pre-conceived ideas about different types and styles of music by listening to unfamiliar music with open minds",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-05",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Explore the power of music to evoke mood and atmosphere and to influence behaviour",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-06",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Listen to and perform music from different periods styles, and cultural traditions and discuss how the elements of music are used within the different contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-07",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Develop awareness of employment opportunities in the music industry and the skills required",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-MU-08",
+   "subject": "music",
+   "stage": "Key Stage 3",
+   "strand": "Music",
+   "text": "Develop the ability to be discriminating consumers of music through making and responding to music",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-01",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Engage with a range of stimuli to develop critical and creative thinking skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-02",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Adopt a role",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-03",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Take part in improvisation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-04",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Devise scripts and use drama forms and strategies effectively to explore and present ideas",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-05",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Employ sign, symbol, metaphor and image",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-06",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Engage in movement and/or dance",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-07",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Experience live and recorded drama, and respond to a variety of texts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-08",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Begin to develop an appreciation of theatre styles, genres and vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-09",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Explore characterisation through use of masks, costume, props, puppets and electronic media",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-10",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Evaluate their own and others’ work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-11",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Express themselves emotionally and imaginatively through drama and improvisation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-12",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Explore ways in which uplifting/spiritual experiences can be conveyed through gesture, expression, movement, dance etc",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-13",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Explore how drama is used to educate about and resolve issues of social concern",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-14",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Explore how drama reflects and gives insight into a range of cultures",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-15",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Explore the effects of media and ICT",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-DR-16",
+   "subject": "art",
+   "stage": "Key Stage 3",
+   "strand": "Drama",
+   "text": "Investigate how skills developed through drama such as empathy, confidence, communication skills are vital to life/work situations and a range of careers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-01",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the past and its impact on our world today through an understanding of different perspectives and interpretations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-02",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the past and its impact on our world today through an understanding of cause and effect",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-03",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the past and its impact on our world today through an understanding of continuity and change",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-04",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the past and its impact on our world today through an understanding of progression and regression",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-05",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Develop the enquiry skills to undertake historical investigations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-06",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Develop critical thinking skills to evaluate a range of evidence and appreciate different interpretations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-07",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Develop creative thinking skills in their approach to solving problems and making decisions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-08",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Develop chronological awareness and the ability to make connections between historical periods, events and turning points",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-09",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Develop an ability to challenge stereotypical, biased or distorted viewpoints with appropriately sensitive, informed and balanced responses",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-10",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Learn about a broad and balanced range of historical periods",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-11",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Irish, British, European and global contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-12",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Explore how history has affected their personal identity, culture and lifestyle",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-13",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate how history has been selectively interpreted to create stereotypical perceptions and to justify views and actions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-14",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate individuals who are considered to have taken a significant moral stand and examine their motivation and legacy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-15",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the long and short term causes and consequences of the partition of Ireland and how it has influenced Northern Ireland today including key events and turning points",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-16",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the impact of significant events/ideas of the 20th century on the world",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-17",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Critically investigate and evaluate the power of the media in their representation of a significant historical event or individual",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-18",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate critical issues in history or historical figures who have behaved ethically or unethically",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-19",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate how the skills developed through history will be useful in a range of careers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HI-20",
+   "subject": "history",
+   "stage": "Key Stage 3",
+   "strand": "History",
+   "text": "Investigate the need to preserve history in the local and global environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-01",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop geographical skills to interpret spatial patterns including atlas and map-work skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-02",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop enquiry and fieldwork skills–questioning, planning, collecting, recording, presenting, analysing, interpreting information and drawing conclusions relating to a range of primary and secondary sources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-03",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop critical and creative thinking skills to solve geographical problems and make informed decisions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-04",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop a sense of place through the study of a range of local, national, European and global contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-05",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop a sense of place through the study of contrasting physical and human environments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-06",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop a sense of place through the study of issues of topical significance",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-07",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "In order to develop an understanding of physical processes of landscape development",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-08",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "In order to develop an understanding of the interrelationships between physical and human environments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-09",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "In order to develop an understanding of the dynamic nature of physical and human environments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-10",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "In order to develop an understanding of the ways in which places are interdependent",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-11",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "In order to develop an understanding of the need for social, economic and environmental change to be sustainable",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-12",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop a sense of place and belonging at a local level",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-13",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Demonstrate an awareness of their own relationships to other places, peoples and environments, from local to global",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-14",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Investigate differences in lifestyle within and between countries",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-15",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Develop an understanding of how people in different places interact with their environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-16",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Investigate how the skills developed through geography will be useful to a range of careers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-17",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Investigate how physical processes operate to create distinct and diverse environments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-GE-18",
+   "subject": "geography",
+   "stage": "Key Stage 3",
+   "strand": "Geography",
+   "text": "Investigate the impact of conflict between social, economic and environmental needs, both locally and globally",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-01",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Develop skills in scientific methods of enquiry to further scientific knowledge and understanding planning for investigations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-02",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Develop skills in scientific methods of enquiry to further scientific knowledge and understanding obtaining evidence",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-03",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Develop skills in scientific methods of enquiry to further scientific knowledge and understanding presenting and interpreting results",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-04",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Develop creative and critical thinking in their approach to solving scientific problems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-05",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Research scientific information from a range of sources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-06",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Develop a range of practical skills, including the safe use of science equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-07",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Organisms and Health",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-08",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Interdependence of plants and animals",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-09",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Cells, genes and reproduction",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-10",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Healthy body and mind",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-11",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Chemical and material behaviour",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-12",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Atoms and chemical changes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-13",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Structures, properties, uses of materials",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-14",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Elements, compounds and mixtures",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-15",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Forces and energy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-16",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Forces and energy transfer",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-17",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Using electricity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-18",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Sound and light",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-19",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about Earth and Universe",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-20",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about The environment and human influences",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-21",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Learn about The solar system and universe",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-22",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Explore emotional development",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-23",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Investigate ways of improving own learning by finding out how the brain functions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-24",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Explore physical, chemical and biological effects on personal health",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-25",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Investigate how the media help inform the public about science and science related issues",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-26",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Explore some ethical dilemmas arising from scientific developments",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-27",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Identify how skills developed through science will be useful to a wide range of careers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-28",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Investigate a product of economic importance to determine the science behind it",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-29",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Investigate the effects of pollution and specific measures to improve and protect the environment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-30",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Explore the importance of biodiversity, how it impacts on our lives and how it is affected by human activity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-SC-31",
+   "subject": "science",
+   "stage": "Key Stage 3",
+   "strand": "Science",
+   "text": "Investigate what can be done to conserve and promote biodiversity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-01",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Design – identifying problems; investigating, generating, developing, modelling and evaluating design proposals; giving consideration to form, function and safety",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-02",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Communication – use of free-hand sketching and formal drawing techniques and ICT tools (including 3D modelling)",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-03",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Manufacturing – selecting and using materials fit for purpose; safe use of a range of tools and processes appropriate to materials, demonstrating accuracy and quality of outcome",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-04",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Control – incorporate control systems, such as mechanical, electronic or computer-based, in products and understand how these can be employed to achieve desired effects",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-05",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Respond to a personal design challenge in relation to their own lifestyle",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-06",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Abide by health and safety rules when using tools, machines and equipment",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-07",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Explore technical inventions and designs that have met a social need cost-effectively",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-08",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Design cost effective and appropriate solutions to meet the specific needs of diverse local and global groups",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-09",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Explore how developments in Technology and Design have changed the way we can access the media",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-10",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Investigate how the skills developed through Technology and Design will be useful to a wide range of careers",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-11",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Pursue design solutions using environmental friendly materials and energy sources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-TD-12",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Technology and Design",
+   "text": "Identify product needs and pursue sustainable harmonious design solutions in a local outdoor/indoor context",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-01",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Describe different types of work and investigate the range of employment in the local area, including any changes in employment trends, taking account of the implications for career planning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-02",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate the local impact of the global market",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-03",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate how technology is affecting life and work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-04",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate how an employer might deal with issues affecting work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-05",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate how environmental considerations are affecting work and work practices",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-06",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate how work organisations contribute to the community",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-07",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Assess personal skills and achievements to date; identify areas of interest and set targets for self-improvement",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-08",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Explore the changing concept of career",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-09",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Engage in the personal career planning process to investigate and reach decisions about post-14 options, recognising that attitudes to work will change over time and are influenced by family and community values",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-10",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Practise presentational and self-marketing skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-11",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Investigate a variety of both familiar and unfamiliar jobs",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-12",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Make use of appropriate information, advice and guidance to inform career management",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-13",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Identify and practise the skills and attributes which make one enterprising",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-14",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Understand the importance of innovation and develop strategies to promote an entrepreneurial spirit, considering possible implications for career planning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-15",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Find out what makes an entrepreneur and develop an awareness of the challenges and benefits of building your own business",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-EM-16",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Employability",
+   "text": "Explore the range of small businesses in the life of the community and consider possible implications for career planning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-01",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate factors that influence individual and group identity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-02",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate ways in which individuals and groups express their identity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-03",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate how and why conflict, including prejudice, stereotyping, sectarianism and racism may arise in the community",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-04",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate ways of managing conflict and promoting community relations, reconciliation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-05",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate why it is important to uphold human rights standards in modern democratic societies, including meeting basic needs, protecting individuals and groups of people",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-06",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate why different rights must be limited or balanced in our society",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-07",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate local and global scenarios where human rights have been seriously infringed",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-08",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Explore how inequalities can arise in society including how and why some people may experience inequality or discrimination on the basis of their group identity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-09",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate how and why some people may experience inequality/social exclusion on the basis of their material circumstances in local and global contexts",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-10",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Explore the work of inter-governmental, governmental and non governmental organisations (NGO) which aim to promote equality and social justice",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-11",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate the basic characteristics of democracy",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-12",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate various ways to participate in school and society",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-13",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate why rules and laws are needed, how they are enforced and how breaches of the law affect the community",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-CI-14",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Local and Global Citizenship",
+   "text": "Investigate an issue from a range of viewpoints and suggest action that might be taken to improve or resolve the situation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-01",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore and express a sense of self",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-02",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore personal morals, values and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-03",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Investigate the influences on a young person",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-04",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the different ways to develop self-esteem",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-05",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop skills and strategies to improve own learning",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-06",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the concept of Health as the development of a whole person",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-07",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Investigate the influences on physical and emotional /mental personal health",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-08",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop understanding about, and strategies to manage, the effects of change on body, mind and behaviour",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-09",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Investigate the effects on the body of legal and illegal substances and the risks and consequences of their misuse",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-10",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop preventative strategies in relation to accidents in the home, school and on the road",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-11",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop strategies to promote personal safety",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-12",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the qualities of relationships including friendship",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-13",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the qualities of a loving, respectful relationship",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-14",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop coping strategies to deal with challenging relationship scenarios",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-15",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Develop strategies to avoid and resolve conflict",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-16",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the implications of sexual maturation",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PD-17",
+   "subject": "pshe",
+   "stage": "Key Stage 3",
+   "strand": "Personal Development",
+   "text": "Explore the emotional, social and moral implications of early sexual activity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-01",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Develop practical skills in the safe, hygienic, healthy and creative use of foods to plan, prepare, cook and serve a range of meals",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-02",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Develop the practical skills in the safe use of a range of utensils and appliances in the preparation, cooking and serving of a variety of dishes",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-03",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Investigate the impact of storage, preparation and cooking on food",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-04",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Explore ways to achieve a healthy diet",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-05",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Explore the roles and responsibilities of individuals within a variety of home and family structures",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-06",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Develop awareness of parenting skills",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-07",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Investigate some of the changing needs of family members at different stages of the life cycle",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-08",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Explore strategies to manage family scenarios",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-09",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Develop a range of skills to promote independence through planning, managing and using resources",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-10",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Investigate a range of factors that influence consumer choices and decisions",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-HE-11",
+   "subject": "dt",
+   "stage": "Key Stage 3",
+   "strand": "Home Economics",
+   "text": "Investigate consumer rights, responsibilities and support available in a range of scenarios",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-01",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Increase their knowledge, understanding and skills through frequent and regular participation in a balanced programme of Athletics, Games (invasion, fielding/striking and net/wall), Gymnastics, Swimming",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-02",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Practise, refine and develop skills and specific techniques and use these with consistency",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-03",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Experience, monitor and understand a range of short-term effects of exercise on the body systems including cardiovascular and musculo-skeletal systems",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-04",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Monitor and evaluate their own activity levels over a period of time and plan how they can fulfil the activity recommendations for health",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-05",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop their knowledge of safe practices and procedures when taking part in sport and physical activity",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-06",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop the skills and capabilities required to analyse and improve their own and others’ work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-07",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop the skills and capabilities required to work effectively with others in tasks which require co-operation, creativity, problem solving, planning and team work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-08",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Make decisions about what they want to achieve and how to improve the quality of their work",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-09",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop positive relationships and respect for the differing capabilities of others through participation in a range of competitive and co-operative physical activities",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-10",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Experience and evaluate the health and fitness benefits of a range of different physical activities, including their physical, social and psychological well-being",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-11",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop positive sporting behaviour and a sense of fair play",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-12",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Plan, perform and evaluate their commitment to a personal activity programme",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-13",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Explore the aesthetic quality of movement, dedication, perseverance and strength of human spirit",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-14",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Work with others to solve problems in a range of practical situations",
+   "statutory": true
+  },
+  {
+   "code": "NI-KS3-PE-15",
+   "subject": "pe",
+   "stage": "Key Stage 3",
+   "strand": "Physical Education",
+   "text": "Develop through practical tasks, their personal skills in preparation for future education/training/employment",
+   "statutory": true
+  }
+ ]
+}

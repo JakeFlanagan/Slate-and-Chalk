@@ -1,0 +1,2124 @@
+{
+  "pack_version": 1,
+  "kind": "curriculum",
+  "slug": "england-ks1",
+  "name": "England National Curriculum, Key Stage 1",
+  "region": "england",
+  "version": "2026-12",
+  "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (National Curriculum in England, Department for Education). Objectives are condensed for tracking. PSHE and RE are not part of the National Curriculum and are marked non-statutory here.",
+  "source": "https://www.gov.uk/government/collections/national-curriculum",
+  "objectives": [
+    {
+      "code": "EN-WR-Y1-01",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Apply phonic knowledge to decode words",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-02",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Give the correct sound for all 40+ phonemes quickly, including alternative sounds for graphemes",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-03",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read unfamiliar words by blending the sounds",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-04",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read common exception words (the, said, was, you...)",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-05",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read words with -s, -es, -ing, -ed, -er and -est endings",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-06",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read words of more than one syllable",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-07",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read words with contractions (I'm, I'll, we'll) and know the apostrophe stands for missing letters",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-08",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Read aloud books matched to phonic knowledge accurately",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y1-09",
+      "subject": "phonics",
+      "stage": "Year 1",
+      "strand": "Word reading",
+      "text": "Re-read books to build fluency and confidence",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-01",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Listen to and discuss a wide range of poems, stories and non-fiction",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-02",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Link what is read or heard to own experiences",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-03",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Know key stories, fairy stories and traditional tales; retell them",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-04",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Recognise and join in with predictable phrases",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-05",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Learn some rhymes and poems by heart",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-06",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Discuss word meanings",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-07",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Check that the text makes sense while reading",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-08",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Discuss the significance of the title and events",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-09",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Make simple inferences",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-10",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Predict what might happen next",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-11",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Take part in discussion about what is read, taking turns and listening",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-12",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Explain clearly what has been read",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y1-13",
+      "subject": "reading",
+      "stage": "Year 1",
+      "strand": "Comprehension",
+      "text": "Draw on what they already know, or on background information and vocabulary they are given",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-01",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Spell words containing the 40+ phonemes already taught",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-02",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Spell common exception words",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-03",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Spell the days of the week",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-04",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Name the letters of the alphabet in order",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-05",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Add -s and -es for plurals and verbs",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-06",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Use the prefix un-",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-07",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Add -ing, -ed, -er and -est where no change to the root is needed",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-08",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Write simple dictated sentences from memory",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-09",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Sit correctly and hold a pencil comfortably and correctly",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-10",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Form lower-case letters correctly, starting and finishing in the right place",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-11",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Form capital letters",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-12",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Form digits 0-9",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-13",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Know which letters belong to which handwriting families",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-14",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Say a sentence out loud before writing it",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-15",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Sequence sentences to form short narratives",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-16",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Re-read writing to check it makes sense",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-17",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Discuss writing with an adult",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-18",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Read writing aloud clearly",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-19",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Leave spaces between words",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-20",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Join words and clauses using 'and'",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-21",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Begin to punctuate with capital letters, full stops, question marks and exclamation marks",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-22",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Use capital letters for names, places, days of the week and 'I'",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-23",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Use letter names to tell apart alternative spellings of the same sound",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-24",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Apply the Year 1 spelling rules (English appendix 1)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y1-25",
+      "subject": "writing",
+      "stage": "Year 1",
+      "strand": "Writing",
+      "text": "Learn the Year 1 grammar and use its terms when talking about writing (English appendix 2)",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-01",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Decode automatically and fluently",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-02",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read accurately by blending, including alternative sounds for graphemes",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-03",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read words of two or more syllables",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-04",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read words with common suffixes",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-05",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read further common exception words",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-06",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read most words quickly without overt sounding and blending",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-07",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Read aloud books matched to phonic knowledge accurately and without undue hesitation",
+      "statutory": true
+    },
+    {
+      "code": "EN-WR-Y2-08",
+      "subject": "phonics",
+      "stage": "Year 2",
+      "strand": "Word reading",
+      "text": "Re-read books to build fluency",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-01",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Listen to, discuss and express views about a wide range of texts at a higher level",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-02",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Discuss the sequence of events in books",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-03",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Become familiar with a wider range of stories, fairy stories and traditional tales",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-04",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Know that non-fiction books are structured in different ways",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-05",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Recognise simple recurring literary language",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-06",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Discuss and clarify word meanings; link new meanings to known vocabulary",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-07",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Discuss favourite words and phrases",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-08",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Learn and recite more poems by heart, with intonation",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-09",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Check that the text makes sense and correct inaccurate reading",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-10",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Make inferences",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-11",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Predict what might happen on the basis of what has been read",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-12",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Ask and answer questions about a text",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-13",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Explain and discuss understanding of books, poems and other material",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-14",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Draw on what they already know, or on background information and vocabulary they are given",
+      "statutory": true
+    },
+    {
+      "code": "EN-RC-Y2-15",
+      "subject": "reading",
+      "stage": "Year 2",
+      "strand": "Comprehension",
+      "text": "Take part in discussion about books, poems and other works, taking turns and listening",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-01",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Segment spoken words into phonemes and represent them with graphemes, spelling many correctly",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-02",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Learn new ways of spelling phonemes that have more than one spelling",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-03",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Spell Year 2 common exception words",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-04",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Spell contractions (can't, didn't)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-05",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use the possessive apostrophe (singular): the girl's book",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-06",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Distinguish between homophones and near-homophones",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-07",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Add suffixes: -ment, -ness, -ful, -less, -ly",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-08",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write simple dictated sentences including taught words and punctuation",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-09",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Form lower-case letters of the correct size relative to one another",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-10",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Start using diagonal and horizontal strokes to join letters",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-11",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write capital letters and digits of the correct size and orientation",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-12",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use spacing between words that reflects the size of the letters",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-13",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write narratives about personal experiences and those of others (real and fictional)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-14",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write about real events",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-15",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write poetry",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-16",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Write for different purposes",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-17",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Plan by saying aloud, writing down ideas and key words",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-18",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Evaluate writing with an adult; make simple additions, revisions and corrections",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-19",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Proof-read for spelling, grammar and punctuation errors",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-20",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Read aloud writing with appropriate intonation",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-21",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use statements, questions, exclamations and commands",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-22",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use expanded noun phrases (the blue butterfly)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-23",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use present and past tense correctly and consistently, including the progressive form",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-24",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use subordination (when, if, that, because) and coordination (or, and, but)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-25",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use capital letters, full stops, question marks and exclamation marks correctly",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-26",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use commas to separate items in a list",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-27",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use apostrophes for contractions and singular possession",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-28",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Apply the Year 2 spelling rules (English appendix 1)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-29",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Learn the Year 2 grammar and use its terms when talking about writing (English appendix 2)",
+      "statutory": true
+    },
+    {
+      "code": "EN-W-Y2-30",
+      "subject": "writing",
+      "stage": "Year 2",
+      "strand": "Writing",
+      "text": "Use some features of written Standard English",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-01",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Locational knowledge",
+      "text": "Name and locate the world's seven continents and five oceans",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-02",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Locational knowledge",
+      "text": "Name, locate and describe the four countries and capital cities of the UK and surrounding seas",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-03",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Place knowledge",
+      "text": "Compare a small area of the UK with a small area of a contrasting non-European country",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-04",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Human and physical geography",
+      "text": "Identify seasonal and daily weather patterns in the UK",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-05",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Human and physical geography",
+      "text": "Locate hot and cold areas of the world in relation to the Equator and the North and South Poles",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-06",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Human and physical geography",
+      "text": "Use basic physical vocabulary: beach, cliff, coast, forest, hill, mountain, sea, ocean, river, soil, valley, vegetation, season, weather",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-07",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Human and physical geography",
+      "text": "Use basic human vocabulary: city, town, village, factory, farm, house, office, port, harbour, shop",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-08",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Skills and fieldwork",
+      "text": "Use world maps, atlases and globes",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-09",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Skills and fieldwork",
+      "text": "Use simple compass directions (N, S, E, W) and locational language",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-10",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Skills and fieldwork",
+      "text": "Use aerial photographs and plan perspectives to recognise landmarks",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-11",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Skills and fieldwork",
+      "text": "Draw a simple map and use and construct basic symbols in a key",
+      "statutory": true
+    },
+    {
+      "code": "GE-KS1-12",
+      "subject": "geography",
+      "stage": "KS1",
+      "strand": "Skills and fieldwork",
+      "text": "Use simple fieldwork and observation to study the local area",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-01",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Content",
+      "text": "Changes within living memory, showing change in national life where appropriate",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-02",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Content",
+      "text": "Events beyond living memory that are significant nationally or globally (such as the Great Fire of London or the first aeroplane flight)",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-03",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Content",
+      "text": "Lives of significant individuals who contributed to national and international achievements, comparing some from different periods",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-04",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Content",
+      "text": "Significant historical events, people and places in our own locality",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-05",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Awareness of the past, using common words relating to time",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-06",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Knows where people and events fit in a chronological framework",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-07",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Identifies similarities and differences between ways of life in different periods",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-08",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Asks and answers questions about the past",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-09",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Uses a range of sources to find out about the past",
+      "statutory": true
+    },
+    {
+      "code": "HI-KS1-10",
+      "subject": "history",
+      "stage": "KS1",
+      "strand": "Skills",
+      "text": "Understands some ways we find out about the past",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-01",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Count to and across 100, forwards and backwards, from any number",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-02",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Count, read and write numbers to 100 in numerals",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-03",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Count in multiples of 2, 5 and 10",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-04",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Given a number, find one more and one less",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-05",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Represent numbers with objects and pictures, including the number line",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-06",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Use the language of equal to, more than, less than, most, least",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-07",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Number and place value",
+      "text": "Read and write numbers from 1 to 20 in numerals and words",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-08",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Addition and subtraction",
+      "text": "Read, write and interpret statements with +, - and =",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-09",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Addition and subtraction",
+      "text": "Represent and use number bonds and related subtraction facts within 20",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-10",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Addition and subtraction",
+      "text": "Add and subtract one-digit and two-digit numbers to 20, including zero",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-11",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Addition and subtraction",
+      "text": "Solve one-step problems with objects, pictures and missing numbers (7 = ? - 9)",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-12",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Multiplication and division",
+      "text": "Solve one-step multiplication and division problems using objects, pictures and arrays",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-13",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Fractions",
+      "text": "Recognise, find and name a half of an object, shape or quantity",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-14",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Fractions",
+      "text": "Recognise, find and name a quarter of an object, shape or quantity",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-15",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Compare, describe and solve practical problems: lengths and heights",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-16",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Compare, describe and solve practical problems: mass and weight",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-17",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Compare, describe and solve practical problems: capacity and volume",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-18",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Compare, describe and solve practical problems: time (quicker, slower, earlier, later)",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-19",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Measure and begin to record lengths, mass, capacity and time",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-20",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Recognise and know the value of coins and notes",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-21",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Sequence events in chronological order using time language",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-22",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Know the days of the week, weeks, months and years",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-23",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Measurement",
+      "text": "Tell the time to the hour and half past; draw hands on a clock",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-24",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Geometry",
+      "text": "Recognise and name common 2D shapes (rectangles, circles, triangles)",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-25",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Geometry",
+      "text": "Recognise and name common 3D shapes (cuboids, pyramids, spheres)",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y1-26",
+      "subject": "maths",
+      "stage": "Year 1",
+      "strand": "Geometry",
+      "text": "Describe position, direction and movement, including whole, half, quarter and three-quarter turns",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-01",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Count in steps of 2, 3 and 5 from 0, and in tens from any number",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-02",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Recognise the place value of each digit in a two-digit number",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-03",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Identify, represent and estimate numbers, including on a number line",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-04",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Compare and order numbers 0-100 using <, > and =",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-05",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Read and write numbers to at least 100 in numerals and words",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-06",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Number and place value",
+      "text": "Use place value and number facts to solve problems",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-07",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Solve addition and subtraction problems with objects, pictures and numbers",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-08",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Recall addition and subtraction facts to 20 fluently; derive related facts to 100",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-09",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Add and subtract a two-digit number and ones",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-10",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Add and subtract a two-digit number and tens",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-11",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Add and subtract two two-digit numbers",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-12",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Add three one-digit numbers",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-13",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Show that addition can be done in any order and subtraction cannot",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-14",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Addition and subtraction",
+      "text": "Use the inverse to check calculations",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-15",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Multiplication and division",
+      "text": "Recall and use 2, 5 and 10 times table facts, including odd and even numbers",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-16",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Multiplication and division",
+      "text": "Write multiplication and division statements using x, divide and =",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-17",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Multiplication and division",
+      "text": "Show that multiplication can be done in any order and division cannot",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-18",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Multiplication and division",
+      "text": "Solve multiplication and division problems",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-19",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Fractions",
+      "text": "Recognise, find, name and write 1/3, 1/4, 2/4 and 3/4 of a length, shape, set or quantity",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-20",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Fractions",
+      "text": "Write simple fractions (1/2 of 6 = 3) and recognise that 2/4 = 1/2",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-21",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Choose and use standard units: length (m/cm), mass (kg/g), temperature (C), capacity (l/ml)",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-22",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Compare and order lengths, mass, volume/capacity using >, < and =",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-23",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Recognise and use the symbols for pounds and pence; combine amounts",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-24",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Find different combinations of coins for the same amount",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-25",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Solve simple money problems, including giving change",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-26",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Compare and sequence intervals of time",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-27",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Tell and write the time to five minutes, including quarter past and quarter to",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-28",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Measurement",
+      "text": "Know the number of minutes in an hour and hours in a day",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-29",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Identify and describe 2D shapes: number of sides, line symmetry",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-30",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Identify and describe 3D shapes: edges, vertices and faces",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-31",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Identify 2D shapes on the surface of 3D shapes",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-32",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Compare and sort common shapes and everyday objects",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-33",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Order and arrange objects in patterns and sequences",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-34",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Geometry",
+      "text": "Describe position, direction and movement, including right-angle turns, clockwise and anticlockwise",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-35",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Statistics",
+      "text": "Interpret and construct pictograms, tally charts, block diagrams and tables",
+      "statutory": true
+    },
+    {
+      "code": "MA-Y2-36",
+      "subject": "maths",
+      "stage": "Year 2",
+      "strand": "Statistics",
+      "text": "Ask and answer questions by counting, sorting and comparing data",
+      "statutory": true
+    },
+    {
+      "code": "AD-KS1-01",
+      "subject": "art",
+      "stage": "KS1",
+      "strand": "Art and design",
+      "text": "Use a range of materials creatively to design and make products",
+      "statutory": true
+    },
+    {
+      "code": "AD-KS1-02",
+      "subject": "art",
+      "stage": "KS1",
+      "strand": "Art and design",
+      "text": "Use drawing, painting and sculpture to share ideas, experiences and imagination",
+      "statutory": true
+    },
+    {
+      "code": "AD-KS1-03",
+      "subject": "art",
+      "stage": "KS1",
+      "strand": "Art and design",
+      "text": "Develop techniques using colour, pattern, texture, line, shape, form and space",
+      "statutory": true
+    },
+    {
+      "code": "AD-KS1-04",
+      "subject": "art",
+      "stage": "KS1",
+      "strand": "Art and design",
+      "text": "Learn about a range of artists, craft makers and designers; compare and link to own work",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-01",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Design purposeful, functional, appealing products for themselves and others",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-02",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Generate and communicate ideas by talking, drawing, templates and mock-ups",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-03",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Select and use a range of tools and equipment (cutting, shaping, joining, finishing)",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-04",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Select and use materials and components, including construction materials, textiles and ingredients",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-05",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Explore and evaluate existing products",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-06",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Evaluate own ideas and products against design criteria",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-07",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Build structures and make them stronger, stiffer and more stable",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-08",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Use mechanisms: levers, sliders, wheels and axles",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-09",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Use the basic principles of a healthy diet to prepare dishes",
+      "statutory": true
+    },
+    {
+      "code": "DT-KS1-10",
+      "subject": "dt",
+      "stage": "KS1",
+      "strand": "Design and technology",
+      "text": "Understand where food comes from",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-01",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Understand what algorithms are and that programs follow precise instructions",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-02",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Create and debug simple programs",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-03",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Use logical reasoning to predict the behaviour of simple programs",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-04",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Use technology to create, organise, store, change and retrieve digital content",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-05",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Recognise common uses of IT beyond school",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-06",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Use technology safely and respectfully, keeping personal information private",
+      "statutory": true
+    },
+    {
+      "code": "CO-KS1-07",
+      "subject": "computing",
+      "stage": "KS1",
+      "strand": "Computing",
+      "text": "Know where to go for help about content or contact online",
+      "statutory": true
+    },
+    {
+      "code": "MU-KS1-01",
+      "subject": "music",
+      "stage": "KS1",
+      "strand": "Music",
+      "text": "Use voice expressively: songs, chants and rhymes",
+      "statutory": true
+    },
+    {
+      "code": "MU-KS1-02",
+      "subject": "music",
+      "stage": "KS1",
+      "strand": "Music",
+      "text": "Play tuned and untuned instruments musically",
+      "statutory": true
+    },
+    {
+      "code": "MU-KS1-03",
+      "subject": "music",
+      "stage": "KS1",
+      "strand": "Music",
+      "text": "Listen with concentration and understanding to a range of high-quality music",
+      "statutory": true
+    },
+    {
+      "code": "MU-KS1-04",
+      "subject": "music",
+      "stage": "KS1",
+      "strand": "Music",
+      "text": "Experiment with, create, select and combine sounds",
+      "statutory": true
+    },
+    {
+      "code": "PE-KS1-01",
+      "subject": "pe",
+      "stage": "KS1",
+      "strand": "PE",
+      "text": "Master basic movements: running, jumping, throwing, catching, balance, agility, coordination",
+      "statutory": true
+    },
+    {
+      "code": "PE-KS1-02",
+      "subject": "pe",
+      "stage": "KS1",
+      "strand": "PE",
+      "text": "Take part in team games, with simple tactics for attacking and defending",
+      "statutory": true
+    },
+    {
+      "code": "PE-KS1-03",
+      "subject": "pe",
+      "stage": "KS1",
+      "strand": "PE",
+      "text": "Perform dances using simple movement patterns",
+      "statutory": true
+    },
+    {
+      "code": "PE-KS1-04",
+      "subject": "pe",
+      "stage": "KS1",
+      "strand": "PE",
+      "text": "Swimming: confidence in water (schools must teach swimming in Key Stage 1 or Key Stage 2)",
+      "statutory": true
+    },
+    {
+      "code": "PS-KS1-01",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Families and people who care for me",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-02",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Caring friendships",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-03",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Respectful relationships",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-04",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Online relationships and online safety",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-05",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Being safe: body ownership, saying no, telling a trusted adult",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-06",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Mental wellbeing: naming feelings",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-07",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Physical health, healthy eating, sleep, hygiene",
+      "statutory": false
+    },
+    {
+      "code": "PS-KS1-08",
+      "subject": "pshe",
+      "stage": "KS1",
+      "strand": "Relationships and health",
+      "text": "Basic first aid: how to call for help in an emergency",
+      "statutory": false
+    },
+    {
+      "code": "RE-KS1-01",
+      "subject": "re",
+      "stage": "KS1",
+      "strand": "Religious education",
+      "text": "Christianity: some of its main stories, festivals and beliefs",
+      "statutory": false
+    },
+    {
+      "code": "RE-KS1-02",
+      "subject": "re",
+      "stage": "KS1",
+      "strand": "Religious education",
+      "text": "Other religions followed in Great Britain, such as Buddhism, Hinduism, Islam, Judaism and Sikhism: some of their stories, festivals, special places and books",
+      "statutory": false
+    },
+    {
+      "code": "SC-KS1-01",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Ask simple questions and recognise they can be answered in different ways",
+      "statutory": true
+    },
+    {
+      "code": "SC-KS1-02",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Observe closely, using simple equipment",
+      "statutory": true
+    },
+    {
+      "code": "SC-KS1-03",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Perform simple tests",
+      "statutory": true
+    },
+    {
+      "code": "SC-KS1-04",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Identify and classify",
+      "statutory": true
+    },
+    {
+      "code": "SC-KS1-05",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Use observations and ideas to suggest answers to questions",
+      "statutory": true
+    },
+    {
+      "code": "SC-KS1-06",
+      "subject": "science",
+      "stage": "KS1",
+      "strand": "Working scientifically",
+      "text": "Gather and record data to help answer questions",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-01",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Plants",
+      "text": "Identify and name common wild and garden plants, including deciduous and evergreen trees",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-02",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Plants",
+      "text": "Identify and describe the basic structure of common flowering plants, including trees",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-03",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Animals, including humans",
+      "text": "Identify and name common fish, amphibians, reptiles, birds and mammals",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-04",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Animals, including humans",
+      "text": "Identify and name carnivores, herbivores and omnivores",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-05",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Animals, including humans",
+      "text": "Describe and compare the structure of common animals",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-06",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Animals, including humans",
+      "text": "Name, draw and label the basic parts of the human body and say which part goes with each sense",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-07",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Everyday materials",
+      "text": "Distinguish between an object and the material it is made from",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-08",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Everyday materials",
+      "text": "Identify and name wood, plastic, glass, metal, water and rock",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-09",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Everyday materials",
+      "text": "Describe the simple physical properties of everyday materials",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-10",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Everyday materials",
+      "text": "Compare and group materials on the basis of their properties",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-11",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Seasonal changes",
+      "text": "Observe changes across the four seasons",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y1-12",
+      "subject": "science",
+      "stage": "Year 1",
+      "strand": "Seasonal changes",
+      "text": "Observe and describe weather and how day length varies",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-01",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Living things and their habitats",
+      "text": "Explore and compare things that are living, dead and never alive",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-02",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Living things and their habitats",
+      "text": "Identify that living things live in habitats suited to them and how habitats meet their needs",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-03",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Living things and their habitats",
+      "text": "Identify plants and animals in different habitats, including microhabitats",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-04",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Living things and their habitats",
+      "text": "Describe how animals get their food; use a simple food chain",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-05",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Plants",
+      "text": "Observe and describe how seeds and bulbs grow into mature plants",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-06",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Plants",
+      "text": "Find out how plants need water, light and a suitable temperature to grow and stay healthy",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-07",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Animals, including humans",
+      "text": "Notice that animals, including humans, have offspring which grow into adults",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-08",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Animals, including humans",
+      "text": "Describe the basic needs of animals for survival (water, food, air)",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-09",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Animals, including humans",
+      "text": "Describe the importance of exercise, the right amounts of different foods, and hygiene",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-10",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Uses of everyday materials",
+      "text": "Identify and compare the suitability of materials for particular uses",
+      "statutory": true
+    },
+    {
+      "code": "SC-Y2-11",
+      "subject": "science",
+      "stage": "Year 2",
+      "strand": "Uses of everyday materials",
+      "text": "Find out how solid objects can change shape by squashing, bending, twisting and stretching",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-01",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Listen and respond appropriately to adults and their peers",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-02",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Ask relevant questions to extend their understanding and knowledge",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-03",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Use relevant strategies to build their vocabulary",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-04",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Articulate and justify answers, arguments and opinions",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-05",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Give well-structured descriptions, explanations and narratives for different purposes, including for expressing feelings",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-06",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Maintain attention and participate actively in collaborative conversations, staying on topic and initiating and responding to comments",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-07",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Use spoken language to develop understanding through speculating, hypothesising, imagining and exploring ideas",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-08",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Speak audibly and fluently with an increasing command of Standard English",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-09",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Participate in discussions, presentations, performances, role play/improvisations and debates",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-10",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Gain, maintain and monitor the interest of the listener(s)",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-11",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Consider and evaluate different viewpoints, attending to and building on the contributions of others",
+      "statutory": true
+    },
+    {
+      "code": "EN-SL-KS1-12",
+      "subject": "reading",
+      "stage": "KS1",
+      "strand": "Spoken language",
+      "text": "Select and use appropriate registers for effective communication",
+      "statutory": true
+    }
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "pack_version": 1,
+  "kind": "day",
+  "title": "Home day: Friday 2 October",
+  "date": "2026-10-02",
+  "schedule": [
+    {
+      "at": "07:00",
+      "label": "Breakfast"
+    },
+    {
+      "at": "07:30",
+      "label": "Dressed, teeth, bed made"
+    },
+    {
+      "at": "08:00",
+      "label": "Free play"
+    },
+    {
+      "at": "08:45",
+      "label": "Check-in: green, yellow or red? Show the four lessons and that it ends at lunch"
+    },
+    {
+      "at": "09:00",
+      "label": "Phonics",
+      "minutes": 25
+    },
+    {
+      "at": "09:25",
+      "label": "Movement break: outside, the ball, star jumps",
+      "minutes": 10
+    },
+    {
+      "at": "09:35",
+      "label": "Maths, starting with pasta on the table",
+      "minutes": 30
+    },
+    {
+      "at": "10:05",
+      "label": "Snack and outside play"
+    },
+    {
+      "at": "10:30",
+      "label": "Story time: read the book together",
+      "minutes": 15
+    },
+    {
+      "at": "10:45",
+      "label": "Writing",
+      "minutes": 20
+    },
+    {
+      "at": "11:05",
+      "label": "Movement break or free choice",
+      "minutes": 15
+    },
+    {
+      "at": "11:20",
+      "label": "History, with baby photos",
+      "minutes": 30
+    },
+    {
+      "at": "11:50",
+      "label": "Free play"
+    },
+    {
+      "at": "12:00",
+      "label": "Lunch"
+    },
+    {
+      "at": "12:45",
+      "label": "Out of the house: walk, park or the beach"
+    },
+    {
+      "at": "14:00",
+      "label": "Quiet time: reading together, drawing, Lego"
+    },
+    {
+      "at": "15:15",
+      "label": "Done"
+    }
+  ],
+  "notes": [
+    "The times are a guide. If a lesson is going well, let it run; if they're going yellow, cut it short and move. Every lesson starts on their feet for the same reason.",
+    "Handwriting goes on paper, since writing with a mouse doesn't practise anything useful."
+  ],
+  "lessons": [
+    {
+      "subject": "phonics",
+      "title": "New sounds: ay, ee, igh",
+      "startsAt": "09:00",
+      "minutes": 25,
+      "aim": "Read and spell words with ay (\"may I play\"), ee (\"what can you see\") and igh (\"fly high\").",
+      "warmUp": "Sound jumps: say a word in sounds (p-l-ay), they jump once per sound and then shout the word.",
+      "teacherNotes": [
+        "Pure sounds, no \"uh\" on the end.",
+        "Say the sounds, then read. Tapping a word shows its sounds if they're stuck."
+      ],
+      "activities": [
+        {
+          "id": "speed-sounds",
+          "type": "flash",
+          "title": "Quick sounds",
+          "prompt": "Say them fast!",
+          "teacher": "One card at a time. Mark each sound, then go round again faster.",
+          "items": [
+            "ay",
+            "ee",
+            "igh",
+            "sh",
+            "ch",
+            "th",
+            "ng",
+            "nk",
+            "qu"
+          ]
+        },
+        {
+          "id": "green-words",
+          "type": "words",
+          "title": "Words to sound out",
+          "prompt": "Say the sounds, then read. Tap a word for help.",
+          "items": [
+            [
+              "p",
+              "l",
+              "ay"
+            ],
+            [
+              "d",
+              "ay"
+            ],
+            [
+              "t",
+              "r",
+              "ee"
+            ],
+            [
+              "g",
+              "r",
+              "ee",
+              "n"
+            ],
+            [
+              "sh",
+              "ee",
+              "p"
+            ],
+            [
+              "n",
+              "igh",
+              "t"
+            ],
+            [
+              "l",
+              "igh",
+              "t"
+            ],
+            [
+              "b",
+              "r",
+              "igh",
+              "t"
+            ]
+          ]
+        },
+        {
+          "id": "alien-words",
+          "type": "words",
+          "title": "Alien words",
+          "prompt": "Made-up words. They're names of aliens!",
+          "skill": "phonics.nonsense-words",
+          "items": [
+            [
+              "z",
+              "ay"
+            ],
+            [
+              "f",
+              "l",
+              "ee",
+              "m"
+            ],
+            [
+              "v",
+              "igh",
+              "t"
+            ],
+            [
+              "j",
+              "ee",
+              "t"
+            ]
+          ]
+        },
+        {
+          "id": "speed-read",
+          "type": "timer",
+          "title": "Speed read",
+          "prompt": "Can you beat your time?",
+          "teacher": "Press go, they read the line, press stop. Three goes. Faster each time is the point.",
+          "text": "play see high stay feet night tray sleep light may three fight"
+        },
+        {
+          "id": "red-words",
+          "type": "words",
+          "title": "Tricky words",
+          "prompt": "You can't sound these out. Just read them.",
+          "skill": "reading.tricky-words",
+          "fred": false,
+          "items": [
+            "I",
+            "the",
+            "said",
+            "you"
+          ]
+        },
+        {
+          "id": "read-it",
+          "type": "sentences",
+          "title": "Read it",
+          "items": [
+            "Can I play in the hay today?",
+            "The green sheep is asleep in the tree.",
+            "The light is bright at night."
+          ]
+        },
+        {
+          "id": "spell-it",
+          "type": "spell",
+          "title": "Spell it",
+          "prompt": "Listen, count the sounds on your fingers, then put one sound in each box.",
+          "teacher": "Read each word out. They say it back, count the sounds on their fingers, then type one sound per box. Two letters making one sound go in the same box.",
+          "items": [
+            [
+              "s",
+              "t",
+              "ay"
+            ],
+            [
+              "f",
+              "ee",
+              "t"
+            ],
+            [
+              "h",
+              "igh"
+            ],
+            [
+              "sh",
+              "ee",
+              "p"
+            ]
+          ]
+        },
+        {
+          "id": "hold-a-sentence",
+          "type": "paper",
+          "title": "Hold a sentence",
+          "prompt": "Listen. Say it back. Count the words on your fingers. Write it on paper.",
+          "teacher": "Say the sentence, they say it back twice, count the words on their fingers, then write it. Type what they wrote below.",
+          "say": "I can see three sheep.",
+          "checklist": [
+            "Capital letter at the start",
+            "Finger spaces",
+            "Full stop at the end",
+            "I read it back and it makes sense"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "maths",
+      "title": "Counting to 10",
+      "startsAt": "09:35",
+      "minutes": 30,
+      "aim": "Count objects to 10, count forwards and back, one more and one less, compare two numbers.",
+      "needs": "A bowl of dry pasta or Lego.",
+      "warmUp": "Jump and count to 10, then crouch lower and lower counting back to 0.",
+      "teacherNotes": [
+        "Hands-on first, 5 to 10 minutes, before the screen: tip out a handful of pasta, they guess how many, then count them into a line, touching each one. Make 5. Make one more. How many now? Take one away."
+      ],
+      "activities": [
+        {
+          "id": "count-them",
+          "type": "pad",
+          "title": "Count them",
+          "prompt": "Tap the number. Touch each one as you count.",
+          "skill": "maths.counting-objects",
+          "items": [
+            {
+              "show": "⭐",
+              "count": 6,
+              "answer": 6
+            },
+            {
+              "show": "🍎",
+              "count": 9,
+              "answer": 9
+            },
+            {
+              "show": "🚗",
+              "count": 4,
+              "answer": 4
+            },
+            {
+              "show": "⚽",
+              "count": 7,
+              "answer": 7
+            }
+          ]
+        },
+        {
+          "id": "missing-numbers",
+          "type": "numberline",
+          "title": "Missing numbers",
+          "prompt": "Tap a gap, then tap the number.",
+          "lines": [
+            {
+              "from": 0,
+              "to": 10,
+              "blanks": [
+                3,
+                6,
+                8
+              ]
+            },
+            {
+              "from": 10,
+              "to": 0,
+              "blanks": [
+                7,
+                4,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "id": "one-more-less",
+          "type": "pad",
+          "title": "One more and one less",
+          "teacher": "Use the pasta if they need it.",
+          "skill": "maths.one-more-one-less",
+          "items": [
+            {
+              "prompt": "One more than 5 is",
+              "answer": 6
+            },
+            {
+              "prompt": "One more than 8 is",
+              "answer": 9
+            },
+            {
+              "prompt": "One less than 4 is",
+              "answer": 3
+            },
+            {
+              "prompt": "One less than 10 is",
+              "answer": 9
+            }
+          ]
+        },
+        {
+          "id": "bigger",
+          "type": "choose",
+          "title": "Which is bigger?",
+          "prompt": "Tap the bigger number.",
+          "items": [
+            {
+              "options": [
+                3,
+                7
+              ],
+              "answer": 7
+            },
+            {
+              "options": [
+                9,
+                6
+              ],
+              "answer": 9
+            },
+            {
+              "options": [
+                2,
+                5
+              ],
+              "answer": 5
+            }
+          ]
+        },
+        {
+          "id": "challenge",
+          "type": "challenge",
+          "title": "Challenge",
+          "text": "Count to 10 and back again without stopping. Then do it jumping!"
+        }
+      ]
+    },
+    {
+      "subject": "writing",
+      "title": "My new story",
+      "startsAt": "10:45",
+      "minutes": 20,
+      "aim": "Retell a story, change two parts of it, then write one or two sentences with a capital letter, finger spaces and a full stop.",
+      "needs": "Any short picture book they like, read at story time.",
+      "teacherNotes": [
+        "Show them first: say a line of your own using a starter and write it while they watch, saying the capital letter and the full stop out loud.",
+        "They say their line out loud. Say it together twice so they hold it. Count the words on their fingers. They write it one word at a time, saying each word first.",
+        "What good looks like now: one sentence that makes sense, a capital letter, finger spaces and a full stop. Spelling only needs to be sounded out sensibly. Correct one thing at most.",
+        "If they're flagging, they say the second line and you write it."
+      ],
+      "activities": [
+        {
+          "id": "story-we-read",
+          "type": "talk",
+          "title": "The story we read",
+          "prompt": "Tell me about it.",
+          "teacher": "They tell you, you type. This is talk, not writing.",
+          "fields": [
+            "It was called",
+            "Who was in it?",
+            "Where was it?",
+            "What happened?"
+          ]
+        },
+        {
+          "id": "change-two",
+          "type": "pick",
+          "title": "Pick two things to change",
+          "teacher": "Push for detail: not \"a dog\", but what sort of dog and what it's called.",
+          "count": 2,
+          "detail": "In my story it is ...",
+          "options": [
+            {
+              "label": "Who is in it",
+              "icon": "🧒"
+            },
+            {
+              "label": "Where it happens",
+              "icon": "🏠"
+            },
+            {
+              "label": "Something they have",
+              "icon": "🎁"
+            },
+            {
+              "label": "The weather",
+              "icon": "🌧️"
+            },
+            {
+              "label": "A new friend",
+              "icon": "🐶"
+            },
+            {
+              "label": "How it ends",
+              "icon": "🏁"
+            }
+          ]
+        },
+        {
+          "id": "draw-new-story",
+          "type": "draw",
+          "title": "Draw your new story",
+          "teacher": "The drawing is the plan. Let them take their time.",
+          "canvases": [
+            "The new bit"
+          ]
+        },
+        {
+          "id": "write-lines",
+          "type": "paper",
+          "title": "Write one or two lines",
+          "prompt": "Say your line out loud first. Count the words on your fingers. Then write it on paper.",
+          "starters": [
+            "In my story, ...",
+            "One day, ...",
+            "But this time, ..."
+          ],
+          "checklist": [
+            "Capital letter at the start",
+            "Finger spaces",
+            "Full stop at the end",
+            "I read it back and it makes sense"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "title": "Past and present",
+      "startsAt": "11:20",
+      "minutes": 30,
+      "aim": "Use words about time (past, present, then, now, old, new) and see how they have changed since they were a baby.",
+      "needs": "Baby photos of your child, and anything kept from when they were a baby (a babygrow, a first toy, a bottle).",
+      "warmUp": "Grow: crouch like a baby, crawl, toddle, walk, run, jump.",
+      "teacherNotes": [
+        "With the photos: what could they do as a baby? What can they do now? Put three or four photos in order, youngest first. Introduce the words: \"That was in the past. This is the present, now.\""
+      ],
+      "activities": [
+        {
+          "id": "baby-or-now",
+          "type": "sort",
+          "title": "Baby or now?",
+          "prompt": "Tap a card, then tap the box it goes in.",
+          "bins": [
+            {
+              "key": "baby",
+              "label": "When I was a baby"
+            },
+            {
+              "key": "now",
+              "label": "Now"
+            }
+          ],
+          "items": [
+            {
+              "text": "Drink milk from a bottle",
+              "bin": "baby"
+            },
+            {
+              "text": "Ride a bike",
+              "bin": "now"
+            },
+            {
+              "text": "Crawl",
+              "bin": "baby"
+            },
+            {
+              "text": "Kick a football",
+              "bin": "now"
+            },
+            {
+              "text": "Sleep in a cot",
+              "bin": "baby"
+            },
+            {
+              "text": "Write my name",
+              "bin": "now"
+            },
+            {
+              "text": "Wear a nappy",
+              "bin": "baby"
+            },
+            {
+              "text": "Read words",
+              "bin": "now"
+            },
+            {
+              "text": "Do Judo",
+              "bin": "now"
+            }
+          ]
+        },
+        {
+          "id": "draw-yourself",
+          "type": "draw",
+          "title": "Draw yourself",
+          "teacher": "Have the photo on the table to look at.",
+          "canvases": [
+            "When I was a baby",
+            "Now"
+          ]
+        },
+        {
+          "id": "past-or-present",
+          "type": "sort",
+          "title": "Past or present words",
+          "prompt": "Tap a card, then tap the box it goes in.",
+          "bins": [
+            {
+              "key": "past",
+              "label": "Past"
+            },
+            {
+              "key": "present",
+              "label": "Present"
+            }
+          ],
+          "items": [
+            {
+              "text": "now",
+              "bin": "present"
+            },
+            {
+              "text": "long ago",
+              "bin": "past"
+            },
+            {
+              "text": "today",
+              "bin": "present"
+            },
+            {
+              "text": "when I was a baby",
+              "bin": "past"
+            },
+            {
+              "text": "new",
+              "bin": "present"
+            },
+            {
+              "text": "old",
+              "bin": "past"
+            }
+          ]
+        },
+        {
+          "id": "can-do-now",
+          "type": "talk",
+          "title": "One thing I can do now",
+          "prompt": "Something you couldn't do as a baby.",
+          "teacher": "They say it, you type it, or they have a go themselves.",
+          "fields": [
+            "I can"
+          ]
+        }
+      ]
+    }
+  ]
+}

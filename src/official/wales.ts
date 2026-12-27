@@ -1,0 +1,161 @@
+import { source, type Nation } from "./nation";
+
+const WG = "Welsh Government";
+const LEG = "legislation.gov.uk";
+
+export const wales: Nation = {
+  legal: [
+    {
+      title: "Your child must get a suitable full-time education",
+      text: "Section 7 of the Education Act 1996 puts this duty on you, the parent. Once your child is of compulsory school age, you must make sure they get an efficient, full-time education that suits their age, ability and aptitude, and any additional learning needs. It can be at school \"or otherwise\". Home education is the \"or otherwise\".",
+      must: true,
+      source: "wa-act-7",
+    },
+    {
+      title: "When the duty starts and ends",
+      text: "Compulsory school age starts at about the start of the term after your child's fifth birthday, on a date fixed by law. It ends on the last Friday in June, if your child will be 16 by the end of that school year's summer holidays.",
+      must: false,
+      source: "wa-act-8",
+    },
+    {
+      title: "Leaving a mainstream school",
+      text: "You don't need permission from the school or the council. Tell the school in writing that your child is being educated otherwise than at school, and it must take their name off the register. There is no set deadline for the school to act, so give a date and ask for written confirmation.",
+      must: false,
+      source: "wa-register-regs",
+    },
+    {
+      title: "Leaving a special school needs consent",
+      text: "If the council arranged your child's place at a special school, their name can't come off the register without the council's consent. If the council refuses, the Welsh Ministers can decide.",
+      must: true,
+      source: "wa-register-regs",
+    },
+    {
+      title: "Registering with the council",
+      text: "You don't have to register or tell the council that you home educate today. A legal register is on its way: see the next entry.",
+      must: false,
+      source: "wa-cws",
+    },
+    {
+      title: "Coming later: registers, and consent for some children",
+      text: "The Children's Wellbeing and Schools Act 2026 will bring in a register of children not in school, and a duty on parents to give information for it. You will also need council consent to take a child out of school if they are on the child protection register or part of a child protection enquiry. The Welsh Government has to consult and make regulations first. As of 26 December 2026 we found no Welsh start date. Check the page below for news.",
+      must: false,
+      source: "wa-cws",
+    },
+    {
+      title: "If the council asks about your child's education",
+      text: "Councils have to try to find children who aren't getting a suitable education, so they will ask. Welsh guidance expects councils to meet families, and see the child, at least once a year. At the moment you can say no to a meeting. Always answer in writing though, because the guidance says a parent needs to respond, and silence can lead to a formal notice.",
+      must: false,
+      source: "wa-ehe",
+    },
+    {
+      title: "If the council sends a formal notice",
+      text: "If it appears to the council that your child isn't getting a suitable education, it has to send you a written notice (section 437). You get at least 15 days to show that they are. Always answer it, in writing, before the deadline.",
+      must: false,
+      source: "wa-act-437",
+    },
+    {
+      title: "If you get a School Attendance Order",
+      text: "If the council still isn't satisfied, and thinks your child should be in school, it can order you to register them at a named school. Not following the order is an offence, unless you prove your child is getting a suitable education elsewhere.",
+      must: true,
+      source: "wa-act-443",
+    },
+    {
+      title: "No set curriculum, timetable or terms",
+      text: "You don't have to teach the Curriculum for Wales, keep school hours, days or terms, have a timetable, give formal lessons, mark work or hold a qualification.",
+      must: false,
+      source: "wa-ehe",
+    },
+    {
+      title: "Additional learning needs",
+      text: "You can home educate a child with additional learning needs (ALN), with or without an individual development plan (IDP). If your child has a council IDP, the council stays responsible for making sure the support in it happens, and reviews it at least once a year.",
+      must: false,
+      source: "wa-ehe",
+    },
+    {
+      title: "Exams, and who pays",
+      text: "Your child doesn't have to take any exams. If they do, you pay. Welsh councils have agreed to accept home-educated candidates at a named exam centre, so ask yours where that is and how to book.",
+      must: false,
+      source: "wa-ehe",
+    },
+  ],
+  stage: [
+    {
+      title: "The six areas of learning",
+      text: "Schools teach the Curriculum for Wales from age 3 to 16 in six areas: expressive arts; health and well-being; humanities; languages, literacy and communication; mathematics and numeracy; science and technology. Literacy, numeracy and digital skills run through all of them. None of it binds you at home.",
+      must: false,
+      source: "wa-areas",
+    },
+    {
+      title: "What every school has to include",
+      text: "Schools must teach Welsh, religion, values and ethics, and relationships and sexuality education. English is compulsory from age 7. These rules are for schools, not for you.",
+      must: false,
+      source: "wa-law",
+    },
+    {
+      title: "Progression step 1",
+      text: "Progression steps are broad descriptions of how learning grows. Step 1 is roughly what children reach at about age 5. Children move at their own pace, so use it as a guide.",
+      must: false,
+      source: "wa-steps",
+      ks: ["eyfs"],
+    },
+    {
+      title: "Progression step 2",
+      text: "Progression steps are broad descriptions of how learning grows. Step 2 is roughly what children reach at about age 8. Children move at their own pace, so use it as a guide.",
+      must: false,
+      source: "wa-steps",
+      ks: ["ks1", "ks2"],
+      years: [1, 2, 3],
+    },
+    {
+      title: "Progression step 3",
+      text: "Progression steps are broad descriptions of how learning grows. Step 3 is roughly what children reach at about age 11. Children move at their own pace, so use it as a guide.",
+      must: false,
+      source: "wa-steps",
+      ks: ["ks2"],
+      years: [4, 5, 6],
+    },
+    {
+      title: "Progression step 4",
+      text: "Progression steps are broad descriptions of how learning grows. Step 4 is roughly what children reach at about age 14. Children move at their own pace, so use it as a guide.",
+      must: false,
+      source: "wa-steps",
+      ks: ["ks3"],
+    },
+    {
+      title: "Progression step 5",
+      text: "Progression steps are broad descriptions of how learning grows. Step 5 is roughly what young people reach at about age 16. Everyone moves at their own pace, so use it as a guide.",
+      must: false,
+      source: "wa-steps",
+      ks: ["ks4"],
+    },
+    {
+      title: "Reading and number checks",
+      text: "Children in Years 2 to 9 at council-funded schools take short online checks in reading and numeracy at least once a year. The questions get easier or harder to suit the child. Home-educated children don't have to do them.",
+      must: false,
+      source: "wa-assess",
+      ks: ["ks1", "ks2", "ks3"],
+      years: [2, 3, 4, 5, 6, 7, 8, 9],
+    },
+    {
+      title: "GCSEs in Wales",
+      text: "Wales has its own new GCSEs, taught from September 2025 and first awarded in 2027. Some are double awards, such as English language and literature, and mathematics and numeracy. Your child doesn't have to take any. If they want to, ask the exam centre early which ones it can enter a home-educated child for.",
+      must: false,
+      source: "wa-gcse",
+      ks: ["ks4"],
+    },
+  ],
+  sources: [
+    source("wa-act-7", LEG, "Education Act 1996, section 7", "https://www.legislation.gov.uk/ukpga/1996/56/section/7"),
+    source("wa-act-8", LEG, "Education Act 1996, section 8 (compulsory school age)", "https://www.legislation.gov.uk/ukpga/1996/56/section/8"),
+    source("wa-register-regs", LEG, "Education (Pupil Registration) (Wales) Regulations 2010, regulation 8", "https://www.legislation.gov.uk/wsi/2010/1954/regulation/8"),
+    source("wa-cws", WG, "Children's Wellbeing and Schools Act 2026 and elective home education", "https://www.gov.wales/childrens-wellbeing-and-schools-act-2026-and-elective-home-education-html"),
+    source("wa-ehe", WG, "Elective home education guidance", "https://www.gov.wales/elective-home-education-guidance-html"),
+    source("wa-act-437", LEG, "Education Act 1996, section 437 (notices and orders)", "https://www.legislation.gov.uk/ukpga/1996/56/section/437"),
+    source("wa-act-443", LEG, "Education Act 1996, section 443 (not following an order)", "https://www.legislation.gov.uk/ukpga/1996/56/section/443"),
+    source("wa-areas", WG, "Curriculum for Wales: areas of learning and experience", "https://hwb.gov.wales/curriculum-for-wales/areas-of-learning-and-experience/"),
+    source("wa-steps", WG, "Introduction to Curriculum for Wales guidance", "https://hwb.gov.wales/curriculum-for-wales/introduction-to-curriculum-for-wales-guidance"),
+    source("wa-law", WG, "Curriculum for Wales: summary of legislation", "https://hwb.gov.wales/curriculum-for-wales/summary-of-legislation/"),
+    source("wa-assess", WG, "Personalised assessments: guidance for parents and carers", "https://hwb.gov.wales/curriculum-for-wales/curriculum-for-wales-supporting-materials/reading-and-numeracy-assessments/personalised-assessments-guidance-for-parents-and-carers/"),
+    source("wa-gcse", "Qualifications Wales", "New Made-for-Wales GCSEs", "https://qualifications.wales/news-views/learners-in-wales-to-study-new-made-for-wales-gcses-from-2025/"),
+  ],
+};

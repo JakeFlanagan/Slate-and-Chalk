@@ -1,0 +1,1092 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "wales-cfw",
+ "name": "Curriculum for Wales",
+ "region": "wales",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (Curriculum for Wales: statements of what matters code, Welsh Government). Each statement is repeated for the five progression steps so progress can be marked at each one.",
+ "source": "https://www.gov.wales/curriculum-wales-statements-what-matters-code",
+ "objectives": [
+  {
+   "code": "CFW-EA1-PS1",
+   "subject": "art",
+   "stage": "Progression step 1",
+   "strand": "Expressive arts",
+   "text": "Exploring the expressive arts is essential to developing artistic skills and knowledge and it enables learners to become curious and creative individuals",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA2-PS1",
+   "subject": "art",
+   "stage": "Progression step 1",
+   "strand": "Expressive arts",
+   "text": "Responding and reflecting, both as artist and audience, is a fundamental part of learning in the expressive arts",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA3-PS1",
+   "subject": "art",
+   "stage": "Progression step 1",
+   "strand": "Expressive arts",
+   "text": "Creating combines skills and knowledge, drawing on the senses, inspiration and imagination",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW1-PS1",
+   "subject": "pe",
+   "stage": "Progression step 1",
+   "strand": "Health and well-being",
+   "text": "Developing physical health and well-being has lifelong benefits",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW2-PS1",
+   "subject": "pshe",
+   "stage": "Progression step 1",
+   "strand": "Health and well-being",
+   "text": "How we process and respond to our experiences affects our mental health and emotional well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW3-PS1",
+   "subject": "pshe",
+   "stage": "Progression step 1",
+   "strand": "Health and well-being",
+   "text": "Our decision-making impacts on the quality of our lives and the lives of others",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW4-PS1",
+   "subject": "pshe",
+   "stage": "Progression step 1",
+   "strand": "Health and well-being",
+   "text": "How we engage with social influences shapes who we are and affects our health and well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW5-PS1",
+   "subject": "pshe",
+   "stage": "Progression step 1",
+   "strand": "Health and well-being",
+   "text": "Healthy relationships are fundamental to our well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU1-PS1",
+   "subject": "history",
+   "stage": "Progression step 1",
+   "strand": "Humanities",
+   "text": "Enquiry, exploration and investigation inspire curiosity about the world, its past, present and future",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU2-PS1",
+   "subject": "re",
+   "stage": "Progression step 1",
+   "strand": "Humanities",
+   "text": "Events and human experiences are complex, and are perceived, interpreted and represented in different ways",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU3-PS1",
+   "subject": "geography",
+   "stage": "Progression step 1",
+   "strand": "Humanities",
+   "text": "Our natural world is diverse and dynamic, influenced by processes and human actions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU4-PS1",
+   "subject": "history",
+   "stage": "Progression step 1",
+   "strand": "Humanities",
+   "text": "Human societies are complex and diverse, and shaped by human actions and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU5-PS1",
+   "subject": "pshe",
+   "stage": "Progression step 1",
+   "strand": "Humanities",
+   "text": "Informed, self-aware citizens engage with the challenges and opportunities that face humanity, and are able to take considered and ethical action",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL1-PS1",
+   "subject": "languages",
+   "stage": "Progression step 1",
+   "strand": "Languages, literacy and communication",
+   "text": "Languages connect us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL2-PS1",
+   "subject": "reading",
+   "stage": "Progression step 1",
+   "strand": "Languages, literacy and communication",
+   "text": "Understanding languages is key to understanding the world around us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL3-PS1",
+   "subject": "writing",
+   "stage": "Progression step 1",
+   "strand": "Languages, literacy and communication",
+   "text": "Expressing ourselves through languages is key to communication",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL4-PS1",
+   "subject": "reading",
+   "stage": "Progression step 1",
+   "strand": "Languages, literacy and communication",
+   "text": "Literature fires imagination and inspires creativity",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN1-PS1",
+   "subject": "maths",
+   "stage": "Progression step 1",
+   "strand": "Mathematics and numeracy",
+   "text": "The number system is used to represent and compare relationships between numbers and quantities",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN2-PS1",
+   "subject": "maths",
+   "stage": "Progression step 1",
+   "strand": "Mathematics and numeracy",
+   "text": "Algebra uses symbol systems to express the structure of mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN3-PS1",
+   "subject": "maths",
+   "stage": "Progression step 1",
+   "strand": "Mathematics and numeracy",
+   "text": "Geometry focuses on relationships involving shape, space and position, and measurement focuses on quantifying phenomena in the physical world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN4-PS1",
+   "subject": "maths",
+   "stage": "Progression step 1",
+   "strand": "Mathematics and numeracy",
+   "text": "Statistics represent data, probability models chance, and both support informed inferences and decisions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST1-PS1",
+   "subject": "science",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "Being curious and searching for answers is essential to understanding and predicting phenomena",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST2-PS1",
+   "subject": "dt",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "Design thinking and engineering offer technical and creative ways to meet society’s needs and wants",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST3-PS1",
+   "subject": "science",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "The world around us is full of living things which depend on each other for survival",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST4-PS1",
+   "subject": "science",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "Matter and the way it behaves defines our universe and shapes our lives",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST5-PS1",
+   "subject": "science",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "Forces and energy provide a foundation for understanding our universe",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST6-PS1",
+   "subject": "computing",
+   "stage": "Progression step 1",
+   "strand": "Science and technology",
+   "text": "Computation is the foundation for our digital world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA1-PS2",
+   "subject": "art",
+   "stage": "Progression step 2",
+   "strand": "Expressive arts",
+   "text": "Exploring the expressive arts is essential to developing artistic skills and knowledge and it enables learners to become curious and creative individuals",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA2-PS2",
+   "subject": "art",
+   "stage": "Progression step 2",
+   "strand": "Expressive arts",
+   "text": "Responding and reflecting, both as artist and audience, is a fundamental part of learning in the expressive arts",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA3-PS2",
+   "subject": "art",
+   "stage": "Progression step 2",
+   "strand": "Expressive arts",
+   "text": "Creating combines skills and knowledge, drawing on the senses, inspiration and imagination",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW1-PS2",
+   "subject": "pe",
+   "stage": "Progression step 2",
+   "strand": "Health and well-being",
+   "text": "Developing physical health and well-being has lifelong benefits",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW2-PS2",
+   "subject": "pshe",
+   "stage": "Progression step 2",
+   "strand": "Health and well-being",
+   "text": "How we process and respond to our experiences affects our mental health and emotional well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW3-PS2",
+   "subject": "pshe",
+   "stage": "Progression step 2",
+   "strand": "Health and well-being",
+   "text": "Our decision-making impacts on the quality of our lives and the lives of others",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW4-PS2",
+   "subject": "pshe",
+   "stage": "Progression step 2",
+   "strand": "Health and well-being",
+   "text": "How we engage with social influences shapes who we are and affects our health and well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW5-PS2",
+   "subject": "pshe",
+   "stage": "Progression step 2",
+   "strand": "Health and well-being",
+   "text": "Healthy relationships are fundamental to our well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU1-PS2",
+   "subject": "history",
+   "stage": "Progression step 2",
+   "strand": "Humanities",
+   "text": "Enquiry, exploration and investigation inspire curiosity about the world, its past, present and future",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU2-PS2",
+   "subject": "re",
+   "stage": "Progression step 2",
+   "strand": "Humanities",
+   "text": "Events and human experiences are complex, and are perceived, interpreted and represented in different ways",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU3-PS2",
+   "subject": "geography",
+   "stage": "Progression step 2",
+   "strand": "Humanities",
+   "text": "Our natural world is diverse and dynamic, influenced by processes and human actions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU4-PS2",
+   "subject": "history",
+   "stage": "Progression step 2",
+   "strand": "Humanities",
+   "text": "Human societies are complex and diverse, and shaped by human actions and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU5-PS2",
+   "subject": "pshe",
+   "stage": "Progression step 2",
+   "strand": "Humanities",
+   "text": "Informed, self-aware citizens engage with the challenges and opportunities that face humanity, and are able to take considered and ethical action",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL1-PS2",
+   "subject": "languages",
+   "stage": "Progression step 2",
+   "strand": "Languages, literacy and communication",
+   "text": "Languages connect us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL2-PS2",
+   "subject": "reading",
+   "stage": "Progression step 2",
+   "strand": "Languages, literacy and communication",
+   "text": "Understanding languages is key to understanding the world around us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL3-PS2",
+   "subject": "writing",
+   "stage": "Progression step 2",
+   "strand": "Languages, literacy and communication",
+   "text": "Expressing ourselves through languages is key to communication",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL4-PS2",
+   "subject": "reading",
+   "stage": "Progression step 2",
+   "strand": "Languages, literacy and communication",
+   "text": "Literature fires imagination and inspires creativity",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN1-PS2",
+   "subject": "maths",
+   "stage": "Progression step 2",
+   "strand": "Mathematics and numeracy",
+   "text": "The number system is used to represent and compare relationships between numbers and quantities",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN2-PS2",
+   "subject": "maths",
+   "stage": "Progression step 2",
+   "strand": "Mathematics and numeracy",
+   "text": "Algebra uses symbol systems to express the structure of mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN3-PS2",
+   "subject": "maths",
+   "stage": "Progression step 2",
+   "strand": "Mathematics and numeracy",
+   "text": "Geometry focuses on relationships involving shape, space and position, and measurement focuses on quantifying phenomena in the physical world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN4-PS2",
+   "subject": "maths",
+   "stage": "Progression step 2",
+   "strand": "Mathematics and numeracy",
+   "text": "Statistics represent data, probability models chance, and both support informed inferences and decisions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST1-PS2",
+   "subject": "science",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "Being curious and searching for answers is essential to understanding and predicting phenomena",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST2-PS2",
+   "subject": "dt",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "Design thinking and engineering offer technical and creative ways to meet society’s needs and wants",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST3-PS2",
+   "subject": "science",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "The world around us is full of living things which depend on each other for survival",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST4-PS2",
+   "subject": "science",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "Matter and the way it behaves defines our universe and shapes our lives",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST5-PS2",
+   "subject": "science",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "Forces and energy provide a foundation for understanding our universe",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST6-PS2",
+   "subject": "computing",
+   "stage": "Progression step 2",
+   "strand": "Science and technology",
+   "text": "Computation is the foundation for our digital world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA1-PS3",
+   "subject": "art",
+   "stage": "Progression step 3",
+   "strand": "Expressive arts",
+   "text": "Exploring the expressive arts is essential to developing artistic skills and knowledge and it enables learners to become curious and creative individuals",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA2-PS3",
+   "subject": "art",
+   "stage": "Progression step 3",
+   "strand": "Expressive arts",
+   "text": "Responding and reflecting, both as artist and audience, is a fundamental part of learning in the expressive arts",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA3-PS3",
+   "subject": "art",
+   "stage": "Progression step 3",
+   "strand": "Expressive arts",
+   "text": "Creating combines skills and knowledge, drawing on the senses, inspiration and imagination",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW1-PS3",
+   "subject": "pe",
+   "stage": "Progression step 3",
+   "strand": "Health and well-being",
+   "text": "Developing physical health and well-being has lifelong benefits",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW2-PS3",
+   "subject": "pshe",
+   "stage": "Progression step 3",
+   "strand": "Health and well-being",
+   "text": "How we process and respond to our experiences affects our mental health and emotional well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW3-PS3",
+   "subject": "pshe",
+   "stage": "Progression step 3",
+   "strand": "Health and well-being",
+   "text": "Our decision-making impacts on the quality of our lives and the lives of others",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW4-PS3",
+   "subject": "pshe",
+   "stage": "Progression step 3",
+   "strand": "Health and well-being",
+   "text": "How we engage with social influences shapes who we are and affects our health and well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW5-PS3",
+   "subject": "pshe",
+   "stage": "Progression step 3",
+   "strand": "Health and well-being",
+   "text": "Healthy relationships are fundamental to our well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU1-PS3",
+   "subject": "history",
+   "stage": "Progression step 3",
+   "strand": "Humanities",
+   "text": "Enquiry, exploration and investigation inspire curiosity about the world, its past, present and future",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU2-PS3",
+   "subject": "re",
+   "stage": "Progression step 3",
+   "strand": "Humanities",
+   "text": "Events and human experiences are complex, and are perceived, interpreted and represented in different ways",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU3-PS3",
+   "subject": "geography",
+   "stage": "Progression step 3",
+   "strand": "Humanities",
+   "text": "Our natural world is diverse and dynamic, influenced by processes and human actions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU4-PS3",
+   "subject": "history",
+   "stage": "Progression step 3",
+   "strand": "Humanities",
+   "text": "Human societies are complex and diverse, and shaped by human actions and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU5-PS3",
+   "subject": "pshe",
+   "stage": "Progression step 3",
+   "strand": "Humanities",
+   "text": "Informed, self-aware citizens engage with the challenges and opportunities that face humanity, and are able to take considered and ethical action",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL1-PS3",
+   "subject": "languages",
+   "stage": "Progression step 3",
+   "strand": "Languages, literacy and communication",
+   "text": "Languages connect us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL2-PS3",
+   "subject": "reading",
+   "stage": "Progression step 3",
+   "strand": "Languages, literacy and communication",
+   "text": "Understanding languages is key to understanding the world around us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL3-PS3",
+   "subject": "writing",
+   "stage": "Progression step 3",
+   "strand": "Languages, literacy and communication",
+   "text": "Expressing ourselves through languages is key to communication",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL4-PS3",
+   "subject": "reading",
+   "stage": "Progression step 3",
+   "strand": "Languages, literacy and communication",
+   "text": "Literature fires imagination and inspires creativity",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN1-PS3",
+   "subject": "maths",
+   "stage": "Progression step 3",
+   "strand": "Mathematics and numeracy",
+   "text": "The number system is used to represent and compare relationships between numbers and quantities",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN2-PS3",
+   "subject": "maths",
+   "stage": "Progression step 3",
+   "strand": "Mathematics and numeracy",
+   "text": "Algebra uses symbol systems to express the structure of mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN3-PS3",
+   "subject": "maths",
+   "stage": "Progression step 3",
+   "strand": "Mathematics and numeracy",
+   "text": "Geometry focuses on relationships involving shape, space and position, and measurement focuses on quantifying phenomena in the physical world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN4-PS3",
+   "subject": "maths",
+   "stage": "Progression step 3",
+   "strand": "Mathematics and numeracy",
+   "text": "Statistics represent data, probability models chance, and both support informed inferences and decisions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST1-PS3",
+   "subject": "science",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "Being curious and searching for answers is essential to understanding and predicting phenomena",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST2-PS3",
+   "subject": "dt",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "Design thinking and engineering offer technical and creative ways to meet society’s needs and wants",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST3-PS3",
+   "subject": "science",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "The world around us is full of living things which depend on each other for survival",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST4-PS3",
+   "subject": "science",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "Matter and the way it behaves defines our universe and shapes our lives",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST5-PS3",
+   "subject": "science",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "Forces and energy provide a foundation for understanding our universe",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST6-PS3",
+   "subject": "computing",
+   "stage": "Progression step 3",
+   "strand": "Science and technology",
+   "text": "Computation is the foundation for our digital world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA1-PS4",
+   "subject": "art",
+   "stage": "Progression step 4",
+   "strand": "Expressive arts",
+   "text": "Exploring the expressive arts is essential to developing artistic skills and knowledge and it enables learners to become curious and creative individuals",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA2-PS4",
+   "subject": "art",
+   "stage": "Progression step 4",
+   "strand": "Expressive arts",
+   "text": "Responding and reflecting, both as artist and audience, is a fundamental part of learning in the expressive arts",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA3-PS4",
+   "subject": "art",
+   "stage": "Progression step 4",
+   "strand": "Expressive arts",
+   "text": "Creating combines skills and knowledge, drawing on the senses, inspiration and imagination",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW1-PS4",
+   "subject": "pe",
+   "stage": "Progression step 4",
+   "strand": "Health and well-being",
+   "text": "Developing physical health and well-being has lifelong benefits",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW2-PS4",
+   "subject": "pshe",
+   "stage": "Progression step 4",
+   "strand": "Health and well-being",
+   "text": "How we process and respond to our experiences affects our mental health and emotional well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW3-PS4",
+   "subject": "pshe",
+   "stage": "Progression step 4",
+   "strand": "Health and well-being",
+   "text": "Our decision-making impacts on the quality of our lives and the lives of others",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW4-PS4",
+   "subject": "pshe",
+   "stage": "Progression step 4",
+   "strand": "Health and well-being",
+   "text": "How we engage with social influences shapes who we are and affects our health and well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW5-PS4",
+   "subject": "pshe",
+   "stage": "Progression step 4",
+   "strand": "Health and well-being",
+   "text": "Healthy relationships are fundamental to our well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU1-PS4",
+   "subject": "history",
+   "stage": "Progression step 4",
+   "strand": "Humanities",
+   "text": "Enquiry, exploration and investigation inspire curiosity about the world, its past, present and future",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU2-PS4",
+   "subject": "re",
+   "stage": "Progression step 4",
+   "strand": "Humanities",
+   "text": "Events and human experiences are complex, and are perceived, interpreted and represented in different ways",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU3-PS4",
+   "subject": "geography",
+   "stage": "Progression step 4",
+   "strand": "Humanities",
+   "text": "Our natural world is diverse and dynamic, influenced by processes and human actions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU4-PS4",
+   "subject": "history",
+   "stage": "Progression step 4",
+   "strand": "Humanities",
+   "text": "Human societies are complex and diverse, and shaped by human actions and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU5-PS4",
+   "subject": "pshe",
+   "stage": "Progression step 4",
+   "strand": "Humanities",
+   "text": "Informed, self-aware citizens engage with the challenges and opportunities that face humanity, and are able to take considered and ethical action",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL1-PS4",
+   "subject": "languages",
+   "stage": "Progression step 4",
+   "strand": "Languages, literacy and communication",
+   "text": "Languages connect us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL2-PS4",
+   "subject": "reading",
+   "stage": "Progression step 4",
+   "strand": "Languages, literacy and communication",
+   "text": "Understanding languages is key to understanding the world around us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL3-PS4",
+   "subject": "writing",
+   "stage": "Progression step 4",
+   "strand": "Languages, literacy and communication",
+   "text": "Expressing ourselves through languages is key to communication",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL4-PS4",
+   "subject": "reading",
+   "stage": "Progression step 4",
+   "strand": "Languages, literacy and communication",
+   "text": "Literature fires imagination and inspires creativity",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN1-PS4",
+   "subject": "maths",
+   "stage": "Progression step 4",
+   "strand": "Mathematics and numeracy",
+   "text": "The number system is used to represent and compare relationships between numbers and quantities",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN2-PS4",
+   "subject": "maths",
+   "stage": "Progression step 4",
+   "strand": "Mathematics and numeracy",
+   "text": "Algebra uses symbol systems to express the structure of mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN3-PS4",
+   "subject": "maths",
+   "stage": "Progression step 4",
+   "strand": "Mathematics and numeracy",
+   "text": "Geometry focuses on relationships involving shape, space and position, and measurement focuses on quantifying phenomena in the physical world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN4-PS4",
+   "subject": "maths",
+   "stage": "Progression step 4",
+   "strand": "Mathematics and numeracy",
+   "text": "Statistics represent data, probability models chance, and both support informed inferences and decisions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST1-PS4",
+   "subject": "science",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "Being curious and searching for answers is essential to understanding and predicting phenomena",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST2-PS4",
+   "subject": "dt",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "Design thinking and engineering offer technical and creative ways to meet society’s needs and wants",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST3-PS4",
+   "subject": "science",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "The world around us is full of living things which depend on each other for survival",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST4-PS4",
+   "subject": "science",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "Matter and the way it behaves defines our universe and shapes our lives",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST5-PS4",
+   "subject": "science",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "Forces and energy provide a foundation for understanding our universe",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST6-PS4",
+   "subject": "computing",
+   "stage": "Progression step 4",
+   "strand": "Science and technology",
+   "text": "Computation is the foundation for our digital world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA1-PS5",
+   "subject": "art",
+   "stage": "Progression step 5",
+   "strand": "Expressive arts",
+   "text": "Exploring the expressive arts is essential to developing artistic skills and knowledge and it enables learners to become curious and creative individuals",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA2-PS5",
+   "subject": "art",
+   "stage": "Progression step 5",
+   "strand": "Expressive arts",
+   "text": "Responding and reflecting, both as artist and audience, is a fundamental part of learning in the expressive arts",
+   "statutory": true
+  },
+  {
+   "code": "CFW-EA3-PS5",
+   "subject": "art",
+   "stage": "Progression step 5",
+   "strand": "Expressive arts",
+   "text": "Creating combines skills and knowledge, drawing on the senses, inspiration and imagination",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW1-PS5",
+   "subject": "pe",
+   "stage": "Progression step 5",
+   "strand": "Health and well-being",
+   "text": "Developing physical health and well-being has lifelong benefits",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW2-PS5",
+   "subject": "pshe",
+   "stage": "Progression step 5",
+   "strand": "Health and well-being",
+   "text": "How we process and respond to our experiences affects our mental health and emotional well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW3-PS5",
+   "subject": "pshe",
+   "stage": "Progression step 5",
+   "strand": "Health and well-being",
+   "text": "Our decision-making impacts on the quality of our lives and the lives of others",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW4-PS5",
+   "subject": "pshe",
+   "stage": "Progression step 5",
+   "strand": "Health and well-being",
+   "text": "How we engage with social influences shapes who we are and affects our health and well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HW5-PS5",
+   "subject": "pshe",
+   "stage": "Progression step 5",
+   "strand": "Health and well-being",
+   "text": "Healthy relationships are fundamental to our well-being",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU1-PS5",
+   "subject": "history",
+   "stage": "Progression step 5",
+   "strand": "Humanities",
+   "text": "Enquiry, exploration and investigation inspire curiosity about the world, its past, present and future",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU2-PS5",
+   "subject": "re",
+   "stage": "Progression step 5",
+   "strand": "Humanities",
+   "text": "Events and human experiences are complex, and are perceived, interpreted and represented in different ways",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU3-PS5",
+   "subject": "geography",
+   "stage": "Progression step 5",
+   "strand": "Humanities",
+   "text": "Our natural world is diverse and dynamic, influenced by processes and human actions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU4-PS5",
+   "subject": "history",
+   "stage": "Progression step 5",
+   "strand": "Humanities",
+   "text": "Human societies are complex and diverse, and shaped by human actions and beliefs",
+   "statutory": true
+  },
+  {
+   "code": "CFW-HU5-PS5",
+   "subject": "pshe",
+   "stage": "Progression step 5",
+   "strand": "Humanities",
+   "text": "Informed, self-aware citizens engage with the challenges and opportunities that face humanity, and are able to take considered and ethical action",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL1-PS5",
+   "subject": "languages",
+   "stage": "Progression step 5",
+   "strand": "Languages, literacy and communication",
+   "text": "Languages connect us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL2-PS5",
+   "subject": "reading",
+   "stage": "Progression step 5",
+   "strand": "Languages, literacy and communication",
+   "text": "Understanding languages is key to understanding the world around us",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL3-PS5",
+   "subject": "writing",
+   "stage": "Progression step 5",
+   "strand": "Languages, literacy and communication",
+   "text": "Expressing ourselves through languages is key to communication",
+   "statutory": true
+  },
+  {
+   "code": "CFW-LL4-PS5",
+   "subject": "reading",
+   "stage": "Progression step 5",
+   "strand": "Languages, literacy and communication",
+   "text": "Literature fires imagination and inspires creativity",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN1-PS5",
+   "subject": "maths",
+   "stage": "Progression step 5",
+   "strand": "Mathematics and numeracy",
+   "text": "The number system is used to represent and compare relationships between numbers and quantities",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN2-PS5",
+   "subject": "maths",
+   "stage": "Progression step 5",
+   "strand": "Mathematics and numeracy",
+   "text": "Algebra uses symbol systems to express the structure of mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN3-PS5",
+   "subject": "maths",
+   "stage": "Progression step 5",
+   "strand": "Mathematics and numeracy",
+   "text": "Geometry focuses on relationships involving shape, space and position, and measurement focuses on quantifying phenomena in the physical world",
+   "statutory": true
+  },
+  {
+   "code": "CFW-MN4-PS5",
+   "subject": "maths",
+   "stage": "Progression step 5",
+   "strand": "Mathematics and numeracy",
+   "text": "Statistics represent data, probability models chance, and both support informed inferences and decisions",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST1-PS5",
+   "subject": "science",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "Being curious and searching for answers is essential to understanding and predicting phenomena",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST2-PS5",
+   "subject": "dt",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "Design thinking and engineering offer technical and creative ways to meet society’s needs and wants",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST3-PS5",
+   "subject": "science",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "The world around us is full of living things which depend on each other for survival",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST4-PS5",
+   "subject": "science",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "Matter and the way it behaves defines our universe and shapes our lives",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST5-PS5",
+   "subject": "science",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "Forces and energy provide a foundation for understanding our universe",
+   "statutory": true
+  },
+  {
+   "code": "CFW-ST6-PS5",
+   "subject": "computing",
+   "stage": "Progression step 5",
+   "strand": "Science and technology",
+   "text": "Computation is the foundation for our digital world",
+   "statutory": true
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+ALTER TABLE "children" ADD COLUMN "active_day_id" uuid;--> statement-breakpoint
+ALTER TABLE "children" ADD CONSTRAINT "children_active_day_id_days_id_fk" FOREIGN KEY ("active_day_id") REFERENCES "public"."days"("id") ON DELETE set null ON UPDATE no action;

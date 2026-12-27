@@ -1,0 +1,548 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "england-eyfs",
+ "name": "England Early Years Foundation Stage (Reception)",
+ "region": "england",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (Early years foundation stage statutory framework, Department for Education). Educational programmes are shortened; the wording of the early learning goals is the framework's own.",
+ "source": "https://www.gov.uk/government/publications/early-years-foundation-stage-framework--2",
+ "objectives": [
+  {
+   "code": "EY-CL-01",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Communication and language: educational programme",
+   "text": "Reading frequently to children, and engaging them actively in stories, non-fiction, rhymes and poems, and then providing them with extensive opportunities to use and embed new words in a range of contexts, will give children the opportunity to thrive",
+   "statutory": true
+  },
+  {
+   "code": "EY-CL-02",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Communication and language: educational programme",
+   "text": "Through conversation, storytelling and role play, where children share their ideas with support and modelling from their teacher, and sensitive questioning that invites them to elaborate, children become comfortable using a rich range of vocabulary and language structures",
+   "statutory": true
+  },
+  {
+   "code": "EY-PSED-01",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Personal, social and emotional development: educational programme",
+   "text": "Children should be supported to manage emotions, develop a positive sense of self, set themselves simple goals, have confidence in their own abilities, to persist and wait for what they want and direct attention as necessary",
+   "statutory": true
+  },
+  {
+   "code": "EY-PSED-02",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Personal, social and emotional development: educational programme",
+   "text": "Through adult modelling and guidance, they will learn how to look after their bodies, including healthy eating, and manage personal needs independently",
+   "statutory": true
+  },
+  {
+   "code": "EY-PSED-03",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Personal, social and emotional development: educational programme",
+   "text": "Through supported interaction with other children, they learn how to make good friendships, co-operate and resolve conflicts peaceably",
+   "statutory": true
+  },
+  {
+   "code": "EY-PD-01",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Physical development: educational programme",
+   "text": "By creating games and providing opportunities for play both indoors and outdoors, adults can support children to develop their core strength, stability, balance, spatial awareness, co-ordination and agility",
+   "statutory": true
+  },
+  {
+   "code": "EY-PD-02",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Physical development: educational programme",
+   "text": "Repeated and varied opportunities to explore and play with small world activities, puzzles, arts and crafts and the practice of using small tools, with feedback and support from adults, allow children to develop proficiency, control and confidence",
+   "statutory": true
+  },
+  {
+   "code": "EY-LIT-01",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Literacy: educational programme",
+   "text": "Language comprehension only develops when adults talk with children about the world around them and the books (stories and non-fiction) they read with them, and enjoy rhymes, poems and songs together",
+   "statutory": true
+  },
+  {
+   "code": "EY-LIT-02",
+   "subject": "phonics",
+   "stage": "Reception",
+   "strand": "Literacy: educational programme",
+   "text": "Skilled word reading, taught later, involves both the speedy working out of the pronunciation of unfamiliar printed words (decoding) and the speedy recognition of familiar printed words",
+   "statutory": true
+  },
+  {
+   "code": "EY-LIT-03",
+   "subject": "writing",
+   "stage": "Reception",
+   "strand": "Literacy: educational programme",
+   "text": "Writing involves transcription (spelling and handwriting) and composition (articulating ideas and structuring them in speech, before writing)",
+   "statutory": true
+  },
+  {
+   "code": "EY-MA-01",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Mathematics: educational programme",
+   "text": "Children should be able to count confidently, develop a deep understanding of the numbers to 10, the relationships between them and the patterns within those numbers",
+   "statutory": true
+  },
+  {
+   "code": "EY-MA-02",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Mathematics: educational programme",
+   "text": "It is important that the curriculum includes rich opportunities for children to develop their spatial reasoning skills across all areas of mathematics including shape, space and measures",
+   "statutory": true
+  },
+  {
+   "code": "EY-MA-03",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Mathematics: educational programme",
+   "text": "It is important that children develop positive attitudes and interests in mathematics, look for patterns and relationships, spot connections, 'have a go', talk to adults and peers about what they notice and not be afraid to make mistakes",
+   "statutory": true
+  },
+  {
+   "code": "EY-UW-01",
+   "subject": "geography",
+   "stage": "Reception",
+   "strand": "Understanding the world: educational programme",
+   "text": "The frequency and range of children's personal experiences increases their knowledge and sense of the world around them - from visiting parks, libraries and museums to meeting important members of society such as police officers, nurses and firefighters",
+   "statutory": true
+  },
+  {
+   "code": "EY-UW-02",
+   "subject": "geography",
+   "stage": "Reception",
+   "strand": "Understanding the world: educational programme",
+   "text": "Listening to a broad selection of stories, non-fiction, rhymes and poems will foster their understanding of our culturally, socially, technologically and ecologically diverse world",
+   "statutory": true
+  },
+  {
+   "code": "EY-EAD-01",
+   "subject": "art",
+   "stage": "Reception",
+   "strand": "Expressive arts and design: educational programme",
+   "text": "It is important that children have regular opportunities to engage with the arts, enabling them to explore and play with a wide range of media and materials",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-LAU-01",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Listening, Attention and Understanding",
+   "text": "Listen attentively and respond to what they hear with relevant questions, comments and actions when being read to and during whole class discussions and small group interactions",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-LAU-02",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Listening, Attention and Understanding",
+   "text": "Make comments about what they have heard and ask questions to clarify their understanding",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-LAU-03",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Listening, Attention and Understanding",
+   "text": "Hold conversation when engaged in back-and-forth exchanges with their teacher and peers",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SP-01",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Speaking",
+   "text": "Participate in small group, class and one-to-one discussions, offering their own ideas, using recently introduced vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SP-02",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Speaking",
+   "text": "Offer explanations for why things might happen, making use of recently introduced vocabulary from stories, non-fiction, rhymes and poems when appropriate",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SP-03",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Speaking",
+   "text": "Express their ideas and feelings about their experiences using full sentences, including use of past, present and future tenses and making use of conjunctions, with modelling and support from their teacher",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SR-01",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Self-Regulation",
+   "text": "Show an understanding of their own feelings and those of others and begin to regulate their behaviour accordingly",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SR-02",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Self-Regulation",
+   "text": "Set and work towards simple goals, being able to wait for what they want and control their immediate impulses when appropriate",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-SR-03",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Self-Regulation",
+   "text": "Give focused attention to what the teacher says, responding appropriately even when engaged in activity, and show an ability to follow instructions involving several ideas or actions",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-MS-01",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Managing Self",
+   "text": "Be confident to try new activities and show independence, resilience and perseverance in the face of challenge",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-MS-02",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Managing Self",
+   "text": "Explain the reasons for rules, know right from wrong and try to behave accordingly",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-MS-03",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Managing Self",
+   "text": "Manage their own basic hygiene and personal needs, including dressing, going to the toilet and understanding the importance of healthy food choices",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-BR-01",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Building Relationships",
+   "text": "Work and play cooperatively and take turns with others",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-BR-02",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Building Relationships",
+   "text": "Form positive attachments to adults and friendships with peers",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-BR-03",
+   "subject": "pshe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Building Relationships",
+   "text": "Show sensitivity to their own and to others' needs",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-GM-01",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Gross Motor Skills",
+   "text": "Negotiate space and obstacles safely, with consideration for themselves and others",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-GM-02",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Gross Motor Skills",
+   "text": "Demonstrate strength, balance and coordination when playing",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-GM-03",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Gross Motor Skills",
+   "text": "Move energetically, such as running, jumping, dancing, hopping, skipping and climbing",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-FM-01",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Fine Motor Skills",
+   "text": "Hold a pencil effectively in preparation for fluent writing - using the tripod grip in almost all cases",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-FM-02",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Fine Motor Skills",
+   "text": "Use a range of small tools, including scissors, paint brushes and cutlery",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-FM-03",
+   "subject": "pe",
+   "stage": "Reception",
+   "strand": "Early learning goal: Fine Motor Skills",
+   "text": "Begin to show accuracy and care when drawing",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CO-01",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Comprehension",
+   "text": "Demonstrate understanding of what has been read to them by retelling stories and narratives using their own words and recently introduced vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CO-02",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Comprehension",
+   "text": "Anticipate - where appropriate - key events in stories",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CO-03",
+   "subject": "reading",
+   "stage": "Reception",
+   "strand": "Early learning goal: Comprehension",
+   "text": "Use and understand recently introduced vocabulary during discussions about stories, non-fiction, rhymes and poems and during role-play",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WR-01",
+   "subject": "phonics",
+   "stage": "Reception",
+   "strand": "Early learning goal: Word Reading",
+   "text": "Say a sound for each letter in the alphabet and at least 10 digraphs",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WR-02",
+   "subject": "phonics",
+   "stage": "Reception",
+   "strand": "Early learning goal: Word Reading",
+   "text": "Read words consistent with their phonic knowledge by sound-blending",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WR-03",
+   "subject": "phonics",
+   "stage": "Reception",
+   "strand": "Early learning goal: Word Reading",
+   "text": "Read aloud simple sentences and books that are consistent with their phonic knowledge, including some common exception words",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WT-01",
+   "subject": "writing",
+   "stage": "Reception",
+   "strand": "Early learning goal: Writing",
+   "text": "Write recognisable letters, most of which are correctly formed",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WT-02",
+   "subject": "writing",
+   "stage": "Reception",
+   "strand": "Early learning goal: Writing",
+   "text": "Spell words by identifying sounds in them and representing the sounds with a letter or letters",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-WT-03",
+   "subject": "writing",
+   "stage": "Reception",
+   "strand": "Early learning goal: Writing",
+   "text": "Write simple phrases and sentences that can be read by others",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NU-01",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Number",
+   "text": "Have a deep understanding of numbers to 10, including the composition of each number",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NU-02",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Number",
+   "text": "Subitise (recognise quantities without counting) up to 5",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NU-03",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Number",
+   "text": "Automatically recall (without reference to rhymes, counting or other aids) number bonds up to 5 (including subtraction facts) and some number bonds to 10, including double facts",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NP-01",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Numerical Patterns",
+   "text": "Verbally count beyond 20, recognising the pattern of the counting system",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NP-02",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Numerical Patterns",
+   "text": "Compare quantities up to 10 in different contexts, recognising when one quantity is greater than, less than or the same as the other quantity",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NP-03",
+   "subject": "maths",
+   "stage": "Reception",
+   "strand": "Early learning goal: Numerical Patterns",
+   "text": "Explore and represent patterns within numbers up to 10, including evens and odds, double facts and how quantities can be distributed equally",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PP-01",
+   "subject": "history",
+   "stage": "Reception",
+   "strand": "Early learning goal: Past and Present",
+   "text": "Talk about the lives of the people around them and their roles in society",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PP-02",
+   "subject": "history",
+   "stage": "Reception",
+   "strand": "Early learning goal: Past and Present",
+   "text": "Know some similarities and differences between things in the past and now, drawing on their experiences and what has been read in class",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PP-03",
+   "subject": "history",
+   "stage": "Reception",
+   "strand": "Early learning goal: Past and Present",
+   "text": "Understand the past through settings, characters and events encountered in books read in class and storytelling",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PC-01",
+   "subject": "geography",
+   "stage": "Reception",
+   "strand": "Early learning goal: People, Culture and Communities",
+   "text": "Describe their immediate environment using knowledge from observation, discussion, stories, non-fiction texts and maps",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PC-02",
+   "subject": "geography",
+   "stage": "Reception",
+   "strand": "Early learning goal: People, Culture and Communities",
+   "text": "Know some similarities and differences between different religious and cultural communities in this country, drawing on their experiences and what has been read in class",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-PC-03",
+   "subject": "geography",
+   "stage": "Reception",
+   "strand": "Early learning goal: People, Culture and Communities",
+   "text": "Explain some similarities and differences between life in this country and life in other countries, drawing on knowledge from stories, non-fiction texts and - when appropriate - maps",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NW-01",
+   "subject": "science",
+   "stage": "Reception",
+   "strand": "Early learning goal: The Natural World",
+   "text": "Explore the natural world around them, making observations and drawing pictures of animals and plants",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NW-02",
+   "subject": "science",
+   "stage": "Reception",
+   "strand": "Early learning goal: The Natural World",
+   "text": "Know some similarities and differences between the natural world around them and contrasting environments, drawing on their experiences and what has been read in class",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-NW-03",
+   "subject": "science",
+   "stage": "Reception",
+   "strand": "Early learning goal: The Natural World",
+   "text": "Understand some important processes and changes in the natural world around them, including the seasons and changing states of matter",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CM-01",
+   "subject": "art",
+   "stage": "Reception",
+   "strand": "Early learning goal: Creating with Materials",
+   "text": "Safely use and explore a variety of materials, tools and techniques, experimenting with colour, design, texture, form and function",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CM-02",
+   "subject": "art",
+   "stage": "Reception",
+   "strand": "Early learning goal: Creating with Materials",
+   "text": "Share their creations, explaining the process they have used",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-CM-03",
+   "subject": "art",
+   "stage": "Reception",
+   "strand": "Early learning goal: Creating with Materials",
+   "text": "Make use of props and materials when role playing characters in narratives and stories",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-IE-01",
+   "subject": "music",
+   "stage": "Reception",
+   "strand": "Early learning goal: Being Imaginative and Expressive",
+   "text": "Invent, adapt and recount narratives and stories with peers and their teacher",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-IE-02",
+   "subject": "music",
+   "stage": "Reception",
+   "strand": "Early learning goal: Being Imaginative and Expressive",
+   "text": "Sing a range of well-known nursery rhymes and songs",
+   "statutory": true
+  },
+  {
+   "code": "EY-ELG-IE-03",
+   "subject": "music",
+   "stage": "Reception",
+   "strand": "Early learning goal: Being Imaginative and Expressive",
+   "text": "Perform songs, rhymes, poems and stories with others, and - when appropriate - try to move in time with music",
+   "statutory": true
+  }
+ ]
+}

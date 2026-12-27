@@ -1,0 +1,2788 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "england-ks3",
+ "name": "England National Curriculum, Key Stage 3",
+ "region": "england",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (National Curriculum in England, Department for Education).",
+ "source": "https://www.gov.uk/government/collections/national-curriculum",
+ "objectives": [
+  {
+   "code": "EN-KS3-01",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Develop an appreciation and love of reading, and read increasingly challenging material independently through: reading a wide range of fiction and non-fiction, including in particular whole books, short stories, poems and plays with a wide coverage of genres, historical periods, forms and authors, including high-quality works from English literature, both pre-1914 and contemporary, including prose, poetry and drama; Shakespeare (2 plays) and seminal world literature",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-02",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Develop an appreciation and love of reading, and read increasingly challenging material independently through: choosing and reading books independently for challenge, interest and enjoyment",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-03",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Develop an appreciation and love of reading, and read increasingly challenging material independently through: rereading books encountered earlier to increase familiarity with them and provide a basis for making comparisons",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-04",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Understand increasingly challenging texts through: learning new vocabulary, relating it explicitly to known vocabulary and understanding it with the help of context and dictionaries",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-05",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Understand increasingly challenging texts through: making inferences and referring to evidence in the text",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-06",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Understand increasingly challenging texts through: knowing the purpose, audience for and context of the writing and drawing on this knowledge to support comprehension",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-07",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Understand increasingly challenging texts through: checking their understanding to make sure that what they have read makes sense",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-08",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: knowing how language, including figurative language, vocabulary choice, grammar, text structure and organisational features, presents meaning",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-09",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: recognising a range of poetic conventions and understanding how these have been used",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-10",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: studying setting, plot, and characterisation, and the effects of these",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-11",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: understanding how the work of dramatists is communicated effectively through performance and how alternative staging allows for different interpretations of a play",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-12",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: making critical comparisons across texts",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-13",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Reading",
+   "text": "Read critically through: studying a range of authors, including at least 2 authors in depth each year",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-14",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: writing for a wide range of purposes and audiences, including: well-structured formal expository and narrative essays; stories, scripts, poetry and other imaginative writing; notes and polished scripts for talks and presentations and a range of other narrative and non-narrative texts, including arguments, and personal and formal letters",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-15",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: summarising and organising material, and supporting ideas and arguments with any necessary factual detail",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-16",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: applying their growing knowledge of vocabulary, grammar and text structure to their writing and selecting the appropriate form",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-17",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: drawing on knowledge of literary and rhetorical devices from their reading and listening to enhance the impact of their writing",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-18",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Plan, draft, edit and proofread through: considering how their writing reflects the audiences and purposes for which it was intended",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-19",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Plan, draft, edit and proofread through: amending the vocabulary, grammar and structure of their writing to improve its coherence and overall effectiveness",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-20",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Writing",
+   "text": "Plan, draft, edit and proofread through: paying attention to accurate grammar, punctuation and spelling; applying the spelling patterns and rules set out in English appendix 1 to the key stage 1 and 2 programmes of study for English",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-21",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: extending and applying the grammatical knowledge set out in English appendix 2 to the key stage 1 and 2 programmes of study to analyse more challenging texts",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-22",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: studying the effectiveness and impact of the grammatical features of the texts they read",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-23",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: drawing on new vocabulary and grammatical constructions from their reading and listening, and using these consciously in their writing and speech to achieve particular effects",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-24",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: knowing and understanding the differences between spoken and written language, including differences associated with formal and informal registers, and between Standard English and other varieties of English",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-25",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: using Standard English confidently in their own writing and speech",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-26",
+   "subject": "writing",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: discussing reading, writing and spoken language with precise and confident use of linguistic and literary terminology*",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-27",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Spoken English",
+   "text": "Speak confidently and effectively, including through: using Standard English confidently in a range of formal and informal contexts, including classroom discussion",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-28",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Spoken English",
+   "text": "Speak confidently and effectively, including through: giving short speeches and presentations, expressing their own ideas and keeping to the point",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-29",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Spoken English",
+   "text": "Speak confidently and effectively, including through: participating in formal debates and structured discussions, summarising and/or building on what has been said",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS3-30",
+   "subject": "reading",
+   "stage": "KS3",
+   "strand": "Spoken English",
+   "text": "Speak confidently and effectively, including through: improvising, rehearsing and performing play scripts and poetry in order to generate languages and discuss language use and meaning, using role, intonation, tone, volume, mood, silence, stillness and action to add impact",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-01",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Consolidate their numerical and mathematical capability from key stage 2 and extend their understanding of the number system and place value to include decimals, fractions, powers and roots",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-02",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Select and use appropriate calculation strategies to solve increasingly complex problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-03",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Use algebra to generalise the structure of arithmetic, including to formulate mathematical relationships",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-04",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Substitute values in expressions, rearrange and simplify expressions, and solve equations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-05",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Move freely between different numerical, algebraic, graphical and diagrammatic representations (for example, equivalent fractions, fractions and decimals, and equations and graphs)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-06",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Develop algebraic and graphical fluency, including understanding linear and simple quadratic functions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-07",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Develop fluency",
+   "text": "Use language and properties precisely to analyse numbers, algebraic expressions, 2-D and 3-D shapes, probability and statistics",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-08",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Extend their understanding of the number system; make connections between number relationships, and their algebraic and graphical representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-09",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Extend and formalise their knowledge of ratio and proportion in working with measures and geometry, and in formulating proportional relations algebraically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-10",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Identify variables and express relations between variables algebraically and graphically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-11",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Make and test conjectures about patterns and relationships; look for proofs or counter-examples",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-12",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Begin to reason deductively in geometry, number and algebra, including using geometrical constructions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-13",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Interpret when the structure of a numerical problem requires additive, multiplicative or proportional reasoning",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-14",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Reason mathematically",
+   "text": "Explore what can and cannot be inferred in statistical and probabilistic settings, and begin to express their arguments formally",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-15",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Solve problems",
+   "text": "Develop their mathematical knowledge, in part through solving problems and evaluating the outcomes, including multi-step problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-16",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Solve problems",
+   "text": "Develop their use of formal mathematical knowledge to interpret and solve problems, including in financial mathematics",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-17",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Solve problems",
+   "text": "Begin to model situations mathematically and express the results using a range of formal mathematical representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-18",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Solve problems",
+   "text": "Select appropriate concepts, methods and techniques to apply to unfamiliar and non-routine problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-19",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Understand and use place value for decimals, measures and integers of any size",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-20",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Order positive and negative integers, decimals and fractions; use the number line as a model for ordering of the real numbers; use the symbols =, ≠, <, >, ≤, ≥",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-21",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use the concepts and vocabulary of prime numbers, factors (or divisors), multiples, common factors, common multiples, highest common factor, lowest common multiple, prime factorisation, including using product notation and the unique factorisation property",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-22",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use the 4 operations, including formal written methods, applied to integers, decimals, proper and improper fractions, and mixed numbers, all both positive and negative",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-23",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use conventional notation for the priority of operations, including brackets, powers, roots and reciprocals",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-24",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Recognise and use relationships between operations including inverse operations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-25",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use integer powers and associated real roots (square, cube and higher), recognise powers of 2, 3, 4, 5 and distinguish between exact representations of roots and their decimal approximations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-26",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Interpret and compare numbers in standard form A x 10^n 1≤A<10, where n is a positive or negative integer or 0",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-27",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Work interchangeably with terminating decimals and their corresponding fractions (such as 3.5 and 7/2 or 0.375 and 3/8)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-28",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Define percentage as ‘number of parts per hundred’, interpret percentages and percentage changes as a fraction or a decimal, interpret these multiplicatively, express 1 quantity as a percentage of another, compare 2 quantities using percentages, and work with percentages greater than 100%",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-29",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Interpret fractions and percentages as operators",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-30",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use standard units of mass, length, time, money and other measures, including with decimal quantities",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-31",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Round numbers and measures to an appropriate degree of accuracy (for example, to a number of decimal places or significant figures)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-32",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use approximation through rounding to estimate answers and calculate possible resulting errors expressed using inequality notation a<x≤b",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-33",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Use a calculator and other technologies to calculate results accurately and then interpret them appropriately",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-34",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Number",
+   "text": "Appreciate the infinite nature of the sets of integers, real and rational numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-35",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Use and interpret algebraic notation, including: ab in place of a × b; 3y in place of y + y + y and 3 × y; a² in place of a × a, a³ in place of a × a × a; a²b in place of a × a × b; a/b in place of a ÷ b; coefficients written as fractions rather than as decimals; brackets",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-36",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Substitute numerical values into formulae and expressions, including scientific formulae",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-37",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Understand and use the concepts and vocabulary of expressions, equations, inequalities, terms and factors",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-38",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Simplify and manipulate algebraic expressions to maintain equivalence by: collecting like terms; multiplying a single term over a bracket; taking out common factors; expanding products of 2 or more binomials",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-39",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Understand and use standard mathematical formulae; rearrange formulae to change the subject",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-40",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Model situations or procedures by translating them into algebraic expressions or formulae and by using graphs",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-41",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Use algebraic methods to solve linear equations in 1 variable (including all forms that require rearrangement)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-42",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Work with coordinates in all 4 quadrants",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-43",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Recognise, sketch and produce graphs of linear and quadratic functions of 1 variable with appropriate scaling, using equations in x and y and the Cartesian plane",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-44",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Interpret mathematical relationships both algebraically and graphically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-45",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Reduce a given linear equation in 2 variables to the standard form y = mx + c; calculate and interpret gradients and intercepts of graphs of such linear equations numerically, graphically and algebraically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-46",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Use linear and quadratic graphs to estimate values of y for given values of x and vice versa and to find approximate solutions of simultaneous linear equations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-47",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Find approximate solutions to contextual problems from given graphs of a variety of functions, including piece-wise linear, exponential and reciprocal graphs",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-48",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Generate terms of a sequence from either a term-to-term or a position-to-term rule",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-49",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Recognise arithmetic sequences and find the nth term",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-50",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Algebra",
+   "text": "Recognise geometric sequences and appreciate other sequences that arise",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-51",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Change freely between related standard units (for example time, length, area, volume/capacity, mass)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-52",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Use scale factors, scale diagrams and maps",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-53",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Express 1 quantity as a fraction of another, where the fraction is less than 1 and greater than 1",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-54",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Use ratio notation, including reduction to simplest form",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-55",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Divide a given quantity into 2 parts in a given part:part or part:whole ratio; express the division of a quantity into 2 parts as a ratio",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-56",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Understand that a multiplicative relationship between 2 quantities can be expressed as a ratio or a fraction",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-57",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Relate the language of ratios and the associated calculations to the arithmetic of fractions and to linear functions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-58",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Solve problems involving percentage change, including: percentage increase, decrease and original value problems and simple interest in financial mathematics",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-59",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Solve problems involving direct and inverse proportion, including graphical and algebraic representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-60",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Use compound units such as speed, unit pricing and density to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-61",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Derive and apply formulae to calculate and solve problems involving: perimeter and area of triangles, parallelograms, trapezia, volume of cuboids (including cubes) and other prisms (including cylinders)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-62",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Calculate and solve problems involving: perimeters of 2-D shapes (including circles), areas of circles and composite shapes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-63",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Draw and measure line segments and angles in geometric figures, including interpreting scale drawings",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-64",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Derive and use the standard ruler and compass constructions (perpendicular bisector of a line segment, constructing a perpendicular to a given line from/at a given point, bisecting a given angle); recognise and use the perpendicular distance from a point to a line as the shortest distance to the line",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-65",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Describe, sketch and draw using conventional terms and notations: points, lines, parallel lines, perpendicular lines, right angles, regular polygons, and other polygons that are reflectively and rotationally symmetric",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-66",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Use the standard conventions for labelling the sides and angles of triangle ABC, and know and use the criteria for congruence of triangles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-67",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Derive and illustrate properties of triangles, quadrilaterals, circles, and other plane figures (for example, equal lengths and angles) using appropriate language and technologies",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-68",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Identify properties of, and describe the results of, translations, rotations and reflections applied to given figures",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-69",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Identify and construct congruent triangles, and construct similar shapes by enlargement, with and without coordinate grids",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-70",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Apply the properties of angles at a point, angles at a point on a straight line, vertically opposite angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-71",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Understand and use the relationship between parallel lines and alternate and corresponding angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-72",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Derive and use the sum of angles in a triangle and use it to deduce the angle sum in any polygon, and to derive properties of regular polygons",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-73",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Apply angle facts, triangle congruence, similarity and properties of quadrilaterals to derive results about angles and sides, including Pythagoras’ Theorem, and use known results to obtain simple proofs",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-74",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Use Pythagoras’ Theorem and trigonometric ratios in similar triangles to solve problems involving right-angled triangles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-75",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Use the properties of faces, surfaces, edges and vertices of cubes, cuboids, prisms, cylinders, pyramids, cones and spheres to solve problems in 3-D",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-76",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Geometry and measures",
+   "text": "Interpret mathematical relationships both algebraically and geometrically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-77",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Probability",
+   "text": "Record, describe and analyse the frequency of outcomes of simple probability experiments involving randomness, fairness, equally and unequally likely outcomes, using appropriate language and the 0-1 probability scale",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-78",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Probability",
+   "text": "Understand that the probabilities of all possible outcomes sum to 1",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-79",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Probability",
+   "text": "Enumerate sets and unions/intersections of sets systematically, using tables, grids and Venn diagrams",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-80",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Probability",
+   "text": "Generate theoretical sample spaces for single and combined events with equally likely, mutually exclusive outcomes and use these to calculate theoretical probabilities",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-81",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Statistics",
+   "text": "Describe, interpret and compare observed distributions of a single variable through: appropriate graphical representation involving discrete, continuous and grouped data; and appropriate measures of central tendency (mean, mode, median) and spread (range, consideration of outliers)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-82",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Statistics",
+   "text": "Construct and interpret appropriate tables, charts, and diagrams, including frequency tables, bar charts, pie charts, and pictograms for categorical data, and vertical line (or bar) charts for ungrouped and grouped numerical data",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS3-83",
+   "subject": "maths",
+   "stage": "KS3",
+   "strand": "Statistics",
+   "text": "Describe simple mathematical relationships between 2 variables (bivariate data) in observational and experimental contexts and illustrate using scatter graphs",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-01",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Scientific attitudes",
+   "text": "Pay attention to objectivity and concern for accuracy, precision, repeatability and reproducibility",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-02",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Scientific attitudes",
+   "text": "Understand that scientific methods and theories develop as earlier explanations are modified to take account of new evidence and ideas, together with the importance of publishing results and peer review",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-03",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Scientific attitudes",
+   "text": "Evaluate risks",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-04",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Ask questions and develop a line of enquiry based on observations of the real world, alongside prior knowledge and experience",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-05",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Make predictions using scientific knowledge and understanding",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-06",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Select, plan and carry out the most appropriate types of scientific enquiries to test predictions, including identifying independent, dependent and control variables",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-07",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Use appropriate techniques, apparatus, and materials during fieldwork and laboratory work, paying attention to health and safety",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-08",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Make and record observations and measurements using a range of methods for different investigations; and evaluate the reliability of methods and suggest possible improvements",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-09",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Experimental skills and investigations",
+   "text": "Apply sampling techniques",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-10",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Apply mathematical concepts and calculate results",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-11",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Present observations and data using appropriate methods, including tables and graphs",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-12",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Interpret observations and data, including identifying patterns and using observations, measurements and data to draw conclusions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-13",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Present reasoned explanations, including explaining data in relation to predictions and hypotheses",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-14",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Evaluate data, showing awareness of potential sources of random and systematic error",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-15",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Analysis and evaluation",
+   "text": "Identify further questions arising from their results",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-16",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Measurement",
+   "text": "Understand and use SI units and IUPAC (International Union of Pure and Applied Chemistry) chemical nomenclature",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-17",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Measurement",
+   "text": "Use and derive simple equations and carry out appropriate calculations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-18",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Working scientifically: Measurement",
+   "text": "Undertake basic data analysis including simple statistical techniques",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-19",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "Cells as the fundamental unit of living organisms, including how to observe, interpret and record cell structure using a light microscope",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-20",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "The functions of the cell wall, cell membrane, cytoplasm, nucleus, vacuole, mitochondria and chloroplasts",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-21",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "The similarities and differences between plant and animal cells",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-22",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "The role of diffusion in the movement of materials in and between cells",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-23",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "The structural adaptations of some unicellular organisms",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-24",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cells and organisation",
+   "text": "The hierarchical organisation of multicellular organisms: from cells to tissues to organs to systems to organisms",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-25",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: The skeletal and muscular systems",
+   "text": "The structure and functions of the human skeleton, to include support, protection, movement and making blood cells",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-26",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: The skeletal and muscular systems",
+   "text": "Biomechanics – the interaction between skeleton and muscles, including the measurement of force exerted by different muscles",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-27",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: The skeletal and muscular systems",
+   "text": "The function of muscles and examples of antagonistic muscles",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-28",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "The content of a healthy human diet: carbohydrates, lipids (fats and oils), proteins, vitamins, minerals, dietary fibre and water, and why each is needed",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-29",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "Calculations of energy requirements in a healthy daily diet",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-30",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "The consequences of imbalances in the diet, including obesity, starvation and deficiency diseases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-31",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "The tissues and organs of the human digestive system, including adaptations to function and how the digestive system digests food (enzymes simply as biological catalysts)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-32",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "The importance of bacteria in the human digestive system",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-33",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Nutrition and digestion",
+   "text": "Plants making carbohydrates in their leaves by photosynthesis and gaining mineral nutrients and water from the soil via their roots",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-34",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Gas exchange systems",
+   "text": "The structure and functions of the gas exchange system in humans, including adaptations to function",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-35",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Gas exchange systems",
+   "text": "The mechanism of breathing to move air in and out of the lungs, using a pressure model to explain the movement of gases, including simple measurements of lung volume",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-36",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Gas exchange systems",
+   "text": "The impact of exercise, asthma and smoking on the human gas exchange system",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-37",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Gas exchange systems",
+   "text": "The role of leaf stomata in gas exchange in plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-38",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Reproduction",
+   "text": "Reproduction in humans (as an example of a mammal), including the structure and function of the male and female reproductive systems, menstrual cycle (without details of hormones), gametes, fertilisation, gestation and birth, to include the effect of maternal lifestyle on the foetus through the placenta",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-39",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Reproduction",
+   "text": "Reproduction in plants, including flower structure, wind and insect pollination, fertilisation, seed and fruit formation and dispersal, including quantitative investigation of some dispersal mechanisms",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-40",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Health",
+   "text": "The effects of recreational drugs (including substance misuse) on behaviour, health and life processes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-41",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Photosynthesis",
+   "text": "The reactants in, and products of, photosynthesis, and a word summary for photosynthesis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-42",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Photosynthesis",
+   "text": "The dependence of almost all life on Earth on the ability of photosynthetic organisms, such as plants and algae, to use sunlight in photosynthesis to build organic molecules that are an essential energy store and to maintain levels of oxygen and carbon dioxide in the atmosphere",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-43",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Photosynthesis",
+   "text": "The adaptations of leaves for photosynthesis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-44",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cellular respiration",
+   "text": "Aerobic and anaerobic respiration in living organisms, including the breakdown of organic molecules to enable all the other chemical processes necessary for life",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-45",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cellular respiration",
+   "text": "A word summary for aerobic respiration",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-46",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cellular respiration",
+   "text": "The process of anaerobic respiration in humans and micro-organisms, including fermentation, and a word summary for anaerobic respiration",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-47",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Cellular respiration",
+   "text": "The differences between aerobic and anaerobic respiration in terms of the reactants, the products formed and the implications for the organism",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-48",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Relationships in an ecosystem",
+   "text": "The interdependence of organisms in an ecosystem, including food webs and insect pollinated crops",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-49",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Relationships in an ecosystem",
+   "text": "The importance of plant reproduction through insect pollination in human food security",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-50",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Relationships in an ecosystem",
+   "text": "How organisms affect, and are affected by, their environment, including the accumulation of toxic materials",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-51",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "Heredity as the process by which genetic information is transmitted from one generation to the next",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-52",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "A simple model of chromosomes, genes and DNA in heredity, including the part played by Watson, Crick, Wilkins and Franklin in the development of the DNA model",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-53",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "Differences between species",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-54",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "The variation between individuals within a species being continuous or discontinuous, to include measurement and graphical representation of variation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-55",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "The variation between species and between individuals of the same species meaning some organisms compete more successfully, which can drive natural selection",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-56",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "Changes in the environment which may leave individuals within a species, and some entire species, less well adapted to compete successfully and reproduce, which in turn may lead to extinction",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-57",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Biology: Inheritance, chromosomes, DNA and genes",
+   "text": "The importance of maintaining biodiversity and the use of gene banks to preserve hereditary material",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-58",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The particulate nature of matter",
+   "text": "The properties of the different states of matter (solid, liquid and gas) in terms of the particle model, including gas pressure",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-59",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The particulate nature of matter",
+   "text": "Changes of state in terms of the particle model",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-60",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Atoms, elements and compounds",
+   "text": "A simple (Dalton) atomic model",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-61",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Atoms, elements and compounds",
+   "text": "Differences between atoms, elements and compounds",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-62",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Atoms, elements and compounds",
+   "text": "Chemical symbols and formulae for elements and compounds",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-63",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Atoms, elements and compounds",
+   "text": "Conservation of mass changes of state and chemical reactions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-64",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Pure and impure substances",
+   "text": "The concept of a pure substance",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-65",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Pure and impure substances",
+   "text": "Mixtures, including dissolving",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-66",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Pure and impure substances",
+   "text": "Diffusion in terms of the particle model",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-67",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Pure and impure substances",
+   "text": "Simple techniques for separating mixtures: filtration, evaporation, distillation and chromatography",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-68",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Pure and impure substances",
+   "text": "The identification of pure substances",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-69",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Chemical reactions as the rearrangement of atoms",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-70",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Representing chemical reactions using formulae and using equations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-71",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Combustion, thermal decomposition, oxidation and displacement reactions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-72",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Defining acids and alkalis in terms of neutralisation reactions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-73",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "The pH scale for measuring acidity/alkalinity; and indicators",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-74",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Reactions of acids with metals to produce a salt plus hydrogen",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-75",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "Reactions of acids with alkalis to produce a salt plus water",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-76",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Chemical reactions",
+   "text": "What catalysts do",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-77",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Energetics",
+   "text": "Energy changes on changes of state (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-78",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Energetics",
+   "text": "Exothermic and endothermic chemical reactions (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-79",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "The varying physical and chemical properties of different elements",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-80",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "The principles underpinning the Mendeleev periodic table",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-81",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "The periodic table: periods and groups; metals and non-metals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-82",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "How patterns in reactions can be predicted with reference to the periodic table",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-83",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "The properties of metals and non-metals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-84",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: The periodic table",
+   "text": "The chemical properties of metal and non-metal oxides with respect to acidity",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-85",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Materials",
+   "text": "The order of metals and carbon in the reactivity series",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-86",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Materials",
+   "text": "The use of carbon in obtaining metals from metal oxides",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-87",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Materials",
+   "text": "Properties of ceramics, polymers and composites (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-88",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "The composition of the Earth",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-89",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "The structure of the Earth",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-90",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "The rock cycle and the formation of igneous, sedimentary and metamorphic rocks",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-91",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "Earth as a source of limited resources and the efficacy of recycling",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-92",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "The composition of the atmosphere",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-93",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Chemistry: Earth and atmosphere",
+   "text": "The production of carbon dioxide by human activity and the impact on climate",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-94",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Calculation of fuel uses and costs in the domestic context",
+   "text": "Comparing energy values of different foods (from labels) (kJ)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-95",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Calculation of fuel uses and costs in the domestic context",
+   "text": "Comparing power ratings of appliances in watts (W, kW)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-96",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Calculation of fuel uses and costs in the domestic context",
+   "text": "Comparing amounts of energy transferred (J, kJ, kW hour)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-97",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Calculation of fuel uses and costs in the domestic context",
+   "text": "Domestic fuel bills, fuel use and costs",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-98",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Calculation of fuel uses and costs in the domestic context",
+   "text": "Fuels and energy resources",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-99",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy changes and transfers",
+   "text": "Simple machines give bigger force but at the expense of smaller movement (and vice versa): product of force and displacement unchanged",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-100",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy changes and transfers",
+   "text": "Heating and thermal equilibrium: temperature difference between 2 objects leading to energy transfer from the hotter to the cooler one, through contact (conduction) or radiation; such transfers tending to reduce the temperature difference; use of insulators",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-101",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy changes and transfers",
+   "text": "Other processes that involve energy transfer: changing motion, dropping an object, completing an electrical circuit, stretching a spring, metabolism of food, burning fuels",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-102",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Changes in systems",
+   "text": "Energy as a quantity that can be quantified and calculated; the total energy has the same value before and after a change",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-103",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Changes in systems",
+   "text": "Comparing the starting with the final conditions of a system and describing increases and decreases in the amounts of energy associated with movements, temperatures, changes in positions in a field, in elastic distortions and in chemical compositions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-104",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Changes in systems",
+   "text": "Using physical processes and mechanisms, rather than energy, to explain the intermediate steps that bring about such changes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-105",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Describing motion",
+   "text": "Speed and the quantitative relationship between average speed, distance and time (speed = distance ÷ time)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-106",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Describing motion",
+   "text": "The representation of a journey on a distance-time graph",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-107",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Describing motion",
+   "text": "Relative motion: trains and cars passing one another",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-108",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Forces as pushes or pulls, arising from the interaction between 2 objects",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-109",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Using force arrows in diagrams, adding forces in 1 dimension, balanced and unbalanced forces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-110",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Moment as the turning effect of a force",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-111",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Forces: associated with deforming objects; stretching and squashing – springs; with rubbing and friction between surfaces, with pushing things out of the way; resistance to motion of air and water",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-112",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Forces measured in newtons, measurements of stretch or compression as force is changed",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-113",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Force-extension linear relation; Hooke’s Law as a special case",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-114",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Work done and energy changes on deformation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-115",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces",
+   "text": "Non-contact forces: gravity forces acting at a distance on Earth and in space, forces between magnets, and forces due to static electricity",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-116",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Pressure in fluids",
+   "text": "Atmospheric pressure, decreases with increase of height as weight of air above decreases with height",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-117",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Pressure in fluids",
+   "text": "Pressure in liquids, increasing with depth; upthrust effects, floating and sinking",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-118",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Pressure in fluids",
+   "text": "Pressure measured by ratio of force over area – acting normal to any surface",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-119",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Balanced forces",
+   "text": "Opposing forces and equilibrium: weight held by stretched spring or supported on a compressed surface",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-120",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces and motion",
+   "text": "Forces being needed to cause objects to stop or start moving, or to change their speed or direction of motion (qualitative only)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-121",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Forces and motion",
+   "text": "Change depending on direction of force and its size",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-122",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Observed waves",
+   "text": "Waves on water as undulations which travel through water with transverse motion; these waves can be reflected, and add or cancel – superposition",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-123",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Sound waves",
+   "text": "Frequencies of sound waves, measured in hertz (Hz); echoes, reflection and absorption of sound",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-124",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Sound waves",
+   "text": "Sound needs a medium to travel, the speed of sound in air, in water, in solids",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-125",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Sound waves",
+   "text": "Sound produced by vibrations of objects, in loudspeakers, detected by their effects on microphone diaphragm and the ear drum; sound waves are longitudinal",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-126",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Sound waves",
+   "text": "The auditory range of humans and animals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-127",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy and waves",
+   "text": "Pressure waves transferring energy; use for cleaning and physiotherapy by ultrasound; waves transferring information for conversion to electrical signals by microphone",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-128",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "The similarities and differences between light waves and waves in matter",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-129",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "Light waves travelling through a vacuum; speed of light",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-130",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "The transmission of light through materials: absorption, diffuse scattering and specular reflection at a surface",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-131",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "Use of ray model to explain imaging in mirrors, the pinhole camera, the refraction of light and action of convex lens in focusing (qualitative); the human eye",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-132",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "Light transferring energy from source to absorber, leading to chemical and electrical effects; photosensitive material in the retina and in cameras",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-133",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Light waves",
+   "text": "Colours and the different frequencies of light, white light and prisms (qualitative only); differential colour effects in absorption and diffuse reflection",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-134",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Current electricity",
+   "text": "Electric current, measured in amperes, in circuits, series and parallel circuits, currents add where branches meet and current as flow of charge",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-135",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Current electricity",
+   "text": "Potential difference, measured in volts, battery and bulb ratings; resistance, measured in ohms, as the ratio of potential difference (p.d.) to current",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-136",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Current electricity",
+   "text": "Differences in resistance between conducting and insulating components (quantitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-137",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Static electricity",
+   "text": "Separation of positive or negative charges when objects are rubbed together: transfer of electrons, forces between charged objects",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-138",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Static electricity",
+   "text": "The idea of electric field, forces acting across the space between objects not in contact",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-139",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Magnetism",
+   "text": "Magnetic poles, attraction and repulsion",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-140",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Magnetism",
+   "text": "Magnetic fields by plotting with compass, representation by field lines",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-141",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Magnetism",
+   "text": "Earth’s magnetism, compass and navigation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-142",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Magnetism",
+   "text": "The magnetic effect of a current, electromagnets, DC motors (principles only)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-143",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Physical changes",
+   "text": "Conservation of material and of mass, and reversibility, in melting, freezing, evaporation, sublimation, condensation, dissolving",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-144",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Physical changes",
+   "text": "Similarities and differences, including density differences, between solids, liquids and gases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-145",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Physical changes",
+   "text": "Brownian motion in gases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-146",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Physical changes",
+   "text": "Diffusion in liquids and gases driven by differences in concentration",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-147",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Physical changes",
+   "text": "The difference between chemical and physical changes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-148",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Particle model",
+   "text": "The differences in arrangements, in motion and in closeness of particles explaining changes of state, shape and density; the anomaly of ice-water transition",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-149",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Particle model",
+   "text": "Atoms and molecules as particles",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-150",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy in matter",
+   "text": "Changes with temperature in motion and spacing of particles",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-151",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Energy in matter",
+   "text": "Internal energy stored in materials",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-152",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Space physics",
+   "text": "Gravity force, weight = mass x gravitational field strength (g), on Earth g=10 N/kg, different on other planets and stars; gravity forces between Earth and Moon, and between Earth and sun (qualitative only)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-153",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Space physics",
+   "text": "Our sun as a star, other stars in our galaxy, other galaxies",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-154",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Space physics",
+   "text": "The seasons and the Earth’s tilt, day length at different times of year, in different hemispheres",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS3-155",
+   "subject": "science",
+   "stage": "KS3",
+   "strand": "Physics: Space physics",
+   "text": "The light year as a unit of astronomical distance",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-01",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The development of Church, state and society in Medieval Britain 1066-1509",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-02",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The development of Church, state and society in Britain 1509-1745",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-03",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Ideas, political power, industry and empire: Britain, 1745-1901",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-04",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Challenges for Britain, Europe and the wider world 1901 to the present day",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-05",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "A local history study",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-06",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The study of an aspect or theme in British history that consolidates and extends pupils’ chronological knowledge from before 1066",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS3-07",
+   "subject": "history",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "At least one study of a significant society or issue in world history and its interconnections with other world developments (for example, Mughal India 1526-1857; China’s Qing dynasty 1644-1911; Changing Russian empires c.1800-1989; USA in the 20th century)",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-01",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Locational knowledge",
+   "text": "Extend their locational knowledge and deepen their spatial awareness of the world’s countries, using maps of the world to focus on Africa, Russia, Asia (including China and India), and the Middle East, focusing on their environmental regions, including polar and hot deserts, key physical and human characteristics, countries and major cities",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-02",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Place knowledge",
+   "text": "Understand geographical similarities, differences and links between places through the study of the human and physical geography of a region in Africa and a region in Asia",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-03",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Human and physical geography",
+   "text": "Understand, through the use of detailed place-based exemplars at a variety of scales, the key processes in: physical geography relating to: geological timescales and plate tectonics; rocks, weathering and soils; weather and climate, including the change in climate from the Ice Age to the present; and glaciation, hydrology and coasts",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-04",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Human and physical geography",
+   "text": "Understand, through the use of detailed place-based exemplars at a variety of scales, the key processes in: human geography relating to: population and urbanisation; international development; economic activity in the primary, secondary, tertiary and quaternary sectors; and the use of natural resources",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-05",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Human and physical geography",
+   "text": "Understand how human and physical processes interact to influence and change landscapes, environments and the climate; and how human activity relies on the effective functioning of natural systems",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-06",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Build on their knowledge of globes, maps and atlases, and apply and develop this knowledge routinely in the classroom and in the field",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-07",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Interpret Ordnance Survey maps in the classroom and the field, including using grid references and scale, topographical and other thematic mapping, and aerial and satellite photographs",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-08",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Use Geographical Information Systems (GIS) to view, analyse and interpret places and data",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS3-09",
+   "subject": "geography",
+   "stage": "KS3",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Use fieldwork in contrasting locations to collect, analyse and draw conclusions from geographical data, using multiple sources of increasingly complex information",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-01",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Design, use and evaluate computational abstractions that model the state and behaviour of real-world problems and physical systems",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-02",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand several key algorithms that reflect computational thinking (for example, ones for sorting and searching); use logical reasoning to compare the utility of alternative algorithms for the same problem",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-03",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Use 2 or more programming languages, at least one of which is textual, to solve a variety of computational problems; make appropriate use of data structures (for example, lists, tables or arrays); design and develop modular programs that use procedures or functions",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-04",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand simple Boolean logic (for example, AND, OR and NOT) and some of its uses in circuits and programming; understand how numbers can be represented in binary, and be able to carry out simple operations on binary numbers (for example, binary addition, and conversion between binary and decimal)",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-05",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand the hardware and software components that make up computer systems, and how they communicate with one another and with other systems",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-06",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand how instructions are stored and executed within a computer system; understand how data of various types (including text, sounds and pictures) can be represented and manipulated digitally, in the form of binary digits",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-07",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Undertake creative projects that involve selecting, using, and combining multiple applications, preferably across a range of devices, to achieve challenging goals, including collecting and analysing data and meeting the needs of known users",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-08",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Create, reuse, revise and repurpose digital artefacts for a given audience, with attention to trustworthiness, design and usability",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS3-09",
+   "subject": "computing",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand a range of ways to use technology safely, respectfully, responsibly and securely, including protecting their online identity and privacy; recognise inappropriate content, contact and conduct, and know how to report concerns",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-01",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Play and perform confidently in a range of solo and ensemble contexts using their voice, playing instruments musically, fluently and with accuracy and expression",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-02",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Improvise and compose; and extend and develop musical ideas by drawing on a range of musical structures, styles, genres and traditions",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-03",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Use staff and other relevant notations appropriately and accurately in a range of musical styles, genres and traditions",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-04",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Identify and use the interrelated dimensions of music expressively and with increasing sophistication, including use of tonalities, different types of scales and other musical devices",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-05",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Listen with increasing discrimination to a wide range of music from great composers and musicians",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS3-06",
+   "subject": "music",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Develop a deepening understanding of the music that they perform and to which they listen, and its history",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-01",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Use a range of tactics and strategies to overcome opponents in direct competition through team and individual games (for example, badminton, basketball, cricket, football, hockey, netball, rounders, rugby and tennis)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-02",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Develop their technique and improve their performance in other competitive sports (for example, athletics and gymnastics)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-03",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Perform dances using advanced dance techniques in a range of dance styles and forms",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-04",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Take part in outdoor and adventurous activities which present intellectual and physical challenges and be encouraged to work in a team, building on trust and developing skills to solve problems, either individually or as a group",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-05",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Analyse their performances compared to previous ones and demonstrate improvement to achieve their personal best",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS3-06",
+   "subject": "pe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Take part in competitive sports and activities outside school through community links or sports clubs",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS3-01",
+   "subject": "art",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "To use a range of techniques to record their observations in sketchbooks, journals and other media as a basis for exploring their ideas",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS3-02",
+   "subject": "art",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "To use a range of techniques and media, including painting",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS3-03",
+   "subject": "art",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "To increase their proficiency in the handling of different materials",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS3-04",
+   "subject": "art",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "To analyse and evaluate their own work, and that of others, in order to strengthen the visual impact or applications of their work",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS3-05",
+   "subject": "art",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "About the history of art, craft, design and architecture, including periods, styles and major movements from ancient times up to the present day",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-01",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Design",
+   "text": "Use research and exploration, such as the study of different cultures, to identify and understand user needs",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-02",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Design",
+   "text": "Identify and solve their own design problems and understand how to reformulate problems given to them",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-03",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Design",
+   "text": "Develop specifications to inform the design of innovative, functional, appealing products that respond to needs in a variety of situations",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-04",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Design",
+   "text": "Use a variety of approaches (for example, biomimicry and user-centred design) to generate creative ideas and avoid stereotypical responses",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-05",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Design",
+   "text": "Develop and communicate design ideas using annotated sketches, detailed plans, 3-D and mathematical modelling, oral and digital presentations",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-06",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Make",
+   "text": "Select from and use specialist tools, techniques, processes, equipment and machinery precisely, including computer-aided manufacture",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-07",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Make",
+   "text": "Select from and use a wider, more complex range of materials, components and ingredients, taking into account their properties",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-08",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Evaluate",
+   "text": "Analyse the work of past and present professionals and others to develop and broaden their understanding",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-09",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Evaluate",
+   "text": "Investigate new and emerging technologies",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-10",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Evaluate",
+   "text": "Test, evaluate and refine their ideas and products against a specification, taking into account the views of intended users and other interested groups",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-11",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Evaluate",
+   "text": "Understand developments in design and technology, its impact on individuals, society and the environment, and the responsibilities of designers, engineers and technologists",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-12",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Technical knowledge",
+   "text": "Understand and use the properties of materials and the performance of structural elements to achieve functioning solutions",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-13",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Technical knowledge",
+   "text": "Understand how more advanced mechanical systems used in their products enable changes in movement and force",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-14",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Technical knowledge",
+   "text": "Understand how more advanced electrical and electronic systems can be powered and used in their products (for example, circuits with heat, light, sound and movement as inputs and outputs)",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-15",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Technical knowledge",
+   "text": "Apply computing and use electronics to embed intelligence in products that respond to inputs (for example, sensors) and control outputs (for example, actuators) using programmable components (for example, microcontrollers)",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-16",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand and apply the principles of nutrition and health",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-17",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Cook a repertoire of predominantly savoury dishes so that they are able to feed themselves and others a healthy and varied diet",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-18",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Become competent in a range of cooking techniques (for example, selecting and preparing ingredients; using utensils and electrical equipment; applying heat in different ways; using awareness of taste, texture and smell to decide how to season dishes and combine ingredients; adapting and using their own recipes)",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS3-19",
+   "subject": "dt",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "Understand the source, seasonality and characteristics of a broad range of ingredients",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-01",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Identify and use tenses or other structures which convey the present, past, and future as appropriate to the language being studied",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-02",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Use and manipulate a variety of key grammatical structures and patterns, including voices and moods, as appropriate",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-03",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Develop and use a wide-ranging and deepening vocabulary that goes beyond their immediate needs and interests, allowing them to give and justify opinions and take part in discussion about wider issues",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-04",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Grammar and vocabulary",
+   "text": "Use accurate grammar, spelling and punctuation",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-05",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Listen to a variety of forms of spoken language to obtain information and respond appropriately",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-06",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Transcribe words and short sentences that they hear with increasing accuracy",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-07",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Initiate and develop conversations, coping with unfamiliar language and unexpected responses, making use of important social conventions such as formal modes of address",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-08",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Express and develop ideas clearly and with increasing accuracy, both orally and in writing",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-09",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Speak coherently and confidently, with increasingly accurate pronunciation and intonation",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-10",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Read and show comprehension of original and adapted materials from a range of different sources, understanding the purpose, important ideas and details, and provide an accurate English translation of short, suitable material",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-11",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Read literary texts in the language (such as stories, songs, poems and letters) to stimulate ideas, develop creative expression and expand understanding of the language and culture",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS3-12",
+   "subject": "languages",
+   "stage": "KS3",
+   "strand": "Linguistic competence",
+   "text": "Write prose using an increasingly wide range of grammar and vocabulary, write creatively to express their own ideas and opinions, and translate short written text accurately into the foreign language",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-01",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The development of the political system of democratic government in the United Kingdom, including the roles of citizens, Parliament and the monarch",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-02",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The operation of Parliament, including voting and elections, and the role of political parties",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-03",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The precious liberties enjoyed by the citizens of the United Kingdom",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-04",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The nature of rules and laws and the justice system, including the role of the police and the operation of courts and tribunals",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-05",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The roles played by public institutions and voluntary groups in society, and the ways in which citizens work together to improve their communities, including opportunities to participate in school-based activities",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS3-06",
+   "subject": "pshe",
+   "stage": "KS3",
+   "strand": "Subject content",
+   "text": "The functions and uses of money, the importance and practice of budgeting, and managing risk",
+   "statutory": true
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Behind an existing reverse proxy on a shared Docker network (e.g. Caddy on proxy_net):
+# copy to docker-compose.override.yml. The app then isn't published on a host port.
+services:
+  app:
+    ports: !reset []
+    networks:
+      - internal
+      - proxy_net
+
+networks:
+  proxy_net:
+    external: true

@@ -1,0 +1,2452 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "england-ks4",
+ "name": "England National Curriculum, Key Stage 4",
+ "region": "england",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (National Curriculum in England, Department for Education).",
+ "source": "https://www.gov.uk/government/collections/national-curriculum",
+ "objectives": [
+  {
+   "code": "EN-KS4-01",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: reading a wide range of high-quality, challenging, classic literature and extended literary non-fiction, such as essays, reviews and journalism. This writing should include whole texts",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-02",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: at least one play by Shakespeare",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-03",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: works from the 19th, 20th and 21st centuries",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-04",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: poetry since 1789, including representative Romantic poetry",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-05",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: re-reading literature and other writing as a basis for making comparisons",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-06",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Read and appreciate the depth and power of the English literary heritage through: choosing and reading books independently for challenge, interest and enjoyment",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-07",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: reading in different ways for different purposes, summarising and synthesising ideas and information, and evaluating their usefulness for particular purposes",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-08",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: drawing on knowledge of the purpose, audience for and context of the writing, including its social, historical and cultural context and the literary tradition to which it belongs, to inform evaluation",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-09",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: identifying and interpreting themes, ideas and information",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-10",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: exploring aspects of plot, characterisation, events and settings, the relationships between them and their effects",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-11",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: seeking evidence in the text to support a point of view, including justifying inferences with evidence",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-12",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: distinguishing between statements that are supported by evidence and those that are not, and identifying bias and misuse of evidence",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-13",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: analysing a writer’s choice of vocabulary, form, grammatical and structural features, and evaluating their effectiveness and impact",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-14",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Understand and critically evaluate texts through: making critical comparisons, referring to the contexts, themes, characterisation, style and literary quality of texts, and drawing on knowledge and skills from wider reading",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-15",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Reading",
+   "text": "Make an informed personal response, recognising that other responses to a text are possible and evaluating these",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-16",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: adapting their writing for a wide range of purposes and audiences: to describe, narrate, explain, instruct, give and respond to information, and argue",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-17",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: selecting and organising ideas, facts and key points, and citing evidence, details and quotation effectively and pertinently for support and emphasis",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-18",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Writing",
+   "text": "Write accurately, fluently, effectively and at length for pleasure and information through: selecting, and using judiciously, vocabulary, grammar, form, and structural and organisational features, including rhetorical devices, to reflect audience, purpose and context, and using Standard English where appropriate",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-19",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Writing",
+   "text": "Make notes, draft and write, including using information provided by others (e.g. writing a letter from key points provided; drawing on and using information from a presentation)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-20",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Writing",
+   "text": "Revise, edit and proof-read through: reflecting on whether their draft achieves the intended impact; restructuring their writing, and amending its grammar and vocabulary to improve coherence, consistency, clarity and overall effectiveness; paying attention to the accuracy and effectiveness of grammar, punctuation and spelling",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-21",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: studying their effectiveness and impact in the texts they read",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-22",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: drawing on new vocabulary and grammatical constructions from their reading and listening, and using these consciously in their writing and speech to achieve particular effects",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-23",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: analysing some of the differences between spoken and written language, including differences associated with formal and informal registers, and between Standard English and other varieties of English",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-24",
+   "subject": "writing",
+   "stage": "KS4",
+   "strand": "Grammar and vocabulary",
+   "text": "Consolidate and build on their knowledge of grammar and vocabulary through: using linguistic and literary terminology accurately and confidently in discussing reading, writing and spoken language",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-25",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: using Standard English when the context and audience require it",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-26",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: working effectively in groups of different sizes and taking on required roles, including leading and managing discussions, involving others productively, reviewing and summarising, and contributing to meeting goals/deadlines",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-27",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: listening to and building on the contributions of others, asking questions to clarify and inform, and challenging courteously when necessary",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-28",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: planning for different purposes and audiences, including selecting and organising information and ideas effectively and persuasively for formal spoken presentations and debates",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-29",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: listening and responding in a variety of different contexts, both formal and informal, and evaluating content, viewpoints, evidence and aspects of presentation",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS4-30",
+   "subject": "reading",
+   "stage": "KS4",
+   "strand": "Spoken English",
+   "text": "Speak confidently, audibly and effectively, including through: improvising, rehearsing and performing play scripts and poetry in order to generate language and discuss language use and meaning, using role, intonation, tone, volume, mood, silence, stillness and action to add impact",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-01",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Learn the mathematical content for all pupils (shown without curly braces)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-02",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Learn the additional mathematical content for more highly attaining pupils (shown in curly braces { })",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-03",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Consolidate their numerical and mathematical capability from key stage 3 and extend their understanding of the number system to include powers, roots {and fractional indices}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-04",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Select and use appropriate calculation strategies to solve increasingly complex problems, including exact calculations involving multiples of π {and surds}, use of standard form and application and interpretation of limits of accuracy",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-05",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Consolidate their algebraic capability from key stage 3 and extend their understanding of algebraic simplification and manipulation to include quadratic expressions, {and expressions involving surds and algebraic fractions}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-06",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Extend fluency with expressions and equations from key stage 3, to include quadratic equations, simultaneous equations and inequalities",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-07",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Move freely between different numerical, algebraic, graphical and diagrammatic representations, including of linear, quadratic, reciprocal, {exponential and trigonometric} functions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-08",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Develop fluency",
+   "text": "Use mathematical language and properties precisely",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-09",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Extend and formalise their knowledge of ratio and proportion, including trigonometric ratios, in working with measures and geometry, and in working with proportional relations algebraically and graphically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-10",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Extend their ability to identify variables and express relations between variables algebraically and graphically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-11",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Make and test conjectures about the generalisations that underlie patterns and relationships; look for proofs or counter-examples; begin to use algebra to support and construct arguments {and proofs}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-12",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Reason deductively in geometry, number and algebra, including using geometrical constructions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-13",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Interpret when the structure of a numerical problem requires additive, multiplicative or proportional reasoning",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-14",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Explore what can and cannot be inferred in statistical and probabilistic settings, and express their arguments formally",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-15",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Reason mathematically",
+   "text": "Assess the validity of an argument and the accuracy of a given way of presenting information",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-16",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Solve problems",
+   "text": "Develop their mathematical knowledge, in part through solving problems and evaluating the outcomes, including multi-step problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-17",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Solve problems",
+   "text": "Develop their use of formal mathematical knowledge to interpret and solve problems, including in financial contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-18",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Solve problems",
+   "text": "Make and use connections between different parts of mathematics to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-19",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Solve problems",
+   "text": "Model situations mathematically and express the results using a range of formal mathematical representations, reflecting on how their solutions may have been affected by any modelling assumptions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-20",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Solve problems",
+   "text": "Select appropriate concepts, methods and techniques to apply to unfamiliar and non-routine problems; interpret their solution in the context of the given problem",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-21",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Apply systematic listing strategies, {including use of the product rule for counting}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-22",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Estimate powers and roots of any given positive number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-23",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Calculate with roots, and with integer {and fractional} indices",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-24",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Calculate exactly with fractions, {surds} and multiples of π {simplify surd expressions involving squares (for example √12 = √(4 × 3) = √4 × √3 = 2√3) and rationalise denominators}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-25",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Calculate with numbers in standard form A × 10n, where 1 ≤⃒ A < 10 and n is an integer",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-26",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Change recurring decimals into their corresponding fractions and vice versa",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-27",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Identify and work with fractions in ratio problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-28",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Number",
+   "text": "Apply and interpret limits of accuracy when rounding or truncating, {including upper and lower bounds}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-29",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Simplify and manipulate algebraic expressions (including those involving surds {and algebraic fractions}) by: factorising quadratic expressions of the form x^2 + bx + c, including the difference of 2 squares; {factorising quadratic expressions of the form ax^2 + bx + c}; simplifying expressions involving sums, products and powers, including the laws of indices",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-30",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Know the difference between an equation and an identity; argue mathematically to show algebraic expressions are equivalent, and use algebra to support and construct arguments {and proofs}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-31",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Where appropriate, interpret simple expressions as functions with inputs and outputs; {interpret the reverse process as the ‘inverse function’; interpret the succession of 2 functions as a ‘composite function’}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-32",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Use the form y = mx + c to identify parallel {and perpendicular} lines; find the equation of the line through 2 given points, or through 1 point with a given gradient",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-33",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Identify and interpret roots, intercepts and turning points of quadratic functions graphically; deduce roots algebraically {and turning points by completing the square}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-34",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Recognise, sketch and interpret graphs of linear functions, quadratic functions, simple cubic functions, the reciprocal function y = 1/x with x ≠ 0, {the exponential function y = k^x for positive values of k, and the trigonometric functions (with arguments in degrees) y = sin x, y = cos x and y = tan x for angles of any size}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-35",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Sketch translations and reflections of the graph of a given function",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-36",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Plot and interpret graphs (including reciprocal graphs {and exponential graphs}) and graphs of non-standard functions in real contexts, to find approximate solutions to problems such as simple kinematic problems involving distance, speed and acceleration",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-37",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Calculate or estimate gradients of graphs and areas under graphs (including quadratic and other non-linear graphs), and interpret results in cases such as distance-time graphs, velocity-time graphs and graphs in financial contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-38",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Recognise and use the equation of a circle with centre at the origin; find the equation of a tangent to a circle at a given point",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-39",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Solve quadratic equations {including those that require rearrangement} algebraically by factorising, {by completing the square and by using the quadratic formula}; find approximate solutions using a graph",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-40",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Solve 2 simultaneous equations in 2 variables (linear/linear {or linear/quadratic}) algebraically; find approximate solutions using a graph",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-41",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Find approximate solutions to equations numerically using iteration",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-42",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Translate simple situations or procedures into algebraic expressions or formulae; derive an equation (or 2 simultaneous equations), solve the equation(s) and interpret the solution",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-43",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Solve linear inequalities in 1 {or 2} variable {s}, {and quadratic inequalities in 1 variable}; represent the solution set on a number line, {using set notation and on a graph}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-44",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Recognise and use sequences of triangular, square and cube numbers, simple arithmetic progressions, Fibonacci type sequences, quadratic sequences, and simple geometric progressions (r^n where n is an integer, and r is a positive rational number {or a surd}) {and other sequences}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-45",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Algebra",
+   "text": "Deduce expressions to calculate the nth term of linear {and quadratic} sequences",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-46",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Compare lengths, areas and volumes using ratio notation and/or scale factors; make links to similarity (including trigonometric ratios)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-47",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Convert between related compound units (speed, rates of pay, prices, density, pressure) in numerical and algebraic contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-48",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Understand that X is inversely proportional to Y is equivalent to X is proportional to 1/Y; {construct and} interpret equations that describe direct and inverse proportion",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-49",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Interpret the gradient of a straight line graph as a rate of change; recognise and interpret graphs that illustrate direct and inverse proportion",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-50",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Interpret the gradient at a point on a curve as the instantaneous rate of change; apply the concepts of instantaneous and average rate of change (gradients of tangents and chords) in numerical, algebraic and graphical contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-51",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Ratio, proportion and rates of change",
+   "text": "Set up, solve and interpret the answers in growth and decay problems, including compound interest {and work with general iterative processes}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-52",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Interpret and use fractional {and negative} scale factors for enlargements",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-53",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Describe the changes and invariance achieved by combinations of rotations, reflections and translations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-54",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Identify and apply circle definitions and properties, including: centre, radius, chord, diameter, circumference, tangent, arc, sector and segment",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-55",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Apply and prove the standard circle theorems concerning angles, radii, tangents and chords, and use them to prove related results",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-56",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Construct and interpret plans and elevations of 3D shapes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-57",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Interpret and use bearings",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-58",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Calculate arc lengths, angles and areas of sectors of circles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-59",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Calculate surface areas and volumes of spheres, pyramids, cones and composite solids",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-60",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Apply the concepts of congruence and similarity, including the relationships between lengths, {areas and volumes} in similar figures",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-61",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Apply Pythagoras’ Theorem and trigonometric ratios to find angles and lengths in right-angled triangles {and, where possible, general triangles} in 2 {and 3} dimensional figures",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-62",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Know the exact values of sin θ and cos θ for θ = 0°, 30°, 45°, 60° and 90°; know the exact value of tan θ for θ = 0°, 30°, 45°, 60°",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-63",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Know and apply the sine rule, a/sinA = b/sinB = c/sinC, and cosine rule, a^2 = b^2 + c^2 - 2bc cos A, to find unknown lengths and angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-64",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Know and apply Area = 1/2 ab sin C to calculate the area, sides or angles of any triangle",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-65",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Describe translations as 2D vectors",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-66",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Geometry and measures",
+   "text": "Apply addition and subtraction of vectors, multiplication of vectors by a scalar, and diagrammatic and column representations of vectors; {use vectors to construct geometric arguments and proofs}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-67",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Probability",
+   "text": "Apply the property that the probabilities of an exhaustive set of mutually exclusive events sum to 1",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-68",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Probability",
+   "text": "Use a probability model to predict the outcomes of future experiments; understand that empirical unbiased samples tend towards theoretical probability distributions, with increasing sample size",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-69",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Probability",
+   "text": "Calculate the probability of independent and dependent combined events, including using tree diagrams and other representations, and know the underlying assumptions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-70",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Probability",
+   "text": "Calculate and interpret conditional probabilities through representation using expected frequencies with two-way tables, tree diagrams and Venn diagrams",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-71",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Infer properties of populations or distributions from a sample, whilst knowing the limitations of sampling",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-72",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Interpret and construct tables and line graphs for time series data",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-73",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Construct and interpret diagrams for grouped discrete data and continuous data, ie, histograms with equal and unequal class intervals and cumulative frequency graphs, and know their appropriate use",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-74",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Interpret, analyse and compare the distributions of data sets from univariate empirical distributions through: appropriate graphical representation involving discrete, continuous and grouped data, {including box plots}; appropriate measures of central tendency (including modal class) and spread {including quartiles and inter-quartile range}",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-75",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Apply statistics to describe a population",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS4-76",
+   "subject": "maths",
+   "stage": "KS4",
+   "strand": "Statistics",
+   "text": "Use and interpret scatter graphs of bivariate data; recognise correlation and know that it does not indicate causation; draw estimated lines of best fit; make predictions; interpolate and extrapolate apparent trends whilst knowing the dangers of so doing",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-01",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "The use of conceptual models and theories to make sense of the observed diversity of natural phenomena",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-02",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "The assumption that every effect has one or more cause",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-03",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "That change is driven by interactions between different objects and systems",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-04",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "That many such interactions occur over a distance and over time",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-05",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "That science progresses through a cycle of hypothesis, practical experimentation, observation, theory development and review",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-06",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "That quantitative analysis is a central element both of many theories and of scientific methods of inquiry",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-07",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop scientific knowledge and conceptual understanding through the specific disciplines of biology, chemistry and physics",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-08",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop understanding of the nature, processes and methods of science, through different types of scientific enquiry that help them to answer scientific questions about the world around them",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-09",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop and learn to apply observational, practical, modelling, enquiry, problem-solving skills and mathematical skills, both in the laboratory, in the field and in other environments",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-10",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop their ability to evaluate claims based on science through critical analysis of the methodology, evidence and conclusions, both qualitatively and quantitatively",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-11",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "The ways in which scientific methods and theories develop over time",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-12",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "Using a variety of concepts and models to develop scientific explanations and understanding",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-13",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "Appreciating the power and limitations of science and considering ethical issues which may arise",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-14",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "Explaining everyday and technological applications of science; evaluating associated personal, social, economic and environmental implications; and making decisions based on the evaluation of evidence and arguments",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-15",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "Evaluating risks both in practical science and the wider societal context, including perception of risk",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-16",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 1. The development of scientific thinking",
+   "text": "Recognising the importance of peer review of results and of communication of results to a range of audiences",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-17",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Using scientific theories and explanations to develop hypotheses",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-18",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Planning experiments to make observations, test hypotheses or explore phenomena",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-19",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Applying a knowledge of a range of techniques, apparatus, and materials to select those appropriate both for fieldwork and for experiments",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-20",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Carrying out experiments appropriately, having due regard to the correct manipulation of apparatus, the accuracy of measurements and health and safety considerations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-21",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Recognising when to apply a knowledge of sampling techniques to ensure any samples collected are representative",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-22",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Making and recording observations and measurements using a range of apparatus and methods",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-23",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 2. Experimental skills and strategies",
+   "text": "Evaluating methods and suggesting possible improvements and further investigations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-24",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: presenting observations and other data using appropriate methods",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-25",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: translating data from one form to another",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-26",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: carrying out and representing mathematical and statistical analysis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-27",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: representing distributions of results and making estimations of uncertainty",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-28",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: interpreting observations and other data, including identifying patterns and trends, making inferences and drawing conclusions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-29",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: presenting reasoned explanations, including relating data to hypotheses",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-30",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Applying the cycle of collecting, presenting and analysing data, including: being objective, evaluating data in terms of accuracy, precision, repeatability and reproducibility and identifying potential sources of random and systematic error",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-31",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 3. Analysis and evaluation",
+   "text": "Communicating the scientific rationale for investigations, including the methods used, the findings and reasoned conclusions, using paper-based and electronic reports and presentations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-32",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Developing their use of scientific vocabulary and nomenclature",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-33",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Recognising the importance of scientific quantities and understanding how they are determined",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-34",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Using SI units and IUPAC chemical nomenclature unless inappropriate",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-35",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Using prefixes and powers of ten for orders of magnitude (e.g. tera, giga, mega, kilo, centi, milli, micro and nano)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-36",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Interconverting units",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-37",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Working scientifically: 4. Vocabulary, units, symbols and nomenclature",
+   "text": "Using an appropriate number of significant figures in calculations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-38",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Life processes depend on molecules whose structure is related to their function",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-39",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "The fundamental units of living organisms are cells, which may be part of highly adapted structures including tissues, organs and organ systems, enabling life processes to be performed more effectively",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-40",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Living organisms may form populations of single species, communities of many species and ecosystems, interacting with each other, with the environment and with humans in many different ways",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-41",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Living organisms are interdependent and show adaptations to their environment",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-42",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Life on Earth is dependent on photosynthesis in which green plants and algae trap light from the Sun to fix carbon dioxide and combine it with hydrogen from water to make organic compounds and oxygen",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-43",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Organic compounds are used as fuels in cellular respiration to allow the other chemical reactions necessary for life",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-44",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "The chemicals in ecosystems are continually cycling through the natural world",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-45",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "The characteristics of a living organism are influenced by its genome and its interaction with the environment",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-46",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology",
+   "text": "Evolution occurs by the process of natural selection and accounts both for biodiversity and how organisms are all related to varying degrees",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-47",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "Cells as the basic structural unit of all organisms; adaptations of cells related to their functions; the main sub-cellular structures of eukaryotic and prokaryotic cells",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-48",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "Stem cells in animals and meristems in plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-49",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "Enzymes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-50",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "Factors affecting the rate of enzymatic reactions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-51",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "The importance of cellular respiration; the processes of aerobic and anaerobic respiration",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-52",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Cell biology",
+   "text": "Carbohydrates, proteins, nucleic acids and lipids as key biological molecules",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-53",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Transport systems",
+   "text": "The need for transport systems in multicellular organisms, including plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-54",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Transport systems",
+   "text": "The relationship between the structure and functions of the human circulatory system",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-55",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "The relationship between health and disease",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-56",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "Communicable diseases including sexually transmitted infections in humans (including HIV/AIDs)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-57",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "Non-communicable diseases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-58",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "Bacteria, viruses and fungi as pathogens in animals and plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-59",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "Body defences against pathogens and the role of the immune system against disease",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-60",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "Reducing and preventing the spread of infectious diseases in animals and plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-61",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "The process of discovery and development of new medicines",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-62",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Health, disease and the development of medicines",
+   "text": "The impact of lifestyle factors on the incidence of non-communicable diseases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-63",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "Principles of nervous coordination and control in humans",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-64",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "The relationship between the structure and function of the human nervous system",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-65",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "The relationship between structure and function in a reflex arc",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-66",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "Principles of hormonal coordination and control in humans",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-67",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "Hormones in human reproduction, hormonal and non-hormonal methods of contraception",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-68",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Coordination and control",
+   "text": "Homeostasis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-69",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Photosynthesis",
+   "text": "Photosynthesis as the key process for food production and therefore biomass for life",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-70",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Photosynthesis",
+   "text": "The process of photosynthesis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-71",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Photosynthesis",
+   "text": "Factors affecting the rate of photosynthesis",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-72",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "Levels of organisation within an ecosystem",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-73",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "Some abiotic and biotic factors which affect communities; the importance of interactions between organisms in a community",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-74",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "How materials cycle through abiotic and biotic components of ecosystems",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-75",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "The role of microorganisms (decomposers) in the cycling of materials through an ecosystem",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-76",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "Organisms are interdependent and are adapted to their environment",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-77",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "The importance of biodiversity",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-78",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "Methods of identifying species and measuring distribution, frequency and abundance of species within a habitat",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-79",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Ecosystems",
+   "text": "Positive and negative human interactions with ecosystems",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-80",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The genome as the entire genetic material of an organism",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-81",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "How the genome, and its interaction with the environment, influence the development of the phenotype of an organism",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-82",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The potential impact of genomics on medicine",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-83",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "Most phenotypic features being the result of multiple, rather than single, genes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-84",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "Single gene inheritance and single gene crosses with dominant and recessive phenotypes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-85",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "Sex determination in humans",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-86",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "Genetic variation in populations of a species",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-87",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The process of natural selection leading to evolution",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-88",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The evidence for evolution",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-89",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "Developments in biology affecting classification",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-90",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The importance of selective breeding of plants and animals in agriculture",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-91",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Biology: Evolution, inheritance and variation",
+   "text": "The uses of modern biotechnology including gene technology; some of the practical and ethical considerations of modern biotechnology",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-92",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Matter is composed of tiny particles called atoms and there are about 100 different naturally-occurring types of atoms called elements",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-93",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Elements show periodic relationships in their chemical and physical properties",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-94",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "These periodic properties can be explained in terms of the atomic structure of the elements",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-95",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Atoms bond either by transferring electrons from one atom to another or by sharing electrons",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-96",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "The shapes of molecules (groups of atoms bonded together) and the way giant structures are arranged is of great importance in terms of the way they behave",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-97",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Reactions can occur when molecules collide and do so at different rates due to differences in molecular collisions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-98",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Chemical reactions take place in only three different ways: proton transfer; electron transfer; electron sharing",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-99",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry",
+   "text": "Energy is conserved in chemical reactions so can therefore be neither created nor destroyed",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-100",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "A simple model of the atom consisting of the nucleus and electrons, relative atomic mass, electronic charge and isotopes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-101",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "The number of particles in a given mass of a substance",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-102",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "The modern Periodic Table, showing elements arranged in order of atomic number",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-103",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "Position of elements in the Periodic Table in relation to their atomic structure and arrangement of outer electrons",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-104",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "Properties and trends in properties of elements in the same group",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-105",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "Characteristic properties of metals and non-metals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-106",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Atomic structure and the Periodic Table",
+   "text": "Chemical reactivity of elements in relation to their position in the Periodic Table",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-107",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Structure, bonding and the properties of matter",
+   "text": "Changes of state of matter in terms of particle kinetics, energy transfers and the relative strength of chemical bonds and intermolecular forces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-108",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Structure, bonding and the properties of matter",
+   "text": "Types of chemical bonding: ionic, covalent, and metallic",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-109",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Structure, bonding and the properties of matter",
+   "text": "Bulk properties of materials related to bonding and intermolecular forces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-110",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Structure, bonding and the properties of matter",
+   "text": "Bonding of carbon leading to the vast array of natural and synthetic organic compounds that occur due to the ability of carbon to form families of similar compounds, chains and rings",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-111",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Structure, bonding and the properties of matter",
+   "text": "Structures, bonding and properties of diamond, graphite, fullerenes and graphene",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-112",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "Determination of empirical formulae from the ratio of atoms of different kinds",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-113",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "Balanced chemical equations, ionic equations and state symbols",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-114",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "Identification of common gases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-115",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "The chemistry of acids; reactions with some metals and carbonates",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-116",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "PH as a measure of hydrogen ion concentration and its numerical scale",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-117",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "Electrolysis of molten ionic liquids and aqueous ionic solutions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-118",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical changes",
+   "text": "Reduction and oxidation in terms of loss or gain of oxygen",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-119",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Energy changes in chemistry",
+   "text": "Measurement of energy changes in chemical reactions (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-120",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Energy changes in chemistry",
+   "text": "Bond breaking, bond making, activation energy and reaction profiles (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-121",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Rate and extent of chemical change",
+   "text": "Factors that influence the rate of reaction: varying temperature or concentration, changing the surface area of a solid reactant or by adding a catalyst",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-122",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Rate and extent of chemical change",
+   "text": "Factors affecting reversible reactions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-123",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical analysis",
+   "text": "Distinguishing between pure and impure substances",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-124",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical analysis",
+   "text": "Separation techniques for mixtures of substances: filtration, crystallisation, chromatography, simple and fractional distillation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-125",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical analysis",
+   "text": "Quantitative interpretation of balanced equations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-126",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical analysis",
+   "text": "Concentrations of solutions in relation to mass of solute and volume of solvent",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-127",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical and allied industries",
+   "text": "Life cycle assessment and recycling to assess environmental impacts associated with all the stages of a product’s life",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-128",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical and allied industries",
+   "text": "The viability of recycling of certain materials",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-129",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical and allied industries",
+   "text": "Carbon compounds, both as fuels and feedstock, and the competing demands for limited resources",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-130",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical and allied industries",
+   "text": "Fractional distillation of crude oil and cracking to make more useful materials",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-131",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Chemical and allied industries",
+   "text": "Extraction and purification of metals related to the position of carbon in a reactivity series",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-132",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Earth and atmospheric science",
+   "text": "Evidence for composition and evolution of the Earth’s atmosphere since its formation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-133",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Earth and atmospheric science",
+   "text": "Evidence, and uncertainties in evidence, for additional anthropogenic causes of climate change",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-134",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Earth and atmospheric science",
+   "text": "Potential effects of, and mitigation of, increased levels of carbon dioxide and methane on the Earth’s climate",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-135",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Earth and atmospheric science",
+   "text": "Common atmospheric pollutants: sulphur dioxide, oxides of nitrogen, particulates and their sources",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-136",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Chemistry: Earth and atmospheric science",
+   "text": "The Earth’s water resources and obtaining potable water",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-137",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics",
+   "text": "The use of models, as in the particle model of matter or the wave models of light and of sound",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-138",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics",
+   "text": "The concept of cause and effect in explaining such links as those between force and acceleration, or between changes in atomic nuclei and radioactive emissions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-139",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics",
+   "text": "The phenomena of ‘action at a distance’ and the related concept of the field as the key to analysing electrical, magnetic and gravitational effects",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-140",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics",
+   "text": "That differences, for example between pressures or temperatures or electrical potentials, are the drivers of change",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-141",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics",
+   "text": "That proportionality, for example between weight and mass of an object or between force and extension in a spring, is an important aspect of many models in science",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-142",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Energy",
+   "text": "Energy changes in a system involving heating, doing work using forces, or doing work using an electric current: calculating the stored energies and energy changes involved",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-143",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Energy",
+   "text": "Power as the rate of transfer of energy",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-144",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Energy",
+   "text": "Conservation of energy in a closed system, dissipation",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-145",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Energy",
+   "text": "Calculating energy efficiency for any energy transfers",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-146",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Energy",
+   "text": "Renewable and non-renewable energy sources used on Earth, changes in how these are used",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-147",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces",
+   "text": "Forces and fields: electrostatic, magnetic, gravity",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-148",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces",
+   "text": "Forces as vectors",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-149",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces",
+   "text": "Calculating work done as force x distance; elastic and inelastic stretching",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-150",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces",
+   "text": "Pressure in fluids acts in all directions: variation in Earth’s atmosphere with height, with depth for liquids, up-thrust force (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-151",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces and motion",
+   "text": "Speed of sound, estimating speeds and accelerations in everyday contexts",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-152",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces and motion",
+   "text": "Interpreting quantitatively graphs of distance, time, and speed",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-153",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces and motion",
+   "text": "Acceleration caused by forces; Newton’s First Law",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-154",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces and motion",
+   "text": "Weight and gravitational field strength",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-155",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Forces and motion",
+   "text": "Decelerations and braking distances involved on roads, safety",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-156",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Amplitude, wavelength, frequency, relating velocity to frequency and wavelength",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-157",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Transverse and longitudinal waves",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-158",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Electromagnetic waves, velocity in vacuum; waves transferring energy; wavelengths and frequencies from radio to gamma-rays",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-159",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Velocities differing between media: absorption, reflection, refraction effects",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-160",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Production and detection, by electrical circuits, or by changes in atoms and nuclei",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-161",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Wave motion",
+   "text": "Uses in the radio, microwave, infra-red, visible, ultra-violet, X-ray and gamma-ray regions, hazardous effects on bodily tissues",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-162",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "Measuring resistance using p.d. and current measurements",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-163",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "Exploring current, resistance and voltage relationships for different circuit elements; including their graphical representations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-164",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "Quantity of charge flowing as the product of current and time",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-165",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "Drawing circuit diagrams; exploring equivalent resistance for resistors in series",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-166",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "The domestic a.c. supply; live, neutral and earth mains wires, safety measures",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-167",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Electricity",
+   "text": "Power transfer related to p.d. and current, or current and resistance",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-168",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Magnetism and electromagnetism",
+   "text": "Exploring the magnetic fields of permanent and induced magnets, and the Earth’s magnetic field, using a compass",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-169",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Magnetism and electromagnetism",
+   "text": "Magnetic effects of currents, how solenoids enhance the effect",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-170",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Magnetism and electromagnetism",
+   "text": "How transformers are used in the national grid and the reasons for their use",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-171",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: The structure of matter",
+   "text": "Relating models of arrangements and motions of the molecules in solid, liquid and gas phases to their densities",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-172",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: The structure of matter",
+   "text": "Melting, evaporation, and sublimation as reversible changes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-173",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: The structure of matter",
+   "text": "Calculating energy changes involved on heating, using specific heat capacity; and those involved in changes of state, using specific latent heat",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-174",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: The structure of matter",
+   "text": "Links between pressure and temperature of a gas at constant volume, related to the motion of its particles (qualitative)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-175",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "The nuclear model and its development in the light of changing evidence",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-176",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Masses and sizes of nuclei, atoms and small molecules",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-177",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Differences in numbers of protons, and neutrons related to masses and identities of nuclei, isotope characteristics and equations to represent changes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-178",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Ionisation; absorption or emission of radiation related to changes in electron orbits",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-179",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Radioactive nuclei: emission of alpha or beta particles, neutrons, or gamma-rays, related to changes in the nuclear mass and/or charge",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-180",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Radioactive materials, half-life, irradiation, contamination and their associated hazardous effects, waste disposal",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-181",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Atomic structure",
+   "text": "Nuclear fission, nuclear fusion and our sun’s energy",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS4-182",
+   "subject": "science",
+   "stage": "KS4",
+   "strand": "Subject content – Physics: Space physics",
+   "text": "The main features of the solar system",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS4-01",
+   "subject": "computing",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop their capability, creativity and knowledge in computer science, digital media and information technology",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS4-02",
+   "subject": "computing",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop and apply their analytic, problem-solving, design, and computational thinking skills",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS4-03",
+   "subject": "computing",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Understand how changes in technology affect safety, including new ways to protect their online privacy and identity, and how to report a range of concerns",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS4-01",
+   "subject": "pe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Use and develop a variety of tactics and strategies to overcome opponents in team and individual games (for example, badminton, basketball, cricket, football, hockey, netball, rounders, rugby and tennis)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS4-02",
+   "subject": "pe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Develop their technique and improve their performance in other competitive sports (for example, athletics and gymnastics) or other physical activities (for example, dance)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS4-03",
+   "subject": "pe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Take part in further outdoor and adventurous activities in a range of environments which present intellectual and physical challenges and which encourage pupils to work in a team, building on trust and developing skills to solve problems, either individually or as a group",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS4-04",
+   "subject": "pe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Evaluate their performances compared to previous ones and demonstrate improvement across a range of physical activities to achieve their personal best",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS4-05",
+   "subject": "pe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Continue to take part regularly in competitive sports and activities outside school through community links or sports clubs",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-01",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Parliamentary democracy and the key elements of the constitution of the United Kingdom, including the power of government, the role of citizens and Parliament in holding those in power to account, and the different roles of the executive, legislature and judiciary and a free press",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-02",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "The different electoral systems used in and beyond the United Kingdom and actions citizens can take in democratic and electoral processes to influence decisions locally, nationally and beyond",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-03",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Other systems and forms of government, both democratic and non-democratic, beyond the United Kingdom",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-04",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Local, regional and international governance and the United Kingdom’s relations with the rest of Europe, the Commonwealth, the United Nations and the wider world",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-05",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Human rights and international law",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-06",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "The legal system in the UK, different sources of law and how the law helps society deal with complex problems",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-07",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Diverse national, regional, religious and ethnic identities in the United Kingdom and the need for mutual respect and understanding",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-08",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "The different ways in which a citizen can contribute to the improvement of their community, to include the opportunity to participate actively in community volunteering, as well as other forms of responsible activity",
+   "statutory": true
+  },
+  {
+   "code": "CI-KS4-09",
+   "subject": "pshe",
+   "stage": "KS4",
+   "strand": "Subject content",
+   "text": "Income and expenditure, credit and debt, insurance, savings and pensions, financial products and services, and how public money is raised and spent",
+   "statutory": true
+  }
+ ]
+}

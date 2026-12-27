@@ -1,0 +1,3444 @@
+{
+ "pack_version": 1,
+ "kind": "curriculum",
+ "slug": "england-ks2",
+ "name": "England National Curriculum, Key Stage 2",
+ "region": "england",
+ "version": "2026-12",
+ "licence": "Contains public sector information licensed under the Open Government Licence v3.0 (National Curriculum in England, Department for Education).",
+ "source": "https://www.gov.uk/government/collections/national-curriculum",
+ "objectives": [
+  {
+   "code": "EN-KS2-01",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Reading",
+   "text": "Build skill in word reading",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-02",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Reading",
+   "text": "Build skill in comprehension (both listening and reading)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-03",
+   "subject": "writing",
+   "stage": "KS2",
+   "strand": "Writing",
+   "text": "Build skill in transcription (spelling and handwriting)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-04",
+   "subject": "writing",
+   "stage": "KS2",
+   "strand": "Writing",
+   "text": "Build skill in composition (articulating ideas and structuring them in speech and writing)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-05",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Listen and respond appropriately to adults and their peers",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-06",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Ask relevant questions to extend their understanding and knowledge",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-07",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Use relevant strategies to build their vocabulary",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-08",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Articulate and justify answers, arguments and opinions",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-09",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Give well-structured descriptions, explanations and narratives for different purposes, including for expressing feelings",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-10",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Maintain attention and participate actively in collaborative conversations, staying on topic and initiating and responding to comments",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-11",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Use spoken language to develop understanding through speculating, hypothesising, imagining and exploring ideas",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-12",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Speak audibly and fluently with an increasing command of Standard English",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-13",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Participate in discussions, presentations, performances, role play/improvisations and debates",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-14",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Gain, maintain and monitor the interest of the listener(s)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-15",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Consider and evaluate different viewpoints, attending to and building on the contributions of others",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-16",
+   "subject": "reading",
+   "stage": "KS2",
+   "strand": "Spoken language",
+   "text": "Select and use appropriate registers for effective communication",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-01",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - word reading",
+   "text": "Apply their growing knowledge of root words, prefixes and suffixes (etymology and morphology) as listed in - see English appendix 1, both to read aloud and to understand the meaning of new words they meet",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-02",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - word reading",
+   "text": "Read further exception words, noting the unusual correspondences between spelling and sound, and where these occur in the word",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-03",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: listening to and discussing a wide range of fiction, poetry, plays, non-fiction and reference books or textbooks",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-04",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: reading books that are structured in different ways and reading for a range of purposes",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-05",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: using dictionaries to check the meaning of words that they have read",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-06",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: increasing their familiarity with a wide range of books, including fairy stories, myths and legends, and retelling some of these orally",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-07",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: identifying themes and conventions in a wide range of books",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-08",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: preparing poems and play scripts to read aloud and to perform, showing understanding through intonation, tone, volume and action",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-09",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: discussing words and phrases that capture the reader’s interest and imagination",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-10",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Develop positive attitudes to reading, and an understanding of what they read, by: recognising some different forms of poetry (for example, free verse, narrative poetry)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-11",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: checking that the text makes sense to them, discussing their understanding, and explaining the meaning of words in context",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-12",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: asking questions to improve their understanding of a text",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-13",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: drawing inferences such as inferring characters’ feelings, thoughts and motives from their actions, and justifying inferences with evidence",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-14",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: predicting what might happen from details stated and implied",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-15",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: identifying main ideas drawn from more than 1 paragraph and summarising these",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-16",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read, in books they can read independently, by: identifying how language, structure, and presentation contribute to meaning",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-17",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Retrieve and record information from non-fiction",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-18",
+   "subject": "reading",
+   "stage": "Years 3 and 4",
+   "strand": "Reading - comprehension",
+   "text": "Participate in discussion about both books that are read to them and those they can read for themselves, taking turns and listening to what others say",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-19",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use further prefixes and suffixes and understand how to add them - see English appendix 1",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-20",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Spell further homophones",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-21",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Spell words that are often misspelt - see English appendix 1",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-22",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Place the possessive apostrophe accurately in words with regular plurals (for example, girls’, boys’) and in words with irregular plurals (for example, children’s)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-23",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use the first 2 or 3 letters of a word to check its spelling in a dictionary",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-24",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Write from memory simple sentences, dictated by the teacher, that include words and punctuation taught so far",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-25",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Handwriting",
+   "text": "Use the diagonal and horizontal strokes that are needed to join letters and understand which letters, when adjacent to one another, are best left unjoined",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-26",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Handwriting",
+   "text": "Increase the legibility, consistency and quality of their handwriting (for example, by ensuring that the downstrokes of letters are parallel and equidistant, and that lines of writing are spaced sufficiently so that the ascenders and descenders of letters do not touch)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-27",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - composition",
+   "text": "Plan their writing by: discussing writing similar to that which they are planning to write in order to understand and learn from its structure, vocabulary and grammar; discussing and recording ideas",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-28",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: composing and rehearsing sentences orally (including dialogue), progressively building a varied and rich vocabulary and an increasing range of sentence structures English appendix 2; organising paragraphs around a theme; in narratives, creating settings, characters and plot; in non-narrative material, using simple organisational devices (for example, headings and sub-headings)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-29",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - composition",
+   "text": "Evaluate and edit by: assessing the effectiveness of their own and others’ writing and suggesting improvements; proposing changes to grammar and vocabulary to improve consistency, including the accurate use of pronouns in sentences",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-30",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - composition",
+   "text": "Proofread for spelling and punctuation errors",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-31",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - composition",
+   "text": "Read their own writing aloud to a group or the whole class, using appropriate intonation and controlling the tone and volume so that the meaning is clear",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-32",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: extending the range of sentences with more than one clause by using a wider range of conjunctions, including: when, if, because, although",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-33",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using the present perfect form of verbs in contrast to the past tense",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-34",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: choosing nouns or pronouns appropriately for clarity and cohesion and to avoid repetition",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-35",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using conjunctions, adverbs and prepositions to express time and cause",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-36",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using fronted adverbials",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-37",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: learning the grammar for years 3 and 4 in English appendix 2",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-38",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Indicate grammatical and other features by: using commas after fronted adverbials; indicating possession by using the possessive apostrophe with plural nouns; using and punctuating direct speech",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y34-39",
+   "subject": "writing",
+   "stage": "Years 3 and 4",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Use and understand the grammatical terminology in English appendix 2 accurately and appropriately when discussing their writing and reading",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-01",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - word reading",
+   "text": "Apply their growing knowledge of root words, prefixes and suffixes (morphology and etymology), as listed in English appendix 1, both to read aloud and to understand the meaning of new words that they meet",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-02",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: continuing to read and discuss an increasingly wide range of fiction, poetry, plays, non-fiction and reference books or textbooks",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-03",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: reading books that are structured in different ways and reading for a range of purposes",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-04",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: increasing their familiarity with a wide range of books, including myths, legends and traditional stories, modern fiction, fiction from our literary heritage, and books from other cultures and traditions",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-05",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: recommending books that they have read to their peers, giving reasons for their choices",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-06",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: identifying and discussing themes and conventions in and across a wide range of writing",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-07",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: making comparisons within and across books",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-08",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: learning a wider range of poetry by heart",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-09",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Maintain positive attitudes to reading and an understanding of what they read by: preparing poems and plays to read aloud and to perform, showing understanding through intonation, tone and volume so that the meaning is clear to an audience",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-10",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: checking that the book makes sense to them, discussing their understanding and exploring the meaning of words in context",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-11",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: asking questions to improve their understanding",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-12",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: drawing inferences such as inferring characters’ feelings, thoughts and motives from their actions, and justifying inferences with evidence",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-13",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: predicting what might happen from details stated and implied",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-14",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: summarising the main ideas drawn from more than 1 paragraph, identifying key details that support the main ideas",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-15",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Understand what they read by: identifying how language, structure and presentation contribute to meaning",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-16",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Discuss and evaluate how authors use language, including figurative language, considering the impact on the reader",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-17",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Distinguish between statements of fact and opinion",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-18",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Retrieve, record and present information from non-fiction",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-19",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Participate in discussions about books that are read to them and those they can read for themselves, building on their own and others’ ideas and challenging views courteously",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-20",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Explain and discuss their understanding of what they have read, including through formal presentations and debates, maintaining a focus on the topic and using notes where necessary",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-21",
+   "subject": "reading",
+   "stage": "Years 5 and 6",
+   "strand": "Reading - comprehension",
+   "text": "Provide reasoned justifications for their views",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-22",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use further prefixes and suffixes and understand the guidance for adding them",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-23",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Spell some words with ‘silent’ letters (for example, knight, psalm, solemn)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-24",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Continue to distinguish between homophones and other words which are often confused",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-25",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use knowledge of morphology and etymology in spelling and understand that the spelling of some words needs to be learnt specifically, as listed in English appendix 1",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-26",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use dictionaries to check the spelling and meaning of words",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-27",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use the first 3 or 4 letters of a word to check spelling, meaning or both of these in a dictionary",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-28",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Spelling - see English appendix 1",
+   "text": "Use a thesaurus",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-29",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Handwriting and presentation",
+   "text": "Write legibly, fluently and with increasing speed by: choosing which shape of a letter to use when given choices and deciding whether or not to join specific letters; choosing the writing implement that is best suited for a task",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-30",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Plan their writing by: identifying the audience for and purpose of the writing, selecting the appropriate form and using other similar writing as models for their own; noting and developing initial ideas, drawing on reading and research where necessary; in writing narratives, considering how authors have developed characters and settings in what pupils have read, listened to or seen performed",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-31",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: selecting appropriate grammar and vocabulary, understanding how such choices can change and enhance meaning",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-32",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: in narratives, describing settings, characters and atmosphere and integrating dialogue to convey character and advance the action",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-33",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: précising longer passages",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-34",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: using a wide range of devices to build cohesion within and across paragraphs",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-35",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Draft and write by: using further organisational and presentational devices to structure text and to guide the reader (for example, headings, bullet points, underlining)",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-36",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Evaluate and edit by: assessing the effectiveness of their own and others’ writing",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-37",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Evaluate and edit by: proposing changes to vocabulary, grammar and punctuation to enhance effects and clarify meaning",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-38",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Evaluate and edit by: ensuring the consistent and correct use of tense throughout a piece of writing",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-39",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Evaluate and edit by: ensuring correct subject and verb agreement when using singular and plural, distinguishing between the language of speech and writing and choosing the appropriate register",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-40",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Proofread for spelling and punctuation errors",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-41",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - composition",
+   "text": "Perform their own compositions, using appropriate intonation, volume, and movement so that meaning is clear",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-42",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: recognising vocabulary and structures that are appropriate for formal speech and writing, including subjunctive forms",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-43",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using passive verbs to affect the presentation of information in a sentence",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-44",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using the perfect form of verbs to mark relationships of time and cause",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-45",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using expanded noun phrases to convey complicated information concisely",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-46",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using modal verbs or adverbs to indicate degrees of possibility",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-47",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: using relative clauses beginning with who, which, where, when, whose, that or with an implied (ie omitted) relative pronoun",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-48",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Develop their understanding of the concepts set out in English appendix 2 by: learning the grammar for years 5 and 6 in English appendix 2",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-49",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Indicate grammatical and other features by: using commas to clarify meaning or avoid ambiguity in writing; using hyphens to avoid ambiguity; using brackets, dashes or commas to indicate parenthesis; using semicolons, colons or dashes to mark boundaries between independent clauses; using a colon to introduce a list; punctuating bullet points consistently",
+   "statutory": true
+  },
+  {
+   "code": "EN-KS2-Y56-50",
+   "subject": "writing",
+   "stage": "Years 5 and 6",
+   "strand": "Writing - vocabulary, grammar and punctuation",
+   "text": "Use and understand the grammatical terminology in English appendix 2 accurately and appropriately in discussing their writing and reading",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-01",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Count from 0 in multiples of 4, 8, 50 and 100; find 10 or 100 more or less than a given number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-02",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Recognise the place value of each digit in a 3-digit number (100s, 10s, 1s)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-03",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Compare and order numbers up to 1,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-04",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Identify, represent and estimate numbers using different representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-05",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Read and write numbers up to 1,000 in numerals and in words",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-06",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - number and place value",
+   "text": "Solve number problems and practical problems involving these ideas",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-07",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - addition and subtraction",
+   "text": "Add and subtract numbers mentally, including: a three-digit number and 1s; a three-digit number and 10s; a three-digit number and 100s",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-08",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - addition and subtraction",
+   "text": "Add and subtract numbers with up to 3 digits, using formal written methods of columnar addition and subtraction",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-09",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - addition and subtraction",
+   "text": "Estimate the answer to a calculation and use inverse operations to check answers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-10",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - addition and subtraction",
+   "text": "Solve problems, including missing number problems, using number facts, place value, and more complex addition and subtraction",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-11",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - multiplication and division",
+   "text": "Recall and use multiplication and division facts for the 3, 4 and 8 multiplication tables",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-12",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - multiplication and division",
+   "text": "Write and calculate mathematical statements for multiplication and division using the multiplication tables that they know, including for two-digit numbers times one-digit numbers, using mental and progressing to formal written methods",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-13",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - multiplication and division",
+   "text": "Solve problems, including missing number problems, involving multiplication and division, including positive integer scaling problems and correspondence problems in which n objects are connected to m objects",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-14",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Count up and down in tenths; recognise that tenths arise from dividing an object into 10 equal parts and in dividing one-digit numbers or quantities by 10",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-15",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Recognise, find and write fractions of a discrete set of objects: unit fractions and non-unit fractions with small denominators",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-16",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Recognise and use fractions as numbers: unit fractions and non-unit fractions with small denominators",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-17",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Recognise and show, using diagrams, equivalent fractions with small denominators",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-18",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Add and subtract fractions with the same denominator within one whole (for example, 5/7+1/7 = 6/7)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-19",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Compare and order unit fractions, and fractions with the same denominators",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-20",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Number - fractions",
+   "text": "Solve problems that involve all of the above",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-21",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Measure, compare, add and subtract: lengths (m/cm/mm); mass (kg/g); volume/capacity (l/ml)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-22",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Measure the perimeter of simple 2-D shapes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-23",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Add and subtract amounts of money to give change, using both £ and p in practical contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-24",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Tell and write the time from an analogue clock, including using Roman numerals from I to XII, and 12-hour and 24-hour clocks",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-25",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Estimate and read time with increasing accuracy to the nearest minute; record and compare time in terms of seconds, minutes and hours; use vocabulary such as o’clock, am/pm, morning, afternoon, noon and midnight",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-26",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Know the number of seconds in a minute and the number of days in each month, year and leap year",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-27",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Measurement",
+   "text": "Compare durations of events (for example, to calculate the time taken by particular events or tasks)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-28",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Geometry - properties of shapes",
+   "text": "Draw 2-D shapes and make 3-D shapes using modelling materials; recognise 3-D shapes in different orientations and describe them",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-29",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Geometry - properties of shapes",
+   "text": "Recognise angles as a property of shape or a description of a turn",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-30",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify right angles, recognise that 2 right angles make a half-turn, 3 make three-quarters of a turn and 4 a complete turn; identify whether angles are greater than or less than a right angle",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-31",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify horizontal and vertical lines and pairs of perpendicular and parallel lines",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-32",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Statistics",
+   "text": "Interpret and present data using bar charts, pictograms and tables",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y3-33",
+   "subject": "maths",
+   "stage": "Year 3",
+   "strand": "Statistics",
+   "text": "Solve one-step and two-step questions (for example ‘How many more?’ and ‘How many fewer?’) using information presented in scaled bar charts and pictograms and tables",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-01",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Count in multiples of 6, 7, 9, 25 and 1,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-02",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Find 1,000 more or less than a given number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-03",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Count backwards through 0 to include negative numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-04",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Recognise the place value of each digit in a four-digit number (1,000s, 100s, 10s, and 1s)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-05",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Order and compare numbers beyond 1,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-06",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Identify, represent and estimate numbers using different representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-07",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Round any number to the nearest 10, 100 or 1,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-08",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Solve number and practical problems that involve all of the above and with increasingly large positive numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-09",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - number and place value",
+   "text": "Read Roman numerals to 100 (I to C) and know that over time, the numeral system changed to include the concept of 0 and place value",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-10",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - addition and subtraction",
+   "text": "Add and subtract numbers with up to 4 digits using the formal written methods of columnar addition and subtraction where appropriate",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-11",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - addition and subtraction",
+   "text": "Estimate and use inverse operations to check answers to a calculation",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-12",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - addition and subtraction",
+   "text": "Solve addition and subtraction two-step problems in contexts, deciding which operations and methods to use and why",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-13",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - multiplication and division",
+   "text": "Recall multiplication and division facts for multiplication tables up to 12 × 12",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-14",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - multiplication and division",
+   "text": "Use place value, known and derived facts to multiply and divide mentally, including: multiplying by 0 and 1; dividing by 1; multiplying together 3 numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-15",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - multiplication and division",
+   "text": "Recognise and use factor pairs and commutativity in mental calculations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-16",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - multiplication and division",
+   "text": "Multiply two-digit and three-digit numbers by a one-digit number using formal written layout",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-17",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - multiplication and division",
+   "text": "Solve problems involving multiplying and adding, including using the distributive law to multiply two-digit numbers by 1 digit, integer scaling problems and harder correspondence problems such as n objects are connected to m objects",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-18",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Recognise and show, using diagrams, families of common equivalent fractions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-19",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Count up and down in hundredths; recognise that hundredths arise when dividing an object by 100 and dividing tenths by 10",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-20",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Solve problems involving increasingly harder fractions to calculate quantities, and fractions to divide quantities, including non-unit fractions where the answer is a whole number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-21",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Add and subtract fractions with the same denominator",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-22",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Recognise and write decimal equivalents of any number of tenths or hundreds",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-23",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Recognise and write decimal equivalents to 1/4, 1/2, 3/4",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-24",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Find the effect of dividing a one- or two-digit number by 10 and 100, identifying the value of the digits in the answer as ones, tenths and hundredths",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-25",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Round decimals with 1 decimal place to the nearest whole number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-26",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Compare numbers with the same number of decimal places up to 2 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-27",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Number - fractions (including decimals)",
+   "text": "Solve simple measure and money problems involving fractions and decimals to 2 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-28",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Convert between different units of measure (for example, kilometre to metre; hour to minute)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-29",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Measure and calculate the perimeter of a rectilinear figure (including squares) in centimetres and metres",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-30",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Find the area of rectilinear shapes by counting squares",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-31",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Estimate, compare and calculate different measures, including money in pounds and pence",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-32",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Read, write and convert time between analogue and digital 12- and 24-hour clocks",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-33",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Measurement",
+   "text": "Solve problems involving converting from hours to minutes, minutes to seconds, years to months, weeks to days",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-34",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - properties of shapes",
+   "text": "Compare and classify geometric shapes, including quadrilaterals and triangles, based on their properties and sizes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-35",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify acute and obtuse angles and compare and order angles up to 2 right angles by size",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-36",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify lines of symmetry in 2-D shapes presented in different orientations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-37",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - properties of shapes",
+   "text": "Complete a simple symmetric figure with respect to a specific line of symmetry",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-38",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - position and direction",
+   "text": "Describe positions on a 2-D grid as coordinates in the first quadrant",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-39",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - position and direction",
+   "text": "Describe movements between positions as translations of a given unit to the left/right and up/down",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-40",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Geometry - position and direction",
+   "text": "Plot specified points and draw sides to complete a given polygon",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-41",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Statistics",
+   "text": "Interpret and present discrete and continuous data using appropriate graphical methods, including bar charts and time graphs",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y4-42",
+   "subject": "maths",
+   "stage": "Year 4",
+   "strand": "Statistics",
+   "text": "Solve comparison, sum and difference problems using information presented in bar charts, pictograms, tables and other graphs",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-01",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Read, write, order and compare numbers to at least 1,000,000 and determine the value of each digit",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-02",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Count forwards or backwards in steps of powers of 10 for any given number up to 1,000,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-03",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Interpret negative numbers in context, count forwards and backwards with positive and negative whole numbers, including through 0",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-04",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Round any number up to 1,000,000 to the nearest 10, 100, 1,000, 10,000 and 100,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-05",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Solve number problems and practical problems that involve all of the above",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-06",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - number and place value",
+   "text": "Read Roman numerals to 1,000 (M) and recognise years written in Roman numerals",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-07",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - addition and subtraction",
+   "text": "Add and subtract whole numbers with more than 4 digits, including using formal written methods (columnar addition and subtraction)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-08",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - addition and subtraction",
+   "text": "Add and subtract numbers mentally with increasingly large numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-09",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - addition and subtraction",
+   "text": "Use rounding to check answers to calculations and determine, in the context of a problem, levels of accuracy",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-10",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - addition and subtraction",
+   "text": "Solve addition and subtraction multi-step problems in contexts, deciding which operations and methods to use and why",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-11",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Identify multiples and factors, including finding all factor pairs of a number, and common factors of 2 numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-12",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Know and use the vocabulary of prime numbers, prime factors and composite (non-prime) numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-13",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Establish whether a number up to 100 is prime and recall prime numbers up to 19",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-14",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Multiply numbers up to 4 digits by a one- or two-digit number using a formal written method, including long multiplication for two-digit numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-15",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Multiply and divide numbers mentally, drawing upon known facts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-16",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Divide numbers up to 4 digits by a one-digit number using the formal written method of short division and interpret remainders appropriately for the context",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-17",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Multiply and divide whole numbers and those involving decimals by 10, 100 and 1,000",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-18",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Recognise and use square numbers and cube numbers, and the notation for squared (²) and cubed (³)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-19",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Solve problems involving multiplication and division, including using their knowledge of factors and multiples, squares and cubes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-20",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Solve problems involving addition, subtraction, multiplication and division and a combination of these, including understanding the meaning of the equals sign",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-21",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - multiplication and division",
+   "text": "Solve problems involving multiplication and division, including scaling by simple fractions and problems involving simple rates",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-22",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Compare and order fractions whose denominators are all multiples of the same number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-23",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Identify, name and write equivalent fractions of a given fraction, represented visually, including tenths and hundredths",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-24",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Recognise mixed numbers and improper fractions and convert from one form to the other and write mathematical statements > 1 as a mixed number (for example, 2/5+4/5 = 6/5 = 1 1/5)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-25",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Add and subtract fractions with the same denominator, and denominators that are multiples of the same number",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-26",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Multiply proper fractions and mixed numbers by whole numbers, supported by materials and diagrams",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-27",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Read and write decimal numbers as fractions (for example, 0.71 = 71/100)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-28",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Recognise and use thousandths and relate them to tenths, hundredths and decimal equivalents",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-29",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Round decimals with 2 decimal places to the nearest whole number and to 1 decimal place",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-30",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Read, write, order and compare numbers with up to 3 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-31",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Solve problems involving number up to 3 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-32",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Recognise the per cent symbol (%) and understand that per cent relates to ‘number of parts per 100’, and write percentages as a fraction with denominator 100, and as a decimal fraction",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-33",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Number - fractions (including decimals and percentages)",
+   "text": "Solve problems which require knowing percentage and decimal equivalents of 1/2, 1/4, 1/5, 2/5, 4/5 and those fractions with a denominator of a multiple of 10 or 25",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-34",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Convert between different units of metric measure (for example, kilometre and metre; centimetre and metre; centimetre and millimetre; gram and kilogram; litre and millilitre)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-35",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Understand and use approximate equivalences between metric units and common imperial units such as inches, pounds and pints",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-36",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Measure and calculate the perimeter of composite rectilinear shapes in centimetres and metres",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-37",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Calculate and compare the area of rectangles (including squares), including using standard units, square centimetres (cm²) and square metres (m²), and estimate the area of irregular shapes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-38",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Estimate volume (for example, using 1 cm³ blocks to build cuboids (including cubes)) and capacity (for example, using water)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-39",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Solve problems involving converting between units of time",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-40",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Measurement",
+   "text": "Use all four operations to solve problems involving measure (for example, length, mass, volume, money) using decimal notation, including scaling",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-41",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify 3-D shapes, including cubes and other cuboids, from 2-D representations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-42",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Geometry - properties of shapes",
+   "text": "Know angles are measured in degrees: estimate and compare acute, obtuse and reflex angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-43",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Geometry - properties of shapes",
+   "text": "Draw given angles, and measure them in degrees (°)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-44",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Geometry - properties of shapes",
+   "text": "Identify: angles at a point and 1 whole turn (total 360°); angles at a point on a straight line and half a turn (total 180°); other multiples of 90°; use the properties of rectangles to deduce related facts and find missing lengths and angles; distinguish between regular and irregular polygons based on reasoning about equal sides and angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-45",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Geometry - position and direction",
+   "text": "Identify, describe and represent the position of a shape following a reflection or translation, using the appropriate language, and know that the shape has not changed",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-46",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Statistics",
+   "text": "Solve comparison, sum and difference problems using information presented in a line graph",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y5-47",
+   "subject": "maths",
+   "stage": "Year 5",
+   "strand": "Statistics",
+   "text": "Complete, read and interpret information in tables, including timetables",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-01",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - number and place value",
+   "text": "Read, write, order and compare numbers up to 10,000,000 and determine the value of each digit",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-02",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - number and place value",
+   "text": "Round any whole number to a required degree of accuracy",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-03",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - number and place value",
+   "text": "Use negative numbers in context, and calculate intervals across 0",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-04",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - number and place value",
+   "text": "Solve number and practical problems that involve all of the above",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-05",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Multiply multi-digit numbers up to 4 digits by a two-digit whole number using the formal written method of long multiplication",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-06",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Divide numbers up to 4 digits by a two-digit whole number using the formal written method of long division, and interpret remainders as whole number remainders, fractions, or by rounding, as appropriate for the context",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-07",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Divide numbers up to 4 digits by a two-digit number using the formal written method of short division where appropriate, interpreting remainders according to the context",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-08",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Perform mental calculations, including with mixed operations and large numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-09",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Identify common factors, common multiples and prime numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-10",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Use their knowledge of the order of operations to carry out calculations involving the 4 operations",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-11",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Solve addition and subtraction multi-step problems in contexts, deciding which operations and methods to use and why",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-12",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Solve problems involving addition, subtraction, multiplication and division",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-13",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - addition, subtraction, multiplication and division",
+   "text": "Use estimation to check answers to calculations and determine, in the context of a problem, an appropriate degree of accuracy",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-14",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Use common factors to simplify fractions; use common multiples to express fractions in the same denomination",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-15",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Compare and order fractions, including fractions >1",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-16",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Add and subtract fractions with different denominators and mixed numbers, using the concept of equivalent fractions",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-17",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Multiply simple pairs of proper fractions, writing the answer in its simplest form (for example, 1/4 × 1/2 = 1/8)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-18",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Divide proper fractions by whole numbers (for example, 1/3 ÷ 2 = 1/6)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-19",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Associate a fraction with division and calculate decimal fraction equivalents (for example, 0.375) for a simple fraction (for example, 3/8)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-20",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Identify the value of each digit in numbers given to 3 decimal places and multiply and divide numbers by 10, 100 and 1,000 giving answers up to 3 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-21",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Multiply one-digit numbers with up to 2 decimal places by whole numbers",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-22",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Use written division methods in cases where the answer has up to 2 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-23",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Solve problems which require answers to be rounded to specified degrees of accuracy",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-24",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Number - Fractions (including decimals and percentages)",
+   "text": "Recall and use equivalences between simple fractions, decimals and percentages, including in different contexts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-25",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Ratio and proportion",
+   "text": "Solve problems involving the relative sizes of 2 quantities where missing values can be found by using integer multiplication and division facts",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-26",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Ratio and proportion",
+   "text": "Solve problems involving the calculation of percentages (for example, of measures and such as 15% of 360) and the use of percentages for comparison",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-27",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Ratio and proportion",
+   "text": "Solve problems involving similar shapes where the scale factor is known or can be found",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-28",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Ratio and proportion",
+   "text": "Solve problems involving unequal sharing and grouping using knowledge of fractions and multiples",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-29",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Algebra",
+   "text": "Use simple formulae",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-30",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Algebra",
+   "text": "Generate and describe linear number sequences",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-31",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Algebra",
+   "text": "Express missing number problems algebraically",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-32",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Algebra",
+   "text": "Find pairs of numbers that satisfy an equation with 2 unknowns",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-33",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Algebra",
+   "text": "Enumerate possibilities of combinations of 2 variables",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-34",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Solve problems involving the calculation and conversion of units of measure, using decimal notation up to 3 decimal places where appropriate",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-35",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Use, read, write and convert between standard units, converting measurements of length, mass, volume and time from a smaller unit of measure to a larger unit, and vice versa, using decimal notation to up to 3 decimal places",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-36",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Convert between miles and kilometres",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-37",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Recognise that shapes with the same areas can have different perimeters and vice versa",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-38",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Recognise when it is possible to use formulae for area and volume of shapes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-39",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Calculate the area of parallelograms and triangles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-40",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Measurement",
+   "text": "Calculate, estimate and compare volume of cubes and cuboids using standard units, including cubic centimetres (cm³) and cubic metres (m³), and extending to other units (for example, mm³ and km³)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-41",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - properties of shapes",
+   "text": "Draw 2-D shapes using given dimensions and angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-42",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - properties of shapes",
+   "text": "Recognise, describe and build simple 3-D shapes, including making nets",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-43",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - properties of shapes",
+   "text": "Compare and classify geometric shapes based on their properties and sizes and find unknown angles in any triangles, quadrilaterals, and regular polygons",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-44",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - properties of shapes",
+   "text": "Illustrate and name parts of circles, including radius, diameter and circumference and know that the diameter is twice the radius",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-45",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - properties of shapes",
+   "text": "Recognise angles where they meet at a point, are on a straight line, or are vertically opposite, and find missing angles",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-46",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - position and direction",
+   "text": "Describe positions on the full coordinate grid (all 4 quadrants)",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-47",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Geometry - position and direction",
+   "text": "Draw and translate simple shapes on the coordinate plane, and reflect them in the axes",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-48",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Statistics",
+   "text": "Interpret and construct pie charts and line graphs and use these to solve problems",
+   "statutory": true
+  },
+  {
+   "code": "MA-KS2-Y6-49",
+   "subject": "maths",
+   "stage": "Year 6",
+   "strand": "Statistics",
+   "text": "Calculate and interpret the mean as an average",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-01",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Asking relevant questions and using different types of scientific enquiries to answer them",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-02",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Setting up simple practical enquiries, comparative and fair tests",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-03",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Making systematic and careful observations and, where appropriate, taking accurate measurements using standard units, using a range of equipment, including thermometers and data loggers",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-04",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Gathering, recording, classifying and presenting data in a variety of ways to help in answering questions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-05",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Recording findings using simple scientific language, drawings, labelled diagrams, keys, bar charts, and tables",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-06",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Reporting on findings from enquiries, including oral and written explanations, displays or presentations of results and conclusions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-07",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Using results to draw simple conclusions, make predictions for new values, suggest improvements and raise further questions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-08",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Identifying differences, similarities or changes related to simple scientific ideas and processes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y34-09",
+   "subject": "science",
+   "stage": "Years 3 and 4",
+   "strand": "Working scientifically",
+   "text": "Using straightforward scientific evidence to answer questions or to support their findings",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-01",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Plants",
+   "text": "Identify and describe the functions of different parts of flowering plants: roots, stem/trunk, leaves and flowers",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-02",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Plants",
+   "text": "Explore the requirements of plants for life and growth (air, light, water, nutrients from soil, and room to grow) and how they vary from plant to plant",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-03",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Plants",
+   "text": "Investigate the way in which water is transported within plants",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-04",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Plants",
+   "text": "Explore the part that flowers play in the life cycle of flowering plants, including pollination, seed formation and seed dispersal",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-05",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Animals, including humans",
+   "text": "Identify that animals, including humans, need the right types and amount of nutrition, and that they cannot make their own food; they get nutrition from what they eat",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-06",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Animals, including humans",
+   "text": "Identify that humans and some other animals have skeletons and muscles for support, protection and movement",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-07",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Rocks",
+   "text": "Compare and group together different kinds of rocks on the basis of their appearance and simple physical properties",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-08",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Rocks",
+   "text": "Describe in simple terms how fossils are formed when things that have lived are trapped within rock",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-09",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Rocks",
+   "text": "Recognise that soils are made from rocks and organic matter",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-10",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Light",
+   "text": "Recognise that they need light in order to see things and that dark is the absence of light",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-11",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Light",
+   "text": "Notice that light is reflected from surfaces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-12",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Light",
+   "text": "Recognise that light from the sun can be dangerous and that there are ways to protect their eyes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-13",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Light",
+   "text": "Recognise that shadows are formed when the light from a light source is blocked by an opaque object",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-14",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Light",
+   "text": "Find patterns in the way that the size of shadows change",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-15",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Compare how things move on different surfaces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-16",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Notice that some forces need contact between 2 objects, but magnetic forces can act at a distance",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-17",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Observe how magnets attract or repel each other and attract some materials and not others",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-18",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Compare and group together a variety of everyday materials on the basis of whether they are attracted to a magnet, and identify some magnetic materials",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-19",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Describe magnets as having 2 poles",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y3-20",
+   "subject": "science",
+   "stage": "Year 3",
+   "strand": "Forces and magnets",
+   "text": "Predict whether 2 magnets will attract or repel each other, depending on which poles are facing",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-01",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Living things and their habitats",
+   "text": "Recognise that living things can be grouped in a variety of ways",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-02",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Living things and their habitats",
+   "text": "Explore and use classification keys to help group, identify and name a variety of living things in their local and wider environment",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-03",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Living things and their habitats",
+   "text": "Recognise that environments can change and that this can sometimes pose dangers to living things",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-04",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Animals, including humans",
+   "text": "Describe the simple functions of the basic parts of the digestive system in humans",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-05",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Animals, including humans",
+   "text": "Identify the different types of teeth in humans and their simple functions",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-06",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Animals, including humans",
+   "text": "Construct and interpret a variety of food chains, identifying producers, predators and prey",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-07",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "States of matter",
+   "text": "Compare and group materials together, according to whether they are solids, liquids or gases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-08",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "States of matter",
+   "text": "Observe that some materials change state when they are heated or cooled, and measure or research the temperature at which this happens in degrees Celsius (°C)",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-09",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "States of matter",
+   "text": "Identify the part played by evaporation and condensation in the water cycle and associate the rate of evaporation with temperature",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-10",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Sound",
+   "text": "Identify how sounds are made, associating some of them with something vibrating",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-11",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Sound",
+   "text": "Recognise that vibrations from sounds travel through a medium to the ear",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-12",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Sound",
+   "text": "Find patterns between the pitch of a sound and features of the object that produced it",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-13",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Sound",
+   "text": "Find patterns between the volume of a sound and the strength of the vibrations that produced it",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-14",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Sound",
+   "text": "Recognise that sounds get fainter as the distance from the sound source increases",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-15",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Electricity",
+   "text": "Identify common appliances that run on electricity",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-16",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Electricity",
+   "text": "Construct a simple series electrical circuit, identifying and naming its basic parts, including cells, wires, bulbs, switches and buzzers",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-17",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Electricity",
+   "text": "Identify whether or not a lamp will light in a simple series circuit, based on whether or not the lamp is part of a complete loop with a battery",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-18",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Electricity",
+   "text": "Recognise that a switch opens and closes a circuit and associate this with whether or not a lamp lights in a simple series circuit",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y4-19",
+   "subject": "science",
+   "stage": "Year 4",
+   "strand": "Electricity",
+   "text": "Recognise some common conductors and insulators, and associate metals with being good conductors",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-01",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Planning different types of scientific enquiries to answer questions, including recognising and controlling variables where necessary",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-02",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Taking measurements, using a range of scientific equipment, with increasing accuracy and precision, taking repeat readings when appropriate",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-03",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Recording data and results of increasing complexity using scientific diagrams and labels, classification keys, tables, scatter graphs, bar and line graphs",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-04",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Using test results to make predictions to set up further comparative and fair tests",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-05",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Reporting and presenting findings from enquiries, including conclusions, causal relationships and explanations of and a degree of trust in results, in oral and written forms such as displays and other presentations",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y56-06",
+   "subject": "science",
+   "stage": "Years 5 and 6",
+   "strand": "Working scientifically",
+   "text": "Identifying scientific evidence that has been used to support or refute ideas or arguments",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-01",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Living things and their habitats",
+   "text": "Describe the differences in the life cycles of a mammal, an amphibian, an insect and a bird",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-02",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Living things and their habitats",
+   "text": "Describe the life process of reproduction in some plants and animals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-03",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Animals, including humans",
+   "text": "Describe the changes as humans develop to old age",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-04",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Compare and group together everyday materials on the basis of their properties, including their hardness, solubility, transparency, conductivity (electrical and thermal), and response to magnets",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-05",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Know that some materials will dissolve in liquid to form a solution, and describe how to recover a substance from a solution",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-06",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Use knowledge of solids, liquids and gases to decide how mixtures might be separated, including through filtering, sieving and evaporating",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-07",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Give reasons, based on evidence from comparative and fair tests, for the particular uses of everyday materials, including metals, wood and plastic",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-08",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Demonstrate that dissolving, mixing and changes of state are reversible changes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-09",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Properties and changes of materials",
+   "text": "Explain that some changes result in the formation of new materials, and that this kind of change is not usually reversible, including changes associated with burning and the action of acid on bicarbonate of soda",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-10",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Earth and space",
+   "text": "Describe the movement of the Earth and other planets relative to the sun in the solar system",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-11",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Earth and space",
+   "text": "Describe the movement of the moon relative to the Earth",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-12",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Earth and space",
+   "text": "Describe the sun, Earth and moon as approximately spherical bodies",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-13",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Earth and space",
+   "text": "Use the idea of the Earth’s rotation to explain day and night and the apparent movement of the sun across the sky",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-14",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Forces",
+   "text": "Explain that unsupported objects fall towards the Earth because of the force of gravity acting between the Earth and the falling object",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-15",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Forces",
+   "text": "Identify the effects of air resistance, water resistance and friction, that act between moving surfaces",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y5-16",
+   "subject": "science",
+   "stage": "Year 5",
+   "strand": "Forces",
+   "text": "Recognise that some mechanisms including levers, pulleys and gears allow a smaller force to have a greater effect",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-01",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Living things and their habitats",
+   "text": "Describe how living things are classified into broad groups according to common observable characteristics and based on similarities and differences, including micro-organisms, plants and animals",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-02",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Living things and their habitats",
+   "text": "Give reasons for classifying plants and animals based on specific characteristics",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-03",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Animals including humans",
+   "text": "Identify and name the main parts of the human circulatory system, and describe the functions of the heart, blood vessels and blood",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-04",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Animals including humans",
+   "text": "Recognise the impact of diet, exercise, drugs and lifestyle on the way their bodies function",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-05",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Animals including humans",
+   "text": "Describe the ways in which nutrients and water are transported within animals, including humans",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-06",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Evolution and inheritance",
+   "text": "Recognise that living things have changed over time and that fossils provide information about living things that inhabited the Earth millions of years ago",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-07",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Evolution and inheritance",
+   "text": "Recognise that living things produce offspring of the same kind, but normally offspring vary and are not identical to their parents",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-08",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Evolution and inheritance",
+   "text": "Identify how animals and plants are adapted to suit their environment in different ways and that adaptation may lead to evolution",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-09",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Light",
+   "text": "Recognise that light appears to travel in straight lines",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-10",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Light",
+   "text": "Use the idea that light travels in straight lines to explain that objects are seen because they give out or reflect light into the eye",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-11",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Light",
+   "text": "Explain that we see things because light travels from light sources to our eyes or from light sources to objects and then to our eyes",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-12",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Light",
+   "text": "Use the idea that light travels in straight lines to explain why shadows have the same shape as the objects that cast them",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-13",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Electricity",
+   "text": "Associate the brightness of a lamp or the volume of a buzzer with the number and voltage of cells used in the circuit",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-14",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Electricity",
+   "text": "Compare and give reasons for variations in how components function, including the brightness of bulbs, the loudness of buzzers and the on/off position of switches",
+   "statutory": true
+  },
+  {
+   "code": "SC-KS2-Y6-15",
+   "subject": "science",
+   "stage": "Year 6",
+   "strand": "Electricity",
+   "text": "Use recognised symbols when representing a simple circuit in a diagram",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-01",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Changes in Britain from the Stone Age to the Iron Age",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-02",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "The Roman Empire and its impact on Britain",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-03",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Britain’s settlement by Anglo-Saxons and Scots",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-04",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "The Viking and Anglo-Saxon struggle for the Kingdom of England to the time of Edward the Confessor",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-05",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "A local history study",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-06",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "A study of an aspect or theme in British history that extends pupils’ chronological knowledge beyond 1066",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-07",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "The achievements of the earliest civilizations – an overview of where and when the first civilizations appeared and a depth study of one of the following: Ancient Sumer, The Indus Valley, Ancient Egypt, The Shang Dynasty of Ancient China",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-08",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Ancient Greece – a study of Greek life and achievements and their influence on the western world",
+   "statutory": true
+  },
+  {
+   "code": "HI-KS2-09",
+   "subject": "history",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "A non-European society that provides contrasts with British history – one study chosen from: early Islamic civilization, including a study of Baghdad c. AD 900; Mayan civilization c. AD 900; Benin (West Africa) c. AD 900-1300",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-01",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Locational knowledge",
+   "text": "Locate the world’s countries, using maps to focus on Europe (including the location of Russia) and North and South America, concentrating on their environmental regions, key physical and human characteristics, countries, and major cities",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-02",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Locational knowledge",
+   "text": "Name and locate counties and cities of the United Kingdom, geographical regions and their identifying human and physical characteristics, key topographical features (including hills, mountains, coasts and rivers), and land-use patterns; and understand how some of these aspects have changed over time",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-03",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Locational knowledge",
+   "text": "Identify the position and significance of latitude, longitude, Equator, Northern Hemisphere, Southern Hemisphere, the Tropics of Cancer and Capricorn, Arctic and Antarctic Circle, the Prime/Greenwich Meridian and time zones (including day and night)",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-04",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Place knowledge",
+   "text": "Understand geographical similarities and differences through the study of human and physical geography of a region of the United Kingdom, a region in a European country, and a region in North or South America",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-05",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Human and physical geography",
+   "text": "Describe and understand key aspects of: physical geography, including: climate zones, biomes and vegetation belts, rivers, mountains, volcanoes and earthquakes, and the water cycle; human geography, including: types of settlement and land use, economic activity including trade links, and the distribution of natural resources including energy, food, minerals and water",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-06",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Use maps, atlases, globes and digital/computer mapping to locate countries and describe features studied",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-07",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Use the 8 points of a compass, 4- and 6-figure grid references, symbols and key (including the use of Ordnance Survey maps) to build their knowledge of the United Kingdom and the wider world",
+   "statutory": true
+  },
+  {
+   "code": "GE-KS2-08",
+   "subject": "geography",
+   "stage": "KS2",
+   "strand": "Geographical skills and fieldwork",
+   "text": "Use fieldwork to observe, measure record and present the human and physical features in the local area using a range of methods, including sketch maps, plans and graphs, and digital technologies",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-01",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Design, write and debug programs that accomplish specific goals, including controlling or simulating physical systems; solve problems by decomposing them into smaller parts",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-02",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use sequence, selection, and repetition in programs; work with variables and various forms of input and output",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-03",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use logical reasoning to explain how some simple algorithms work and to detect and correct errors in algorithms and programs",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-04",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Understand computer networks, including the internet; how they can provide multiple services, such as the World Wide Web, and the opportunities they offer for communication and collaboration",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-05",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use search technologies effectively, appreciate how results are selected and ranked, and be discerning in evaluating digital content",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-06",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Select, use and combine a variety of software (including internet services) on a range of digital devices to design and create a range of programs, systems and content that accomplish given goals, including collecting, analysing, evaluating and presenting data and information",
+   "statutory": true
+  },
+  {
+   "code": "CO-KS2-07",
+   "subject": "computing",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use technology safely, respectfully and responsibly; recognise acceptable/unacceptable behaviour; identify a range of ways to report concerns about content and contact",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-01",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Play and perform in solo and ensemble contexts, using their voices and playing musical instruments with increasing accuracy, fluency, control and expression",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-02",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Improvise and compose music for a range of purposes using the interrelated dimensions of music",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-03",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Listen with attention to detail and recall sounds with increasing aural memory",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-04",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use and understand staff and other musical notations",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-05",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Appreciate and understand a wide range of high-quality live and recorded music drawn from different traditions and from great composers and musicians",
+   "statutory": true
+  },
+  {
+   "code": "MU-KS2-06",
+   "subject": "music",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Develop an understanding of the history of music",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-01",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Use running, jumping, throwing and catching in isolation and in combination",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-02",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Play competitive games, modified where appropriate (for example, badminton, basketball, cricket, football, hockey, netball, rounders and tennis), and apply basic principles suitable for attacking and defending",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-03",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Develop flexibility, strength, technique, control and balance (for example, through athletics and gymnastics)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-04",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Perform dances using a range of movement patterns",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-05",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Take part in outdoor and adventurous activity challenges both individually and within a team",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-06",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Compare their performances with previous ones and demonstrate improvement to achieve their personal best",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-07",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Swimming and water safety",
+   "text": "Swim competently, confidently and proficiently over a distance of at least 25 metres",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-08",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Swimming and water safety",
+   "text": "Use a range of strokes effectively (for example, front crawl, backstroke and breaststroke)",
+   "statutory": true
+  },
+  {
+   "code": "PE-KS2-09",
+   "subject": "pe",
+   "stage": "KS2",
+   "strand": "Swimming and water safety",
+   "text": "Perform safe self-rescue in different water-based situations",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS2-01",
+   "subject": "art",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "To create sketch books to record their observations and use them to review and revisit ideas",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS2-02",
+   "subject": "art",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "To improve their mastery of art and design techniques, including drawing, painting and sculpture with a range of materials (for example, pencil, charcoal, paint, clay)",
+   "statutory": true
+  },
+  {
+   "code": "AD-KS2-03",
+   "subject": "art",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "About great artists, architects and designers in history",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-01",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Design",
+   "text": "Use research and develop design criteria to inform the design of innovative, functional, appealing products that are fit for purpose, aimed at particular individuals or groups",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-02",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Design",
+   "text": "Generate, develop, model and communicate their ideas through discussion, annotated sketches, cross-sectional and exploded diagrams, prototypes, pattern pieces and computer-aided design",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-03",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Make",
+   "text": "Select from and use a wider range of tools and equipment to perform practical tasks (for example, cutting, shaping, joining and finishing), accurately",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-04",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Make",
+   "text": "Select from and use a wider range of materials and components, including construction materials, textiles and ingredients, according to their functional properties and aesthetic qualities",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-05",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Evaluate",
+   "text": "Investigate and analyse a range of existing products",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-06",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Evaluate",
+   "text": "Evaluate their ideas and products against their own design criteria and consider the views of others to improve their work",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-07",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Evaluate",
+   "text": "Understand how key events and individuals in design and technology have helped shape the world",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-08",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Technical knowledge",
+   "text": "Apply their understanding of how to strengthen, stiffen and reinforce more complex structures",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-09",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Technical knowledge",
+   "text": "Understand and use mechanical systems in their products (for example, gears, pulleys, cams, levers and linkages)",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-10",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Technical knowledge",
+   "text": "Understand and use electrical systems in their products (for example, series circuits incorporating switches, bulbs, buzzers and motors)",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-11",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Technical knowledge",
+   "text": "Apply their understanding of computing to program, monitor and control their products",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-12",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Understand and apply the principles of a healthy and varied diet",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-13",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Prepare and cook a variety of predominantly savoury dishes using a range of cooking techniques",
+   "statutory": true
+  },
+  {
+   "code": "DT-KS2-14",
+   "subject": "dt",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Understand seasonality, and know where and how a variety of ingredients are grown, reared, caught and processed",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-01",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Listen attentively to spoken language and show understanding by joining in and responding",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-02",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Explore the patterns and sounds of language through songs and rhymes and link the spelling, sound and meaning of words",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-03",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Engage in conversations; ask and answer questions; express opinions and respond to those of others; seek clarification and help*",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-04",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Speak in sentences, using familiar vocabulary, phrases and basic language structures",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-05",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Develop accurate pronunciation and intonation so that others understand when they are reading aloud or using familiar words and phrases*",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-06",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Present ideas and information orally to a range of audiences*",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-07",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Read carefully and show understanding of words, phrases and simple writing",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-08",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Appreciate stories, songs, poems and rhymes in the language",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-09",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Broaden their vocabulary and develop their ability to understand new words that are introduced into familiar written material, including through using a dictionary",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-10",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Write phrases from memory, and adapt these to create new sentences, to express ideas clearly",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-11",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Describe people, places, things and actions orally* and in writing",
+   "statutory": true
+  },
+  {
+   "code": "LA-KS2-12",
+   "subject": "languages",
+   "stage": "KS2",
+   "strand": "Subject content",
+   "text": "Understand basic grammar appropriate to the language being studied, including (where relevant): feminine, masculine and neuter forms and the conjugation of high-frequency verbs; key features and patterns of the language; how to apply these, for instance, to build sentences; and how these differ from or are similar to English",
+   "statutory": true
+  }
+ ]
+}
