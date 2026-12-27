@@ -32,8 +32,8 @@ You need a computer that stays on, with [Docker](https://docs.docker.com/get-sta
 **1. Get the files and run the setup.**
 
 ```sh
-git clone https://github.com/JakeFlanagan/slate-chalk.git
-cd slate-chalk
+git clone https://github.com/JakeFlanagan/Slate-and-Chalk.git
+cd Slate-and-Chalk
 ./setup.sh
 ```
 

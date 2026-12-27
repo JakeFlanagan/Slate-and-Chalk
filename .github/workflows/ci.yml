@@ -113,7 +113,7 @@ jobs:
   publish:
     name: Publish the image (${{ matrix.arch }})
     needs: [check, test, security, image]
-    if: github.repository == 'JakeFlanagan/slate-chalk' && startsWith(github.ref, 'refs/tags/v')
+    if: github.repository == 'JakeFlanagan/Slate-and-Chalk' && startsWith(github.ref, 'refs/tags/v')
     strategy:
       matrix:
         include:
