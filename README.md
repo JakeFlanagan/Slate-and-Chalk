@@ -18,7 +18,7 @@ It's for one household in the UK, with one child or several. Everything is store
 
 - **Teach.** Your child works through the day's lessons on a tablet or laptop. You see every answer on yours, and can move them on, mark work and add photos of what they did on paper.
 - **Plan.** Set your terms and holidays, make a weekly timetable for each child, and add units (runs of lessons on one topic). The app puts the lessons in the right slots and moves them when a day is missed.
-- **Start from a ready-made year.** Reception to Year 6, each at three levels: Essentials, Recommended and Advanced. Use one as it is, change it, or take it out again. They're in [`plan-packs`](plan-packs). No qualified teacher has checked them, so read a lesson through before you teach it.
+- **Start from a ready-made year.** Reception to Year 6, each at three levels: Essentials, Recommended and Advanced. Use one as it is, change it, or take it out again. They're in [`plan-packs`](plan-packs). Read a lesson through before you teach it.
 - **Or plan it yourself.** Download a planning pack for your child's year with the curriculum goals, your teaching days, the legal rules, a guide to planning, worked examples and blank planners. Fill in the workbook, load it back, and the lessons go into the calendar.
 - **Keep records.** Weekly logs, half-term reviews, a reading log, trips and clubs, and photos of work. Download any of it.
 - **Follow a curriculum.** England (Key Stages 1 to 4, ages 5 to 16), Scotland, Wales and Northern Ireland are included. You can add your own.
